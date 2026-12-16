@@ -1,0 +1,13 @@
+{
+  "appId": "com.awsjana.crossword",
+  "appName": "اوس جنا",
+  "webDir": "www",
+  "backgroundColor": "#f0eee9",
+  "android": {
+    "backgroundColor": "#f0eee9"
+  },
+  "ios": {
+    "backgroundColor": "#f0eee9",
+    "contentInset": "never"
+  }
+}

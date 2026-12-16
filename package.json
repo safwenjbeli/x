@@ -1,0 +1,23 @@
+{
+  "name": "aws-jana-crossword",
+  "version": "1.0.0",
+  "private": true,
+  "description": "اوس جنا — Arabic crossword game for ages 5+",
+  "scripts": {
+    "levels": "python3 tools/generate_levels.py 100",
+    "build": "python3 tools/build.py",
+    "serve": "npx --yes serve www -l 8080",
+    "android": "npm run build && npx cap sync android && npx cap open android",
+    "ios": "npm run build && npx cap sync ios && npx cap open ios",
+    "daily": "python3 tools/generate_daily.py 365",
+    "kids": "python3 tools/generate_kids.py 40"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.7.1",
+    "@capacitor/core": "^8.7.1",
+    "@capacitor/ios": "^8.7.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.7.1"
+  }
+}

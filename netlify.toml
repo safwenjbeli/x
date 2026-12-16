@@ -1,0 +1,13 @@
+# Netlify: connect this GitHub repository and it publishes the game from the www folder.
+[build]
+  publish = "www"
+
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

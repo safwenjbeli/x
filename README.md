@@ -13,6 +13,14 @@ What's in it:
 
 It's a single web page (`www/index.html`), so the same code runs as a website, a PWA, and inside the Android app (Capacitor 8).
 
+## Live links
+
+- Play in the browser: https://safwenjbeli.github.io/x/
+- Privacy policy (paste this into Google Play Console): https://safwenjbeli.github.io/x/privacy.html
+- Automatic Android build: **Actions** tab → **Build Android app** → **Run workflow**. After about 2 minutes, download from the run page under **Artifacts**:
+  `aws-jana-test-apk` (install on a phone) and `aws-jana-release-aab` (for Google Play; it is signed only once the 4 `KEYSTORE_*` secrets are added in Settings → Secrets and variables → Actions, see LAUNCH.md).
+- Update the website after changing the game: `python3 tools/build.py`, then copy `www/` to the `gh-pages` branch and push it.
+
 ## Start on your laptop (new developer)
 
 You need: **Git**, **Node.js 22+**, **Python 3**, **Android Studio** (it brings Java 21 and the Android SDK).

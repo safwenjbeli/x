@@ -1,10 +1,12 @@
 import json, random, os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from bank_ar import TIERS
+import importlib
+LANG = sys.argv[2] if len(sys.argv) > 2 else "ar"
+TIERS = importlib.import_module("bank_" + LANG).TIERS
 
 random.seed(7)
-DIFF = ["سهل جداً", "سهل", "متوسط", "ممتع", "تحدٍّ"]
+DIFF = {"ar": ["سهل جداً", "سهل", "متوسط", "ممتع", "تحدٍّ"], "fr": ["Très facile", "Facile", "Moyen", "Amusant", "Défi"], "en": ["Very easy", "Easy", "Medium", "Fun", "Challenge"], "pt": ["Muito fácil", "Fácil", "Médio", "Divertido", "Desafio"]}[LANG]
 used = set()
 
 def fits(grid, w, r, c, d):
@@ -129,6 +131,6 @@ for lv in levels:
     allans += ans
 assert len(allans) == len(set(allans)), "duplicate answers"
 
-json.dump({"title": "كلمات متقاطعة", "levels": levels}, open(os.path.join(ROOT, "levels", "levels_ar.json"), "w", encoding="utf-8"), indent=2, ensure_ascii=False)
+json.dump({"title": "كلمات متقاطعة", "levels": levels}, open(os.path.join(ROOT, "levels", f"levels_{LANG}.json"), "w", encoding="utf-8"), indent=2, ensure_ascii=False)
 for lv in levels:
     print(lv["level"], lv["difficulty"], f'{lv["rows"]}x{lv["cols"]}', len(lv["words"]))

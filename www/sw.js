@@ -1,6 +1,6 @@
 // Offline support: the game works with no internet after the first visit.
-const CACHE = "kalimat-v16";
-const CORE = ["./", "index.html", "manifest.webmanifest", "daily.json", "icons/icon-192.png", "icons/icon-512.png", "fonts/rubik.css"];
+const CACHE = "kalimat-v29";
+const CORE = ["./", "index.html", "manifest.webmanifest", "daily.json", "daily-pt.json", "daily-fr.json", "daily-en.json", "icons/icon-192.png", "icons/icon-512.png", "fonts/rubik.css"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));

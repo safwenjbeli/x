@@ -6,7 +6,9 @@ A word is not reused within 40 days.
 """
 import json, os, random, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from bank_ar import TIERS
+import importlib
+LANG = sys.argv[2] if len(sys.argv) > 2 else "ar"
+TIERS = importlib.import_module("bank_" + LANG).TIERS
 from xw import build, finalize
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -41,7 +43,7 @@ for day in range(COUNT):
     out.append({"r": rows, "c": cols,
                 "w": [[w["number"], w["direction"][0], w["row"], w["col"], w["answer"], w["clue"]] for w in words]})
 
-path = os.path.join(ROOT, "www", "daily.json")
+path = os.path.join(ROOT, "www", "daily.json" if LANG == "ar" else f"daily-{LANG}.json")
 json.dump(out, open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 print(f"{len(out)} daily puzzles, word counts: min {min(len(d['w']) for d in out)}, "
       f"max grid {max(max(d['r'], d['c']) for d in out)} -> {path} ({os.path.getsize(path)//1024} KB)")

@@ -1,0 +1,1785 @@
+{
+ "title": "للصغار",
+ "levels": [
+  {
+   "rows": 3,
+   "cols": 6,
+   "grid": [
+    "#####M",
+    "CORUJA",
+    "#####R"
+   ],
+   "words": [
+    {
+     "answer": "CORUJA",
+     "clue": "Fica acordada à noite",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🦉"
+    },
+    {
+     "answer": "MAR",
+     "clue": "Muita água azul",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 1,
+     "picture": "🌊"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 6,
+   "grid": [
+    "###M##",
+    "###E##",
+    "ABELHA"
+   ],
+   "words": [
+    {
+     "answer": "ABELHA",
+     "clue": "Faz mel",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐝"
+    },
+    {
+     "answer": "MEL",
+     "clue": "Doce feito pela abelha",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 1,
+     "picture": "🍯"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 6,
+   "grid": [
+    "##O###",
+    "COLHER",
+    "##H###",
+    "##O###"
+   ],
+   "words": [
+    {
+     "answer": "COLHER",
+     "clue": "Para tomar sopa",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🥄"
+    },
+    {
+     "answer": "OLHO",
+     "clue": "Usamos para ver",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 1,
+     "picture": "👁️"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 5,
+   "grid": [
+    "S####",
+    "O####",
+    "LAPIS"
+   ],
+   "words": [
+    {
+     "answer": "LAPIS",
+     "clue": "A gente escreve com ele",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "✏️"
+    },
+    {
+     "answer": "SOL",
+     "clue": "Brilha de dia",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "☀️"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 6,
+   "grid": [
+    "O#####",
+    "V#####",
+    "OVELHA"
+   ],
+   "words": [
+    {
+     "answer": "OVELHA",
+     "clue": "Tem lã branquinha",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐑"
+    },
+    {
+     "answer": "OVO",
+     "clue": "A galinha bota",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "🥚"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 5,
+   "grid": [
+    "#N###",
+    "#E###",
+    "#V###",
+    "TENIS"
+   ],
+   "words": [
+    {
+     "answer": "TENIS",
+     "clue": "Sapato de esporte",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "👟"
+    },
+    {
+     "answer": "NEVE",
+     "clue": "Branca e gelada",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "❄️"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 6,
+   "grid": [
+    "####P#",
+    "####A#",
+    "TAMBOR"
+   ],
+   "words": [
+    {
+     "answer": "TAMBOR",
+     "clue": "A gente bate nele",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🥁"
+    },
+    {
+     "answer": "PAO",
+     "clue": "Comemos todo dia",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 1,
+     "picture": "🍞"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 6,
+   "grid": [
+    "COELHO",
+    "###U##",
+    "##CAMA"
+   ],
+   "words": [
+    {
+     "answer": "COELHO",
+     "clue": "Tem orelhas compridas",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "🐰"
+    },
+    {
+     "answer": "CAMA",
+     "clue": "Dormimos nela",
+     "row": 2,
+     "col": 2,
+     "direction": "across",
+     "number": 3,
+     "picture": "🛏️"
+    },
+    {
+     "answer": "LUA",
+     "clue": "Brilha à noite",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 2,
+     "picture": "🌙"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 7,
+   "grid": [
+    "ONIBUS#",
+    "####V##",
+    "#MACACO"
+   ],
+   "words": [
+    {
+     "answer": "ONIBUS",
+     "clue": "Leva a gente para a escola",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "🚌"
+    },
+    {
+     "answer": "MACACO",
+     "clue": "Adora banana",
+     "row": 2,
+     "col": 1,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐒"
+    },
+    {
+     "answer": "UVA",
+     "clue": "Fruta em cacho",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "🍇"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 6,
+   "grid": [
+    "#####V",
+    "BANANA",
+    "#####C",
+    "BALEIA"
+   ],
+   "words": [
+    {
+     "answer": "BANANA",
+     "clue": "Fruta amarela comprida",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🍌"
+    },
+    {
+     "answer": "BALEIA",
+     "clue": "O maior animal do mar",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐳"
+    },
+    {
+     "answer": "VACA",
+     "clue": "Dá leite pra gente",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 1,
+     "picture": "🐄"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 6,
+   "grid": [
+    "###M#S",
+    "GIRAFA",
+    "###O#P",
+    "#####O"
+   ],
+   "words": [
+    {
+     "answer": "GIRAFA",
+     "clue": "Pescoço bem comprido",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🦒"
+    },
+    {
+     "answer": "MAO",
+     "clue": "Tem cinco dedos",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 1,
+     "picture": "✋"
+    },
+    {
+     "answer": "SAPO",
+     "clue": "É verde e pula",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 2,
+     "picture": "🐸"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 6,
+   "grid": [
+    "#####F",
+    "CAVALO",
+    "#####G",
+    "##LEAO"
+   ],
+   "words": [
+    {
+     "answer": "CAVALO",
+     "clue": "A gente monta nele",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐴"
+    },
+    {
+     "answer": "LEAO",
+     "clue": "O rei da selva",
+     "row": 3,
+     "col": 2,
+     "direction": "across",
+     "number": 3,
+     "picture": "🦁"
+    },
+    {
+     "answer": "FOGO",
+     "clue": "Quente, não pode pegar",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 1,
+     "picture": "🔥"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 6,
+   "grid": [
+    "G####U",
+    "A####R",
+    "T####S",
+    "OURICO"
+   ],
+   "words": [
+    {
+     "answer": "OURICO",
+     "clue": "Tem espinhos",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🦔"
+    },
+    {
+     "answer": "GATO",
+     "clue": "Ele faz miau",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "🐱"
+    },
+    {
+     "answer": "URSO",
+     "clue": "Gosta de mel",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 2,
+     "picture": "🐻"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 7,
+   "grid": [
+    "#C##B##",
+    "#A##O##",
+    "#S##C##",
+    "BARRACA"
+   ],
+   "words": [
+    {
+     "answer": "BARRACA",
+     "clue": "Casinha de pano",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "⛺"
+    },
+    {
+     "answer": "CASA",
+     "clue": "Onde moramos",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🏠"
+    },
+    {
+     "answer": "BOCA",
+     "clue": "Usamos para comer",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "👄"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 7,
+   "grid": [
+    "#P###A#",
+    "#E###V#",
+    "#R###I#",
+    "#N###A#",
+    "CARACOL"
+   ],
+   "words": [
+    {
+     "answer": "CARACOL",
+     "clue": "Leva a casa nas costas",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐌"
+    },
+    {
+     "answer": "PERNA",
+     "clue": "Usamos para andar",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🦵"
+    },
+    {
+     "answer": "AVIAO",
+     "clue": "Voa no céu",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 2,
+     "picture": "✈️"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 7,
+   "grid": [
+    "######B",
+    "##BALAO",
+    "######L",
+    "LAMPADA"
+   ],
+   "words": [
+    {
+     "answer": "BALAO",
+     "clue": "Enchemos na festa",
+     "row": 1,
+     "col": 2,
+     "direction": "across",
+     "number": 2,
+     "picture": "🎈"
+    },
+    {
+     "answer": "LAMPADA",
+     "clue": "Ilumina o quarto",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "💡"
+    },
+    {
+     "answer": "BOLA",
+     "clue": "Jogamos futebol com ela",
+     "row": 0,
+     "col": 6,
+     "direction": "down",
+     "number": 1,
+     "picture": "⚽"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 5,
+   "grid": [
+    "##L#T",
+    "##E#R",
+    "PEIXE",
+    "##T#M",
+    "##E##"
+   ],
+   "words": [
+    {
+     "answer": "PEIXE",
+     "clue": "Nada na água",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐟"
+    },
+    {
+     "answer": "LEITE",
+     "clue": "Bebida branca",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 1,
+     "picture": "🥛"
+    },
+    {
+     "answer": "TREM",
+     "clue": "Anda nos trilhos",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "🚆"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 7,
+   "grid": [
+    "#R#####",
+    "CORACAO",
+    "#S#####",
+    "CAMELO#"
+   ],
+   "words": [
+    {
+     "answer": "CORACAO",
+     "clue": "Símbolo do amor",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "❤️"
+    },
+    {
+     "answer": "CAMELO",
+     "clue": "O barco do deserto",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐪"
+    },
+    {
+     "answer": "ROSA",
+     "clue": "Uma flor bonita",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🌹"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 7,
+   "grid": [
+    "FOGUETE",
+    "L######",
+    "O######",
+    "RELOGIO"
+   ],
+   "words": [
+    {
+     "answer": "FOGUETE",
+     "clue": "Vai para o espaço",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "🚀"
+    },
+    {
+     "answer": "RELOGIO",
+     "clue": "Mostra as horas",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "⏰"
+    },
+    {
+     "answer": "FLOR",
+     "clue": "Nasce no jardim",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "🌼"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 7,
+   "grid": [
+    "#B#G###",
+    "MORANGO",
+    "#N#L###",
+    "#E#O###"
+   ],
+   "words": [
+    {
+     "answer": "MORANGO",
+     "clue": "Frutinha vermelha",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🍓"
+    },
+    {
+     "answer": "BONE",
+     "clue": "Vai na cabeça",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🧢"
+    },
+    {
+     "answer": "GALO",
+     "clue": "Canta de manhã",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 2,
+     "picture": "🐓"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 7,
+   "grid": [
+    "###N###",
+    "#P#U###",
+    "#ARVORE",
+    "#T#E###",
+    "FORMIGA"
+   ],
+   "words": [
+    {
+     "answer": "ARVORE",
+     "clue": "Tem folhas verdes",
+     "row": 2,
+     "col": 1,
+     "direction": "across",
+     "number": 3,
+     "picture": "🌳"
+    },
+    {
+     "answer": "FORMIGA",
+     "clue": "Inseto pequeno e trabalhador",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🐜"
+    },
+    {
+     "answer": "NUVEM",
+     "clue": "Branca no céu",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 1,
+     "picture": "☁️"
+    },
+    {
+     "answer": "PATO",
+     "clue": "Nada na lagoa",
+     "row": 1,
+     "col": 1,
+     "direction": "down",
+     "number": 2,
+     "picture": "🦆"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 7,
+   "grid": [
+    "###C###",
+    "###A##M",
+    "ESTRELA",
+    "###R##C",
+    "##COBRA"
+   ],
+   "words": [
+    {
+     "answer": "ESTRELA",
+     "clue": "Brilha no céu",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "⭐"
+    },
+    {
+     "answer": "COBRA",
+     "clue": "Não tem pernas",
+     "row": 4,
+     "col": 2,
+     "direction": "across",
+     "number": 4,
+     "picture": "🐍"
+    },
+    {
+     "answer": "CARRO",
+     "clue": "Tem quatro rodas",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 1,
+     "picture": "🚗"
+    },
+    {
+     "answer": "MACA",
+     "clue": "Fruta vermelha",
+     "row": 1,
+     "col": 6,
+     "direction": "down",
+     "number": 2,
+     "picture": "🍎"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 7,
+   "grid": [
+    "#R##S##",
+    "CADEIRA",
+    "#T##N##",
+    "POLVO##"
+   ],
+   "words": [
+    {
+     "answer": "CADEIRA",
+     "clue": "Sentamos nela",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🪑"
+    },
+    {
+     "answer": "POLVO",
+     "clue": "Tem oito braços",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🐙"
+    },
+    {
+     "answer": "RATO",
+     "clue": "Gosta de queijo",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🐭"
+    },
+    {
+     "answer": "SINO",
+     "clue": "Faz dim dom",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "🔔"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 7,
+   "grid": [
+    "###L##B",
+    "URSINHO",
+    "###M##L",
+    "##NAVIO",
+    "###O###"
+   ],
+   "words": [
+    {
+     "answer": "URSINHO",
+     "clue": "Bichinho de pelúcia",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🧸"
+    },
+    {
+     "answer": "NAVIO",
+     "clue": "Navega no mar",
+     "row": 3,
+     "col": 2,
+     "direction": "across",
+     "number": 4,
+     "picture": "🚢"
+    },
+    {
+     "answer": "LIMAO",
+     "clue": "É azedo",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 1,
+     "picture": "🍋"
+    },
+    {
+     "answer": "BOLO",
+     "clue": "De aniversário",
+     "row": 0,
+     "col": 6,
+     "direction": "down",
+     "number": 2,
+     "picture": "🎂"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 7,
+   "grid": [
+    "#M#####",
+    "PINGUIM",
+    "#L##V##",
+    "CHUVA##",
+    "#O#####"
+   ],
+   "words": [
+    {
+     "answer": "PINGUIM",
+     "clue": "Vive no gelo",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐧"
+    },
+    {
+     "answer": "CHUVA",
+     "clue": "Água que cai da nuvem",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🌧️"
+    },
+    {
+     "answer": "MILHO",
+     "clue": "Grãos amarelos",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🌽"
+    },
+    {
+     "answer": "UVA",
+     "clue": "Fruta em cacho",
+     "row": 1,
+     "col": 4,
+     "direction": "down",
+     "number": 3,
+     "picture": "🍇"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 7,
+   "grid": [
+    "#C#####",
+    "#H####V",
+    "GALINHA",
+    "#V####C",
+    "CENOURA"
+   ],
+   "words": [
+    {
+     "answer": "GALINHA",
+     "clue": "Bota ovos",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐔"
+    },
+    {
+     "answer": "CENOURA",
+     "clue": "Legume laranja",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🥕"
+    },
+    {
+     "answer": "CHAVE",
+     "clue": "Abre a porta",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🔑"
+    },
+    {
+     "answer": "VACA",
+     "clue": "Dá leite pra gente",
+     "row": 1,
+     "col": 6,
+     "direction": "down",
+     "number": 2,
+     "picture": "🐄"
+    }
+   ]
+  },
+  {
+   "rows": 6,
+   "cols": 8,
+   "grid": [
+    "#####C#C",
+    "CAMISETA",
+    "#####R#N",
+    "COGUMELO",
+    "#####J#A",
+    "#####A##"
+   ],
+   "words": [
+    {
+     "answer": "CAMISETA",
+     "clue": "Usamos todo dia",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "👕"
+    },
+    {
+     "answer": "COGUMELO",
+     "clue": "Nasce depois da chuva",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🍄"
+    },
+    {
+     "answer": "CEREJA",
+     "clue": "Frutinha com caroço",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 1,
+     "picture": "🍒"
+    },
+    {
+     "answer": "CANOA",
+     "clue": "Um barquinho",
+     "row": 0,
+     "col": 7,
+     "direction": "down",
+     "number": 2,
+     "picture": "🛶"
+    }
+   ]
+  },
+  {
+   "rows": 8,
+   "cols": 8,
+   "grid": [
+    "##C#####",
+    "##O#####",
+    "##Q#####",
+    "##U#C###",
+    "ELEFANTE",
+    "##I#M###",
+    "COROA###",
+    "##O#####"
+   ],
+   "words": [
+    {
+     "answer": "ELEFANTE",
+     "clue": "Tem uma tromba comprida",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐘"
+    },
+    {
+     "answer": "COROA",
+     "clue": "O rei usa",
+     "row": 6,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "👑"
+    },
+    {
+     "answer": "COQUEIRO",
+     "clue": "Árvore do coco",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 1,
+     "picture": "🌴"
+    },
+    {
+     "answer": "CAMA",
+     "clue": "Dormimos nela",
+     "row": 3,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "🛏️"
+    }
+   ]
+  },
+  {
+   "rows": 8,
+   "cols": 8,
+   "grid": [
+    "######M#",
+    "######O#",
+    "######N#",
+    "######T#",
+    "#ORELHA#",
+    "#V####N#",
+    "GOLFINHO",
+    "######A#"
+   ],
+   "words": [
+    {
+     "answer": "ORELHA",
+     "clue": "Usamos para ouvir",
+     "row": 4,
+     "col": 1,
+     "direction": "across",
+     "number": 2,
+     "picture": "👂"
+    },
+    {
+     "answer": "GOLFINHO",
+     "clue": "Bicho do mar esperto",
+     "row": 6,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐬"
+    },
+    {
+     "answer": "MONTANHA",
+     "clue": "É muito alta",
+     "row": 0,
+     "col": 6,
+     "direction": "down",
+     "number": 1,
+     "picture": "⛰️"
+    },
+    {
+     "answer": "OVO",
+     "clue": "A galinha bota",
+     "row": 4,
+     "col": 1,
+     "direction": "down",
+     "number": 2,
+     "picture": "🥚"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 8,
+   "grid": [
+    "#T##B###",
+    "LIVRO###",
+    "#G##N###",
+    "PRESENTE",
+    "#E######"
+   ],
+   "words": [
+    {
+     "answer": "LIVRO",
+     "clue": "A gente lê",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "📖"
+    },
+    {
+     "answer": "PRESENTE",
+     "clue": "Ganhamos na festa",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🎁"
+    },
+    {
+     "answer": "TIGRE",
+     "clue": "Um gatão listrado",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🐯"
+    },
+    {
+     "answer": "BONE",
+     "clue": "Vai na cabeça",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "🧢"
+    }
+   ]
+  },
+  {
+   "rows": 8,
+   "cols": 8,
+   "grid": [
+    "##M#####",
+    "##E#####",
+    "##L#G###",
+    "#BALAO##",
+    "##N#T###",
+    "CACHORRO",
+    "##I#####",
+    "##A#####"
+   ],
+   "words": [
+    {
+     "answer": "BALAO",
+     "clue": "Enchemos na festa",
+     "row": 3,
+     "col": 1,
+     "direction": "across",
+     "number": 3,
+     "picture": "🎈"
+    },
+    {
+     "answer": "CACHORRO",
+     "clue": "Ele faz au au",
+     "row": 5,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🐶"
+    },
+    {
+     "answer": "MELANCIA",
+     "clue": "Vermelha por dentro",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 1,
+     "picture": "🍉"
+    },
+    {
+     "answer": "GATO",
+     "clue": "Ele faz miau",
+     "row": 2,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "🐱"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 7,
+   "grid": [
+    "######P",
+    "######O",
+    "CELULAR",
+    "####U#T",
+    "###MACA"
+   ],
+   "words": [
+    {
+     "answer": "CELULAR",
+     "clue": "Para falar com o vovô",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "📱"
+    },
+    {
+     "answer": "MACA",
+     "clue": "Fruta vermelha",
+     "row": 4,
+     "col": 3,
+     "direction": "across",
+     "number": 4,
+     "picture": "🍎"
+    },
+    {
+     "answer": "PORTA",
+     "clue": "Abrimos para entrar",
+     "row": 0,
+     "col": 6,
+     "direction": "down",
+     "number": 1,
+     "picture": "🚪"
+    },
+    {
+     "answer": "LUA",
+     "clue": "Brilha à noite",
+     "row": 2,
+     "col": 4,
+     "direction": "down",
+     "number": 3,
+     "picture": "🌙"
+    }
+   ]
+  },
+  {
+   "rows": 6,
+   "cols": 8,
+   "grid": [
+    "#Q######",
+    "#U######",
+    "#E######",
+    "PINGUIM#",
+    "#J####E#",
+    "COGUMELO"
+   ],
+   "words": [
+    {
+     "answer": "PINGUIM",
+     "clue": "Vive no gelo",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐧"
+    },
+    {
+     "answer": "COGUMELO",
+     "clue": "Nasce depois da chuva",
+     "row": 5,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🍄"
+    },
+    {
+     "answer": "QUEIJO",
+     "clue": "O rato adora",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🧀"
+    },
+    {
+     "answer": "MEL",
+     "clue": "Doce feito pela abelha",
+     "row": 3,
+     "col": 6,
+     "direction": "down",
+     "number": 3,
+     "picture": "🍯"
+    }
+   ]
+  },
+  {
+   "rows": 9,
+   "cols": 8,
+   "grid": [
+    "##F####P",
+    "MELANCIA",
+    "O#O####O",
+    "NARIZ###",
+    "T#######",
+    "A#######",
+    "N#######",
+    "H#######",
+    "A#######"
+   ],
+   "words": [
+    {
+     "answer": "MELANCIA",
+     "clue": "Vermelha por dentro",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🍉"
+    },
+    {
+     "answer": "NARIZ",
+     "clue": "Usamos para cheirar",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "👃"
+    },
+    {
+     "answer": "FLOR",
+     "clue": "Nasce no jardim",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 1,
+     "picture": "🌼"
+    },
+    {
+     "answer": "PAO",
+     "clue": "Comemos todo dia",
+     "row": 0,
+     "col": 7,
+     "direction": "down",
+     "number": 2,
+     "picture": "🍞"
+    },
+    {
+     "answer": "MONTANHA",
+     "clue": "É muito alta",
+     "row": 1,
+     "col": 0,
+     "direction": "down",
+     "number": 3,
+     "picture": "⛰️"
+    }
+   ]
+  },
+  {
+   "rows": 8,
+   "cols": 8,
+   "grid": [
+    "#######C",
+    "#######O",
+    "#O#####Q",
+    "#U#####U",
+    "PRESENTE",
+    "#I#O###I",
+    "#CELULAR",
+    "#O#####O"
+   ],
+   "words": [
+    {
+     "answer": "PRESENTE",
+     "clue": "Ganhamos na festa",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🎁"
+    },
+    {
+     "answer": "CELULAR",
+     "clue": "Para falar com o vovô",
+     "row": 6,
+     "col": 1,
+     "direction": "across",
+     "number": 5,
+     "picture": "📱"
+    },
+    {
+     "answer": "COQUEIRO",
+     "clue": "Árvore do coco",
+     "row": 0,
+     "col": 7,
+     "direction": "down",
+     "number": 1,
+     "picture": "🌴"
+    },
+    {
+     "answer": "OURICO",
+     "clue": "Tem espinhos",
+     "row": 2,
+     "col": 1,
+     "direction": "down",
+     "number": 2,
+     "picture": "🦔"
+    },
+    {
+     "answer": "SOL",
+     "clue": "Brilha de dia",
+     "row": 4,
+     "col": 3,
+     "direction": "down",
+     "number": 4,
+     "picture": "☀️"
+    }
+   ]
+  },
+  {
+   "rows": 7,
+   "cols": 7,
+   "grid": [
+    "#T#####",
+    "#A#####",
+    "#M##P#S",
+    "#BALEIA",
+    "#O##R#P",
+    "URSINHO",
+    "####A##"
+   ],
+   "words": [
+    {
+     "answer": "BALEIA",
+     "clue": "O maior animal do mar",
+     "row": 3,
+     "col": 1,
+     "direction": "across",
+     "number": 4,
+     "picture": "🐳"
+    },
+    {
+     "answer": "URSINHO",
+     "clue": "Bichinho de pelúcia",
+     "row": 5,
+     "col": 0,
+     "direction": "across",
+     "number": 5,
+     "picture": "🧸"
+    },
+    {
+     "answer": "TAMBOR",
+     "clue": "A gente bate nele",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🥁"
+    },
+    {
+     "answer": "PERNA",
+     "clue": "Usamos para andar",
+     "row": 2,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "🦵"
+    },
+    {
+     "answer": "SAPO",
+     "clue": "É verde e pula",
+     "row": 2,
+     "col": 6,
+     "direction": "down",
+     "number": 3,
+     "picture": "🐸"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 8,
+   "grid": [
+    "##M#L###",
+    "##I#E##B",
+    "GOLFINHO",
+    "##H#T##L",
+    "##OVELHA"
+   ],
+   "words": [
+    {
+     "answer": "GOLFINHO",
+     "clue": "Bicho do mar esperto",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🐬"
+    },
+    {
+     "answer": "OVELHA",
+     "clue": "Tem lã branquinha",
+     "row": 4,
+     "col": 2,
+     "direction": "across",
+     "number": 5,
+     "picture": "🐑"
+    },
+    {
+     "answer": "MILHO",
+     "clue": "Grãos amarelos",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 1,
+     "picture": "🌽"
+    },
+    {
+     "answer": "LEITE",
+     "clue": "Bebida branca",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "🥛"
+    },
+    {
+     "answer": "BOLA",
+     "clue": "Jogamos futebol com ela",
+     "row": 1,
+     "col": 7,
+     "direction": "down",
+     "number": 3,
+     "picture": "⚽"
+    }
+   ]
+  },
+  {
+   "rows": 6,
+   "cols": 7,
+   "grid": [
+    "##A###R",
+    "CORACAO",
+    "##V#H#S",
+    "#CORUJA",
+    "##R#V##",
+    "##E#A##"
+   ],
+   "words": [
+    {
+     "answer": "CORACAO",
+     "clue": "Símbolo do amor",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "❤️"
+    },
+    {
+     "answer": "CORUJA",
+     "clue": "Fica acordada à noite",
+     "row": 3,
+     "col": 1,
+     "direction": "across",
+     "number": 5,
+     "picture": "🦉"
+    },
+    {
+     "answer": "ARVORE",
+     "clue": "Tem folhas verdes",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 1,
+     "picture": "🌳"
+    },
+    {
+     "answer": "ROSA",
+     "clue": "Uma flor bonita",
+     "row": 0,
+     "col": 6,
+     "direction": "down",
+     "number": 2,
+     "picture": "🌹"
+    },
+    {
+     "answer": "CHUVA",
+     "clue": "Água que cai da nuvem",
+     "row": 1,
+     "col": 4,
+     "direction": "down",
+     "number": 4,
+     "picture": "🌧️"
+    }
+   ]
+  },
+  {
+   "rows": 8,
+   "cols": 7,
+   "grid": [
+    "####C##",
+    "####O#M",
+    "##POLVO",
+    "##A#H#R",
+    "ESTRELA",
+    "##O#R#N",
+    "######G",
+    "######O"
+   ],
+   "words": [
+    {
+     "answer": "POLVO",
+     "clue": "Tem oito braços",
+     "row": 2,
+     "col": 2,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐙"
+    },
+    {
+     "answer": "ESTRELA",
+     "clue": "Brilha no céu",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "⭐"
+    },
+    {
+     "answer": "COLHER",
+     "clue": "Para tomar sopa",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 1,
+     "picture": "🥄"
+    },
+    {
+     "answer": "MORANGO",
+     "clue": "Frutinha vermelha",
+     "row": 1,
+     "col": 6,
+     "direction": "down",
+     "number": 2,
+     "picture": "🍓"
+    },
+    {
+     "answer": "PATO",
+     "clue": "Nada na lagoa",
+     "row": 2,
+     "col": 2,
+     "direction": "down",
+     "number": 3,
+     "picture": "🦆"
+    }
+   ]
+  },
+  {
+   "rows": 7,
+   "cols": 7,
+   "grid": [
+    "####C##",
+    "#MACACO",
+    "#A##D#R",
+    "FOGUETE",
+    "####I#L",
+    "####R#H",
+    "####A#A"
+   ],
+   "words": [
+    {
+     "answer": "MACACO",
+     "clue": "Adora banana",
+     "row": 1,
+     "col": 1,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐒"
+    },
+    {
+     "answer": "FOGUETE",
+     "clue": "Vai para o espaço",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🚀"
+    },
+    {
+     "answer": "CADEIRA",
+     "clue": "Sentamos nela",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 1,
+     "picture": "🪑"
+    },
+    {
+     "answer": "MAO",
+     "clue": "Tem cinco dedos",
+     "row": 1,
+     "col": 1,
+     "direction": "down",
+     "number": 2,
+     "picture": "✋"
+    },
+    {
+     "answer": "ORELHA",
+     "clue": "Usamos para ouvir",
+     "row": 1,
+     "col": 6,
+     "direction": "down",
+     "number": 3,
+     "picture": "👂"
+    }
+   ]
+  }
+ ]
+}

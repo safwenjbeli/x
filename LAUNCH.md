@@ -48,7 +48,7 @@ The key proves future updates come from you. **If you lose it, you can never upd
 
 ## Step 6 — Google Play Console (45 minutes)
 1. play.google.com/console → create a developer account (one-time **$25**, identity verification can take a few days).
-2. *Create app*: name **اوس جنا - كلمات متقاطعة**, default language **Arabic**, **Game**, **Free**.
+2. *Create app*: name **Aws Jana - Palavras Cruzadas** (Portuguese is the main store language), default language **Arabic**, **Game**, **Free**.
 3. *Dashboard → Set up your app*: fill every task using `store/listing.md`:
    privacy policy link (Step 3), app access (*all functionality available without special access*),
    ads (**No**), content rating, target audience (include children's ages, so the Families policy applies:

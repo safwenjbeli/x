@@ -1,0 +1,1792 @@
+{
+ "title": "للصغار",
+ "levels": [
+  {
+   "rows": 3,
+   "cols": 6,
+   "grid": [
+    "###C##",
+    "###L##",
+    "BATEAU"
+   ],
+   "words": [
+    {
+     "answer": "BATEAU",
+     "clue": "Il navigue sur la mer",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🚢"
+    },
+    {
+     "answer": "CLE",
+     "clue": "Elle ouvre la porte",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 1,
+     "picture": "🔑"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 6,
+   "grid": [
+    "#####M",
+    "ETOILE",
+    "#####R"
+   ],
+   "words": [
+    {
+     "answer": "ETOILE",
+     "clue": "Elle brille dans le ciel",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "⭐"
+    },
+    {
+     "answer": "MER",
+     "clue": "Beaucoup d'eau bleue",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 1,
+     "picture": "🌊"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 6,
+   "grid": [
+    "SOLEIL",
+    "#####I",
+    "#####T"
+   ],
+   "words": [
+    {
+     "answer": "SOLEIL",
+     "clue": "Il brille le jour",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "☀️"
+    },
+    {
+     "answer": "LIT",
+     "clue": "On dort dedans",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 2,
+     "picture": "🛏️"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 6,
+   "grid": [
+    "###F##",
+    "REVEIL",
+    "###U##"
+   ],
+   "words": [
+    {
+     "answer": "REVEIL",
+     "clue": "Il sonne le matin",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "⏰"
+    },
+    {
+     "answer": "FEU",
+     "clue": "Chaud, on ne le touche pas",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 1,
+     "picture": "🔥"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 6,
+   "grid": [
+    "##O###",
+    "##U###",
+    "BARQUE",
+    "##S###"
+   ],
+   "words": [
+    {
+     "answer": "BARQUE",
+     "clue": "Un petit bateau",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🛶"
+    },
+    {
+     "answer": "OURS",
+     "clue": "Il aime le miel",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 1,
+     "picture": "🐻"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 6,
+   "grid": [
+    "####M#",
+    "CADEAU",
+    "####I#",
+    "####N#"
+   ],
+   "words": [
+    {
+     "answer": "CADEAU",
+     "clue": "On l'offre pour la fête",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🎁"
+    },
+    {
+     "answer": "MAIN",
+     "clue": "Elle a cinq doigts",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 1,
+     "picture": "✋"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 6,
+   "grid": [
+    "MAISON",
+    "####E#",
+    "####I#",
+    "####L#"
+   ],
+   "words": [
+    {
+     "answer": "MAISON",
+     "clue": "On y habite",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "🏠"
+    },
+    {
+     "answer": "OEIL",
+     "clue": "On voit avec",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "👁️"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 6,
+   "grid": [
+    "C##N##",
+    "OISEAU",
+    "Q##Z##"
+   ],
+   "words": [
+    {
+     "answer": "OISEAU",
+     "clue": "Il chante dans l'arbre",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐦"
+    },
+    {
+     "answer": "COQ",
+     "clue": "Il chante le matin",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "🐓"
+    },
+    {
+     "answer": "NEZ",
+     "clue": "On sent avec",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 2,
+     "picture": "👃"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 6,
+   "grid": [
+    "###L#O",
+    "GIRAFE",
+    "###I#U",
+    "###T#F"
+   ],
+   "words": [
+    {
+     "answer": "GIRAFE",
+     "clue": "Son cou est très long",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🦒"
+    },
+    {
+     "answer": "LAIT",
+     "clue": "Une boisson blanche",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 1,
+     "picture": "🥛"
+    },
+    {
+     "answer": "OEUF",
+     "clue": "La poule le pond",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 2,
+     "picture": "🥚"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 7,
+   "grid": [
+    "#BOUCHE",
+    "#U#####",
+    "TSHIRT#"
+   ],
+   "words": [
+    {
+     "answer": "BOUCHE",
+     "clue": "On mange avec",
+     "row": 0,
+     "col": 1,
+     "direction": "across",
+     "number": 1,
+     "picture": "👄"
+    },
+    {
+     "answer": "TSHIRT",
+     "clue": "On le porte chaque jour",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "👕"
+    },
+    {
+     "answer": "BUS",
+     "clue": "Il nous emmène à l'école",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🚌"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 7,
+   "grid": [
+    "VACHE##",
+    "##H####",
+    "#BANANE",
+    "##T####"
+   ],
+   "words": [
+    {
+     "answer": "VACHE",
+     "clue": "Elle nous donne du lait",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "🐄"
+    },
+    {
+     "answer": "BANANE",
+     "clue": "Un fruit jaune et long",
+     "row": 2,
+     "col": 1,
+     "direction": "across",
+     "number": 3,
+     "picture": "🍌"
+    },
+    {
+     "answer": "CHAT",
+     "clue": "Il fait miaou",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 2,
+     "picture": "🐱"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 6,
+   "grid": [
+    "#R##L#",
+    "TORTUE",
+    "#S##N#",
+    "#E##E#"
+   ],
+   "words": [
+    {
+     "answer": "TORTUE",
+     "clue": "Elle marche lentement",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐢"
+    },
+    {
+     "answer": "ROSE",
+     "clue": "Une belle fleur",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🌹"
+    },
+    {
+     "answer": "LUNE",
+     "clue": "Elle brille la nuit",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "🌙"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 7,
+   "grid": [
+    "##M####",
+    "#CITRON",
+    "##E####",
+    "BALLON#"
+   ],
+   "words": [
+    {
+     "answer": "CITRON",
+     "clue": "Jaune et acide",
+     "row": 1,
+     "col": 1,
+     "direction": "across",
+     "number": 2,
+     "picture": "🍋"
+    },
+    {
+     "answer": "BALLON",
+     "clue": "On joue au foot avec",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "⚽"
+    },
+    {
+     "answer": "MIEL",
+     "clue": "Sucré, fait par l'abeille",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 1,
+     "picture": "🍯"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 7,
+   "grid": [
+    "#####L#",
+    "#SOURIS",
+    "#####O#",
+    "SERPENT"
+   ],
+   "words": [
+    {
+     "answer": "SOURIS",
+     "clue": "Elle aime le fromage",
+     "row": 1,
+     "col": 1,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐭"
+    },
+    {
+     "answer": "SERPENT",
+     "clue": "Il n'a pas de pattes",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐍"
+    },
+    {
+     "answer": "LION",
+     "clue": "Le roi de la jungle",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 1,
+     "picture": "🦁"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 7,
+   "grid": [
+    "#T#H###",
+    "#R#I###",
+    "TAMBOUR",
+    "#I#O###",
+    "#N#U###"
+   ],
+   "words": [
+    {
+     "answer": "TAMBOUR",
+     "clue": "On tape dessus",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🥁"
+    },
+    {
+     "answer": "TRAIN",
+     "clue": "Il roule sur des rails",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🚆"
+    },
+    {
+     "answer": "HIBOU",
+     "clue": "Il veille la nuit",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 2,
+     "picture": "🦉"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 7,
+   "grid": [
+    "##JAMBE",
+    "####A##",
+    "####I##",
+    "POISSON"
+   ],
+   "words": [
+    {
+     "answer": "JAMBE",
+     "clue": "On marche avec",
+     "row": 0,
+     "col": 2,
+     "direction": "across",
+     "number": 1,
+     "picture": "🦵"
+    },
+    {
+     "answer": "POISSON",
+     "clue": "Il nage dans l'eau",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐟"
+    },
+    {
+     "answer": "MAIS",
+     "clue": "Des grains jaunes",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "🌽"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 6,
+   "grid": [
+    "#C####",
+    "MOUTON",
+    "#E####",
+    "FUSEE#",
+    "#R####"
+   ],
+   "words": [
+    {
+     "answer": "MOUTON",
+     "clue": "Il a de la laine blanche",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐑"
+    },
+    {
+     "answer": "FUSEE",
+     "clue": "Elle va dans l'espace",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🚀"
+    },
+    {
+     "answer": "COEUR",
+     "clue": "Le signe de l'amour",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "❤️"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 7,
+   "grid": [
+    "###V###",
+    "#FLEUR#",
+    "###L###",
+    "CAROTTE"
+   ],
+   "words": [
+    {
+     "answer": "FLEUR",
+     "clue": "Elle pousse au jardin",
+     "row": 1,
+     "col": 1,
+     "direction": "across",
+     "number": 2,
+     "picture": "🌼"
+    },
+    {
+     "answer": "CAROTTE",
+     "clue": "Un légume orange",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🥕"
+    },
+    {
+     "answer": "VELO",
+     "clue": "Il a deux roues",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 1,
+     "picture": "🚲"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 7,
+   "grid": [
+    "##LAPIN",
+    "####A##",
+    "PALMIER",
+    "####N##"
+   ],
+   "words": [
+    {
+     "answer": "LAPIN",
+     "clue": "Il a de longues oreilles",
+     "row": 0,
+     "col": 2,
+     "direction": "across",
+     "number": 1,
+     "picture": "🐰"
+    },
+    {
+     "answer": "PALMIER",
+     "clue": "L'arbre des dattes",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🌴"
+    },
+    {
+     "answer": "PAIN",
+     "clue": "On en mange chaque jour",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "🍞"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 7,
+   "grid": [
+    "#####A#",
+    "#####V#",
+    "DAUPHIN",
+    "#####O#",
+    "CRAYON#"
+   ],
+   "words": [
+    {
+     "answer": "DAUPHIN",
+     "clue": "Un animal marin malin",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐬"
+    },
+    {
+     "answer": "CRAYON",
+     "clue": "On écrit avec",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "✏️"
+    },
+    {
+     "answer": "AVION",
+     "clue": "Il vole dans le ciel",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 1,
+     "picture": "✈️"
+    }
+   ]
+  },
+  {
+   "rows": 7,
+   "cols": 7,
+   "grid": [
+    "#####N#",
+    "##G##U#",
+    "CHAMEAU",
+    "##T##G#",
+    "#NEIGE#",
+    "##A####",
+    "##U####"
+   ],
+   "words": [
+    {
+     "answer": "CHAMEAU",
+     "clue": "Le bateau du désert",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐪"
+    },
+    {
+     "answer": "NEIGE",
+     "clue": "Blanche et froide",
+     "row": 4,
+     "col": 1,
+     "direction": "across",
+     "number": 4,
+     "picture": "❄️"
+    },
+    {
+     "answer": "NUAGE",
+     "clue": "Blanc dans le ciel",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 1,
+     "picture": "☁️"
+    },
+    {
+     "answer": "GATEAU",
+     "clue": "Pour l'anniversaire",
+     "row": 1,
+     "col": 2,
+     "direction": "down",
+     "number": 2,
+     "picture": "🎂"
+    }
+   ]
+  },
+  {
+   "rows": 7,
+   "cols": 6,
+   "grid": [
+    "#####C",
+    "#####E",
+    "#P###R",
+    "FOURMI",
+    "#R###S",
+    "#TIGRE",
+    "#E####"
+   ],
+   "words": [
+    {
+     "answer": "FOURMI",
+     "clue": "Petit insecte qui travaille",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐜"
+    },
+    {
+     "answer": "TIGRE",
+     "clue": "Un grand chat rayé",
+     "row": 5,
+     "col": 1,
+     "direction": "across",
+     "number": 4,
+     "picture": "🐯"
+    },
+    {
+     "answer": "CERISE",
+     "clue": "Petit fruit rouge à noyau",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 1,
+     "picture": "🍒"
+    },
+    {
+     "answer": "PORTE",
+     "clue": "On l'ouvre pour entrer",
+     "row": 2,
+     "col": 1,
+     "direction": "down",
+     "number": 2,
+     "picture": "🚪"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 7,
+   "grid": [
+    "AMPOULE",
+    "R####I#",
+    "BASKET#",
+    "R######",
+    "E######"
+   ],
+   "words": [
+    {
+     "answer": "AMPOULE",
+     "clue": "Elle éclaire la pièce",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "💡"
+    },
+    {
+     "answer": "BASKET",
+     "clue": "Une chaussure de sport",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "👟"
+    },
+    {
+     "answer": "ARBRE",
+     "clue": "Il a des feuilles vertes",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "🌳"
+    },
+    {
+     "answer": "LIT",
+     "clue": "On dort dedans",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 2,
+     "picture": "🛏️"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 8,
+   "grid": [
+    "###P####",
+    "###LIVRE",
+    "###U#E##",
+    "OREILLE#",
+    "###E#O##"
+   ],
+   "words": [
+    {
+     "answer": "LIVRE",
+     "clue": "On le lit",
+     "row": 1,
+     "col": 3,
+     "direction": "across",
+     "number": 2,
+     "picture": "📖"
+    },
+    {
+     "answer": "OREILLE",
+     "clue": "On entend avec",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "👂"
+    },
+    {
+     "answer": "PLUIE",
+     "clue": "L'eau qui tombe du nuage",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 1,
+     "picture": "🌧️"
+    },
+    {
+     "answer": "VELO",
+     "clue": "Il a deux roues",
+     "row": 1,
+     "col": 5,
+     "direction": "down",
+     "number": 3,
+     "picture": "🚲"
+    }
+   ]
+  },
+  {
+   "rows": 6,
+   "cols": 7,
+   "grid": [
+    "####C##",
+    "####H##",
+    "####A##",
+    "BALEINE",
+    "U###S##",
+    "SINGE##"
+   ],
+   "words": [
+    {
+     "answer": "BALEINE",
+     "clue": "Le plus gros animal de la mer",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐳"
+    },
+    {
+     "answer": "SINGE",
+     "clue": "Il adore les bananes",
+     "row": 5,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐒"
+    },
+    {
+     "answer": "CHAISE",
+     "clue": "On s'assoit dessus",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 1,
+     "picture": "🪑"
+    },
+    {
+     "answer": "BUS",
+     "clue": "Il nous emmène à l'école",
+     "row": 3,
+     "col": 0,
+     "direction": "down",
+     "number": 2,
+     "picture": "🚌"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 8,
+   "grid": [
+    "###POMME",
+    "###O#E##",
+    "PIEUVRE#",
+    "###L####",
+    "###E####"
+   ],
+   "words": [
+    {
+     "answer": "POMME",
+     "clue": "Un fruit rouge",
+     "row": 0,
+     "col": 3,
+     "direction": "across",
+     "number": 1,
+     "picture": "🍎"
+    },
+    {
+     "answer": "PIEUVRE",
+     "clue": "Elle a huit bras",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐙"
+    },
+    {
+     "answer": "POULE",
+     "clue": "Elle pond des œufs",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 1,
+     "picture": "🐔"
+    },
+    {
+     "answer": "MER",
+     "clue": "Beaucoup d'eau bleue",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 2,
+     "picture": "🌊"
+    }
+   ]
+  },
+  {
+   "rows": 8,
+   "cols": 8,
+   "grid": [
+    "PASTEQUE",
+    "##I#L###",
+    "TENTE###",
+    "##G#P###",
+    "##E#H###",
+    "####A###",
+    "####N###",
+    "####T###"
+   ],
+   "words": [
+    {
+     "answer": "PASTEQUE",
+     "clue": "Rouge à l'intérieur",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "🍉"
+    },
+    {
+     "answer": "TENTE",
+     "clue": "Une maison en tissu",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "⛺"
+    },
+    {
+     "answer": "SINGE",
+     "clue": "Il adore les bananes",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 2,
+     "picture": "🐒"
+    },
+    {
+     "answer": "ELEPHANT",
+     "clue": "Il a une longue trompe",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 3,
+     "picture": "🐘"
+    }
+   ]
+  },
+  {
+   "rows": 6,
+   "cols": 8,
+   "grid": [
+    "#R##R###",
+    "MONTAGNE",
+    "#S##I###",
+    "HERISSON",
+    "####I###",
+    "####N###"
+   ],
+   "words": [
+    {
+     "answer": "MONTAGNE",
+     "clue": "Elle est très haute",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "⛰️"
+    },
+    {
+     "answer": "HERISSON",
+     "clue": "Il a des piquants",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🦔"
+    },
+    {
+     "answer": "ROSE",
+     "clue": "Une belle fleur",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🌹"
+    },
+    {
+     "answer": "RAISIN",
+     "clue": "Des fruits en grappe",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "🍇"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 8,
+   "grid": [
+    "CLOCHE##",
+    "H#######",
+    "I####F##",
+    "E####E##",
+    "NOUNOURS"
+   ],
+   "words": [
+    {
+     "answer": "CLOCHE",
+     "clue": "Elle fait ding dong",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "🔔"
+    },
+    {
+     "answer": "NOUNOURS",
+     "clue": "Un ours en peluche",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🧸"
+    },
+    {
+     "answer": "CHIEN",
+     "clue": "Il fait ouaf ouaf",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "🐶"
+    },
+    {
+     "answer": "FEU",
+     "clue": "Chaud, on ne le touche pas",
+     "row": 2,
+     "col": 5,
+     "direction": "down",
+     "number": 2,
+     "picture": "🔥"
+    }
+   ]
+  },
+  {
+   "rows": 7,
+   "cols": 8,
+   "grid": [
+    "####A###",
+    "####B###",
+    "##CHEVAL",
+    "####I##I",
+    "####L##O",
+    "PAPILLON",
+    "####E###"
+   ],
+   "words": [
+    {
+     "answer": "CHEVAL",
+     "clue": "On monte sur son dos",
+     "row": 2,
+     "col": 2,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐴"
+    },
+    {
+     "answer": "PAPILLON",
+     "clue": "Ses ailes sont colorées",
+     "row": 5,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🦋"
+    },
+    {
+     "answer": "ABEILLE",
+     "clue": "Elle fait du miel",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 1,
+     "picture": "🐝"
+    },
+    {
+     "answer": "LION",
+     "clue": "Le roi de la jungle",
+     "row": 2,
+     "col": 7,
+     "direction": "down",
+     "number": 3,
+     "picture": "🦁"
+    }
+   ]
+  },
+  {
+   "rows": 8,
+   "cols": 8,
+   "grid": [
+    "###E####",
+    "###S####",
+    "###C####",
+    "###A####",
+    "COURONNE",
+    "H##G####",
+    "AVION###",
+    "T##T####"
+   ],
+   "words": [
+    {
+     "answer": "COURONNE",
+     "clue": "Le roi la porte",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "👑"
+    },
+    {
+     "answer": "AVION",
+     "clue": "Il vole dans le ciel",
+     "row": 6,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "✈️"
+    },
+    {
+     "answer": "ESCARGOT",
+     "clue": "Il porte sa maison",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 1,
+     "picture": "🐌"
+    },
+    {
+     "answer": "CHAT",
+     "clue": "Il fait miaou",
+     "row": 4,
+     "col": 0,
+     "direction": "down",
+     "number": 2,
+     "picture": "🐱"
+    }
+   ]
+  },
+  {
+   "rows": 6,
+   "cols": 8,
+   "grid": [
+    "####F###",
+    "####R###",
+    "FROMAGE#",
+    "##U#I###",
+    "HERISSON",
+    "##S#E###"
+   ],
+   "words": [
+    {
+     "answer": "FROMAGE",
+     "clue": "La souris l'adore",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🧀"
+    },
+    {
+     "answer": "HERISSON",
+     "clue": "Il a des piquants",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🦔"
+    },
+    {
+     "answer": "FRAISE",
+     "clue": "Petit fruit rouge",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 1,
+     "picture": "🍓"
+    },
+    {
+     "answer": "OURS",
+     "clue": "Il aime le miel",
+     "row": 2,
+     "col": 2,
+     "direction": "down",
+     "number": 3,
+     "picture": "🐻"
+    }
+   ]
+  },
+  {
+   "rows": 8,
+   "cols": 8,
+   "grid": [
+    "######C#",
+    "######U#",
+    "######I#",
+    "#AMPOULE",
+    "##A###L#",
+    "VOITURE#",
+    "##N###R#",
+    "######E#"
+   ],
+   "words": [
+    {
+     "answer": "AMPOULE",
+     "clue": "Elle éclaire la pièce",
+     "row": 3,
+     "col": 1,
+     "direction": "across",
+     "number": 2,
+     "picture": "💡"
+    },
+    {
+     "answer": "VOITURE",
+     "clue": "Elle a quatre roues",
+     "row": 5,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🚗"
+    },
+    {
+     "answer": "CUILLERE",
+     "clue": "Pour manger la soupe",
+     "row": 0,
+     "col": 6,
+     "direction": "down",
+     "number": 1,
+     "picture": "🥄"
+    },
+    {
+     "answer": "MAIN",
+     "clue": "Elle a cinq doigts",
+     "row": 3,
+     "col": 2,
+     "direction": "down",
+     "number": 3,
+     "picture": "✋"
+    }
+   ]
+  },
+  {
+   "rows": 7,
+   "cols": 9,
+   "grid": [
+    "##P######",
+    "##ABEILLE",
+    "##I#T#A##",
+    "PINGOUIN#",
+    "####I#T##",
+    "####L####",
+    "####E####"
+   ],
+   "words": [
+    {
+     "answer": "ABEILLE",
+     "clue": "Elle fait du miel",
+     "row": 1,
+     "col": 2,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐝"
+    },
+    {
+     "answer": "PINGOUIN",
+     "clue": "Il vit dans la glace",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 5,
+     "picture": "🐧"
+    },
+    {
+     "answer": "PAIN",
+     "clue": "On en mange chaque jour",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 1,
+     "picture": "🍞"
+    },
+    {
+     "answer": "ETOILE",
+     "clue": "Elle brille dans le ciel",
+     "row": 1,
+     "col": 4,
+     "direction": "down",
+     "number": 3,
+     "picture": "⭐"
+    },
+    {
+     "answer": "LAIT",
+     "clue": "Une boisson blanche",
+     "row": 1,
+     "col": 6,
+     "direction": "down",
+     "number": 4,
+     "picture": "🥛"
+    }
+   ]
+  },
+  {
+   "rows": 6,
+   "cols": 8,
+   "grid": [
+    "##G#####",
+    "CRAYON##",
+    "L#T##U##",
+    "ELEPHANT",
+    "##A##G##",
+    "##U##E##"
+   ],
+   "words": [
+    {
+     "answer": "CRAYON",
+     "clue": "On écrit avec",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "✏️"
+    },
+    {
+     "answer": "ELEPHANT",
+     "clue": "Il a une longue trompe",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🐘"
+    },
+    {
+     "answer": "GATEAU",
+     "clue": "Pour l'anniversaire",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 1,
+     "picture": "🎂"
+    },
+    {
+     "answer": "CLE",
+     "clue": "Elle ouvre la porte",
+     "row": 1,
+     "col": 0,
+     "direction": "down",
+     "number": 2,
+     "picture": "🔑"
+    },
+    {
+     "answer": "NUAGE",
+     "clue": "Blanc dans le ciel",
+     "row": 1,
+     "col": 5,
+     "direction": "down",
+     "number": 3,
+     "picture": "☁️"
+    }
+   ]
+  },
+  {
+   "rows": 6,
+   "cols": 7,
+   "grid": [
+    "######C",
+    "#COQ##A",
+    "##E#M#N",
+    "##I#A#A",
+    "PALMIER",
+    "####S#D"
+   ],
+   "words": [
+    {
+     "answer": "COQ",
+     "clue": "Il chante le matin",
+     "row": 1,
+     "col": 1,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐓"
+    },
+    {
+     "answer": "PALMIER",
+     "clue": "L'arbre des dattes",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "number": 5,
+     "picture": "🌴"
+    },
+    {
+     "answer": "CANARD",
+     "clue": "Il nage dans la mare",
+     "row": 0,
+     "col": 6,
+     "direction": "down",
+     "number": 1,
+     "picture": "🦆"
+    },
+    {
+     "answer": "OEIL",
+     "clue": "On voit avec",
+     "row": 1,
+     "col": 2,
+     "direction": "down",
+     "number": 3,
+     "picture": "👁️"
+    },
+    {
+     "answer": "MAIS",
+     "clue": "Des grains jaunes",
+     "row": 2,
+     "col": 4,
+     "direction": "down",
+     "number": 4,
+     "picture": "🌽"
+    }
+   ]
+  },
+  {
+   "rows": 7,
+   "cols": 6,
+   "grid": [
+    "#B####",
+    "#A####",
+    "#LAPIN",
+    "#L#O#E",
+    "FOURMI",
+    "#N#T#G",
+    "###E#E"
+   ],
+   "words": [
+    {
+     "answer": "LAPIN",
+     "clue": "Il a de longues oreilles",
+     "row": 2,
+     "col": 1,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐰"
+    },
+    {
+     "answer": "FOURMI",
+     "clue": "Petit insecte qui travaille",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "number": 5,
+     "picture": "🐜"
+    },
+    {
+     "answer": "BALLON",
+     "clue": "On joue au foot avec",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "⚽"
+    },
+    {
+     "answer": "PORTE",
+     "clue": "On l'ouvre pour entrer",
+     "row": 2,
+     "col": 3,
+     "direction": "down",
+     "number": 3,
+     "picture": "🚪"
+    },
+    {
+     "answer": "NEIGE",
+     "clue": "Blanche et froide",
+     "row": 2,
+     "col": 5,
+     "direction": "down",
+     "number": 4,
+     "picture": "❄️"
+    }
+   ]
+  },
+  {
+   "rows": 8,
+   "cols": 8,
+   "grid": [
+    "####T###",
+    "####A##L",
+    "#CHAMEAU",
+    "#L##B##N",
+    "COURONNE",
+    "#C##U###",
+    "#H##R###",
+    "#E######"
+   ],
+   "words": [
+    {
+     "answer": "CHAMEAU",
+     "clue": "Le bateau du désert",
+     "row": 2,
+     "col": 1,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐪"
+    },
+    {
+     "answer": "COURONNE",
+     "clue": "Le roi la porte",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "👑"
+    },
+    {
+     "answer": "TAMBOUR",
+     "clue": "On tape dessus",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 1,
+     "picture": "🥁"
+    },
+    {
+     "answer": "LUNE",
+     "clue": "Elle brille la nuit",
+     "row": 1,
+     "col": 7,
+     "direction": "down",
+     "number": 2,
+     "picture": "🌙"
+    },
+    {
+     "answer": "CLOCHE",
+     "clue": "Elle fait ding dong",
+     "row": 2,
+     "col": 1,
+     "direction": "down",
+     "number": 3,
+     "picture": "🔔"
+    }
+   ]
+  },
+  {
+   "rows": 6,
+   "cols": 8,
+   "grid": [
+    "###G####",
+    "TSHIRT##",
+    "###R#I##",
+    "ESCARGOT",
+    "###F#R##",
+    "##REVEIL"
+   ],
+   "words": [
+    {
+     "answer": "TSHIRT",
+     "clue": "On le porte chaque jour",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "👕"
+    },
+    {
+     "answer": "ESCARGOT",
+     "clue": "Il porte sa maison",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🐌"
+    },
+    {
+     "answer": "REVEIL",
+     "clue": "Il sonne le matin",
+     "row": 5,
+     "col": 2,
+     "direction": "across",
+     "number": 5,
+     "picture": "⏰"
+    },
+    {
+     "answer": "GIRAFE",
+     "clue": "Son cou est très long",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 1,
+     "picture": "🦒"
+    },
+    {
+     "answer": "TIGRE",
+     "clue": "Un grand chat rayé",
+     "row": 1,
+     "col": 5,
+     "direction": "down",
+     "number": 3,
+     "picture": "🐯"
+    }
+   ]
+  },
+  {
+   "rows": 7,
+   "cols": 7,
+   "grid": [
+    "######B",
+    "######A",
+    "####V#L",
+    "FROMAGE",
+    "##E#C#I",
+    "DAUPHIN",
+    "##F#E#E"
+   ],
+   "words": [
+    {
+     "answer": "FROMAGE",
+     "clue": "La souris l'adore",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🧀"
+    },
+    {
+     "answer": "DAUPHIN",
+     "clue": "Un animal marin malin",
+     "row": 5,
+     "col": 0,
+     "direction": "across",
+     "number": 5,
+     "picture": "🐬"
+    },
+    {
+     "answer": "BALEINE",
+     "clue": "Le plus gros animal de la mer",
+     "row": 0,
+     "col": 6,
+     "direction": "down",
+     "number": 1,
+     "picture": "🐳"
+    },
+    {
+     "answer": "VACHE",
+     "clue": "Elle nous donne du lait",
+     "row": 2,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "🐄"
+    },
+    {
+     "answer": "OEUF",
+     "clue": "La poule le pond",
+     "row": 3,
+     "col": 2,
+     "direction": "down",
+     "number": 4,
+     "picture": "🥚"
+    }
+   ]
+  }
+ ]
+}

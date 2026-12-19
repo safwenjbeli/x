@@ -8,3 +8,9 @@ android/.gradle/
 android/local.properties
 tools/__pycache__/
 .DS_Store
+*.aab
+*.apk
+android/.idea/
+android/capacitor-cordova-android-plugins/build/
+*.log
+android/app/release/

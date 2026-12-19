@@ -6,7 +6,13 @@ Words come back across levels (there are about 100 picture words), least-used fi
 """
 import json, os, random, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from kids_bank import WORDS
+LANG = sys.argv[2] if len(sys.argv) > 2 else "ar"
+if LANG == "ar":
+    from kids_bank import WORDS
+else:
+    from kids_i18n import words
+    WORDS = words(LANG)
+EXTRA = 0 if LANG == "ar" else 2   # Latin-script words are longer
 from xw import build, finalize
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -18,8 +24,8 @@ prev = set()
 out = []
 for L in range(1, COUNT + 1):
     target = 2 + round((L - 1) * 3 / (COUNT - 1))      # 2 -> 5 words
-    maxsize = 5 + round((L - 1) * 2 / (COUNT - 1))     # 5x5 -> 7x7
-    maxlen = 4 if L <= COUNT // 3 else 5 if L <= 2 * COUNT // 3 else 6
+    maxsize = 5 + EXTRA + round((L - 1) * 2 / (COUNT - 1))     # 5x5 -> 7x7 (Latin: 7x7 -> 9x9)
+    maxlen = (4 if L <= COUNT // 3 else 5 if L <= 2 * COUNT // 3 else 6) + EXTRA
     best = None
     for trial in range(200):
         cand = [(w, c) for w, c, p in WORDS if len(w) <= min(maxlen, maxsize) and w not in prev]
@@ -47,7 +53,7 @@ for L in range(1, COUNT + 1):
     out.append({"rows": rows, "cols": cols, "grid": g,
                 "words": [dict(w, picture=PIC[w["answer"]]) for w in words]})
 
-json.dump({"title": "للصغار", "levels": out}, open(os.path.join(ROOT, "levels", "levels_kids.json"), "w", encoding="utf-8"),
+json.dump({"title": "للصغار", "levels": out}, open(os.path.join(ROOT, "levels", "levels_kids.json" if LANG == "ar" else f"levels_kids_{LANG}.json"), "w", encoding="utf-8"),
           ensure_ascii=False, indent=1)
 print(f"{len(out)} kids levels; words per level: {[len(l['words']) for l in out]}; max grid {max(max(l['rows'], l['cols']) for l in out)}")
 print(f"distinct words used: {sum(1 for v in uses.values() if v)} of {len(uses)}")

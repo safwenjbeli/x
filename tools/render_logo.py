@@ -9,7 +9,8 @@ from PIL import Image, ImageDraw
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FD = os.path.join(ROOT, "www", "fonts")
 FF = "".join(f"@font-face{{font-family:R;font-weight:{w};src:url(data:font/woff2;base64,"
-             f"{base64.b64encode(open(f'{FD}/rubik-arabic-{w}-normal.woff2','rb').read()).decode()})}}" for w in (700, 900))
+             f"{base64.b64encode(open(f'{FD}/rubik-arabic-{w}-normal.woff2','rb').read()).decode()})}}" for w in (700, 900)) + "".join(f"@font-face{{font-family:R;font-weight:{w};src:url(data:font/woff2;base64,"
+             f"{base64.b64encode(open(f'{FD}/rubik-latin-{w}-normal.woff2','rb').read()).decode()})}}" for w in (700, 900))
 
 def spark(x, y, s, c="#fff3c4"):
     return f'<path transform="translate({x} {y}) scale({s})" d="M10 0C11 7 13 9 20 10C13 11 11 13 10 20C9 13 7 11 0 10C7 9 9 7 10 0Z" fill="{c}"/>'
@@ -57,7 +58,7 @@ def splash(w, h, icon_b64):
             f'justify-items:center;font-family:R;direction:rtl}}img{{width:{s}px;height:{s}px;border-radius:{s*.22}px;'
             f'box-shadow:0 {s*.06}px {s*.16}px rgba(13,88,89,.25)}}b{{font-size:{s*.3}px;font-weight:900;color:#0d5859;margin-top:{s*.12}px}}'
             f'span{{font-size:{s*.13}px;font-weight:700;color:#e8743b}}</style><body><img src="data:image/png;base64,{icon_b64}">'
-            f'<b>اوس جنا</b><span>كلمات متقاطعة</span></body></html>')
+            f'<b>Aws Jana</b><span>Palavras Cruzadas</span></body></html>')
 
 def mask(path, shape):
     im = Image.open(path).convert("RGBA"); s = im.size[0]

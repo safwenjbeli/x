@@ -1,6 +1,36 @@
-# Store listing — اوس جنا
+# Store listing — Aws Jana (اوس جنا)
+
+Main store language: **Portuguese (Brazil)**. In Play Console, set the default language to Português (Brasil) and add Arabic, French and English as translations.
 
 Copy-paste text for Google Play (and the App Store). Character limits are Google Play's.
+
+---
+
+## Português (Brasil): main language
+
+**Nome do app** (máx. 30):
+Aws Jana - Palavras Cruzadas
+
+**Descrição curta** (máx. 80):
+Palavras cruzadas para todas as idades, com fases para crianças e desafio diário
+
+**Descrição completa** (máx. 4000):
+
+Você gosta de palavras e de desafios? Aws Jana é um jogo de palavras cruzadas tranquilo e divertido para toda a família, das crianças de 5 anos aos avós.
+
+O que você encontra no jogo:
+• 80 fases fáceis em português, que crescem aos poucos
+• Mundo das crianças: 40 fases com figuras e botões de letras grandes
+• Ouça a dica em voz alta (em aparelhos com voz em português)
+• Um desafio novo todo dia, com contador de dias seguidos
+• Correção na hora: a letra errada fica vermelha
+• Dicas quando precisar: revele uma letra ou a palavra inteira
+• Ganhe até três estrelas por fase
+• Letra grande com um toque e modo escuro automático
+• Também em árabe, francês e inglês
+• Funciona sem internet
+
+Não precisa criar conta. Nenhum dado pessoal é coletado.
 
 ---
 
@@ -19,7 +49,8 @@ Copy-paste text for Google Play (and the App Store). Character limits are Google
 ابدأ بكلمات بسيطة من حياتنا اليومية، ثم تقدّم خطوة بخطوة عبر 100 مرحلة تكبر شيئاً فشيئاً: حيوانات، فواكه، مهن، طبيعة، علوم، ومن تراثنا العربي والتونسي أيضاً.
 
 ما الذي ستجده في اللعبة:
-• 100 مرحلة سهلة ومتدرجة
+• ثلاث لغات: العربية والفرنسية والإنجليزية
+• 100 مرحلة سهلة ومتدرجة بالعربية، و80 بالفرنسية و80 بالإنجليزية
 • عالم الصغار: 40 مرحلة بالصور، وأزرار حروف كبيرة فيها فقط الحروف المطلوبة
 • استمع إلى التلميح بصوت عربي (حسب الجهاز)
 • خط كبير بضغطة واحدة لراحة العين
@@ -53,7 +84,8 @@ Love words and puzzles? Aws Jana is a calm, friendly Arabic crossword game for t
 Start with simple everyday words and move step by step through 100 levels that grow gently: animals, fruit, jobs, nature, science, and words from Arab and Tunisian heritage.
 
 What's inside:
-• 100 easy, gradually growing levels
+• Three languages: Arabic, French and English
+• 100 easy, gradually growing levels in Arabic, plus 80 in French and 80 in English
 • Kids world: 40 picture levels with big letter tiles showing only the letters needed
 • Hear the clue read aloud in Arabic (on devices with an Arabic voice)
 • Large text with one tap
@@ -69,6 +101,33 @@ What's inside:
 Great for kids and adults, for learning new words and keeping your mind sharp in a few minutes a day.
 
 No account needed. No personal data collected.
+
+---
+
+## Français
+
+**Nom de l'application** (30 max) :
+Aws Jana - Mots croisés
+
+**Description courte** (80 max) :
+Mots croisés en arabe, français et anglais, dès 5 ans, avec un défi chaque jour
+
+**Description complète** :
+
+Tu aimes les mots et les énigmes ? Aws Jana (اوس جنا) est un jeu de mots croisés calme et amusant pour toute la famille, des enfants de 5 ans aux grands-parents.
+
+Ce que tu trouveras dans le jeu :
+• Trois langues : arabe, français et anglais
+• 80 niveaux faciles en français (et 100 en arabe, 80 en anglais)
+• Le monde des petits : 40 niveaux en images, avec de grosses lettres
+• Un nouveau défi chaque jour et un compteur de jours d'affilée
+• Correction instantanée : les lettres fausses deviennent rouges
+• Des indices quand tu en as besoin
+• Jusqu'à trois étoiles par niveau
+• Gros texte en un geste, mode sombre automatique
+• Fonctionne sans internet
+
+Aucun compte nécessaire. Aucune donnée personnelle collectée.
 
 ---
 
@@ -90,7 +149,8 @@ No account needed. No personal data collected.
 
 | File | Use |
 |---|---|
-| `screenshot-1.png` … `screenshot-6.png` | Phone screenshots, 1080×1920 (upload all 6, in order) |
-| `feature-graphic-1024x500.png` | Feature graphic (required by Google Play) |
+| `pt/screenshot-1.png` … `pt/screenshot-6.png` | Phone screenshots for the main listing, Portuguese (Brazil), 1080×1920 (upload all 6, in order) |
+| `pt/feature-graphic-1024x500.png` | Feature graphic for the main listing (required by Google Play) |
+| `ar/screenshot-1.png` … `ar/screenshot-6.png`, `ar/feature-graphic-1024x500.png` | Same images in Arabic, for the Arabic translation of the listing |
 | `../www/icons/icon-512.png` | App icon, 512×512 |
 | `../www/icons/icon-1024.png` | App Store icon, 1024×1024 |

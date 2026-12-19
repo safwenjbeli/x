@@ -6753,6 +6753,7712 @@
           "number": 6
         }
       ]
+    },
+    {
+      "level": 101,
+      "world": 2,
+      "difficulty": "العالم 2 · سهل",
+      "rows": 6,
+      "cols": 5,
+      "grid": [
+        "#ب###",
+        "فراشة",
+        "#ت#ا#",
+        "#قميص",
+        "#ا###",
+        "#ل###"
+      ],
+      "words": [
+        {
+          "answer": "فراشة",
+          "clue": "حشرة بأجنحة ملونة",
+          "row": 1,
+          "col": 0,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "قميص",
+          "clue": "لباس له أزرار",
+          "row": 3,
+          "col": 1,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "برتقال",
+          "clue": "فاكهة ولون",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "شاي",
+          "clue": "مشروب ساخن من أوراق نبات",
+          "row": 1,
+          "col": 3,
+          "direction": "down",
+          "number": 3
+        }
+      ]
+    },
+    {
+      "level": 102,
+      "world": 2,
+      "difficulty": "العالم 2 · سهل",
+      "rows": 3,
+      "cols": 5,
+      "grid": [
+        "طاولة",
+        "#ن#ب#",
+        "سفينة"
+      ],
+      "words": [
+        {
+          "answer": "طاولة",
+          "clue": "نضع عليها الطعام",
+          "row": 0,
+          "col": 0,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "سفينة",
+          "clue": "مركب كبير في البحر",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "انف",
+          "clue": "نشم به",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "لبن",
+          "clue": "حليب رائب",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 3
+        }
+      ]
+    },
+    {
+      "level": 103,
+      "world": 2,
+      "difficulty": "العالم 2 · سهل",
+      "rows": 2,
+      "cols": 6,
+      "grid": [
+        "#عصفور",
+        "ام#م##"
+      ],
+      "words": [
+        {
+          "answer": "عصفور",
+          "clue": "طائر صغير يغرد",
+          "row": 0,
+          "col": 1,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "ام",
+          "clue": "الوالدة",
+          "row": 1,
+          "col": 0,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "عم",
+          "clue": "أخو الأب",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "فم",
+          "clue": "نأكل به",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 2
+        }
+      ]
+    },
+    {
+      "level": 104,
+      "world": 2,
+      "difficulty": "العالم 2 · سهل",
+      "rows": 3,
+      "cols": 6,
+      "grid": [
+        "##بقرة",
+        "##ي#ي#",
+        "مفتاح#"
+      ],
+      "words": [
+        {
+          "answer": "بقرة",
+          "clue": "تعطينا الحليب",
+          "row": 0,
+          "col": 2,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "مفتاح",
+          "clue": "يفتح القفل",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "بيت",
+          "clue": "مكان نسكن فيه",
+          "row": 0,
+          "col": 2,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "ريح",
+          "clue": "هواء يتحرك",
+          "row": 0,
+          "col": 4,
+          "direction": "down",
+          "number": 2
+        }
+      ]
+    },
+    {
+      "level": 105,
+      "world": 2,
+      "difficulty": "العالم 2 · سهل",
+      "rows": 4,
+      "cols": 5,
+      "grid": [
+        "#ارنب",
+        "#ب##ط",
+        "سيارة",
+        "#ض###"
+      ],
+      "words": [
+        {
+          "answer": "ارنب",
+          "clue": "حيوان أذناه طويلتان",
+          "row": 0,
+          "col": 1,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "سيارة",
+          "clue": "لها أربع عجلات",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "ابيض",
+          "clue": "لون الثلج",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "بطة",
+          "clue": "طائر يسبح في البركة",
+          "row": 0,
+          "col": 4,
+          "direction": "down",
+          "number": 2
+        }
+      ]
+    },
+    {
+      "level": 106,
+      "world": 2,
+      "difficulty": "العالم 2 · سهل",
+      "rows": 3,
+      "cols": 5,
+      "grid": [
+        "ليمون",
+        "##ل#ا",
+        "#احمر"
+      ],
+      "words": [
+        {
+          "answer": "ليمون",
+          "clue": "فاكهة حامضة صفراء",
+          "row": 0,
+          "col": 0,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "احمر",
+          "clue": "لون الفراولة",
+          "row": 2,
+          "col": 1,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "ملح",
+          "clue": "نضعه في الطعام",
+          "row": 0,
+          "col": 2,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "نار",
+          "clue": "تحرق وتدفئ",
+          "row": 0,
+          "col": 4,
+          "direction": "down",
+          "number": 3
+        }
+      ]
+    },
+    {
+      "level": 107,
+      "world": 2,
+      "difficulty": "العالم 2 · سهل",
+      "rows": 3,
+      "cols": 4,
+      "grid": [
+        "قبعة",
+        "ل#س#",
+        "معلم"
+      ],
+      "words": [
+        {
+          "answer": "قبعة",
+          "clue": "غطاء للرأس",
+          "row": 0,
+          "col": 0,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "معلم",
+          "clue": "يشرح الدرس",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "قلم",
+          "clue": "أداة للكتابة",
+          "row": 0,
+          "col": 0,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "عسل",
+          "clue": "يصنعه النحل",
+          "row": 0,
+          "col": 2,
+          "direction": "down",
+          "number": 2
+        }
+      ]
+    },
+    {
+      "level": 108,
+      "world": 2,
+      "difficulty": "العالم 2 · سهل",
+      "rows": 3,
+      "cols": 4,
+      "grid": [
+        "ضفدع",
+        "#ي#ن",
+        "حليب"
+      ],
+      "words": [
+        {
+          "answer": "ضفدع",
+          "clue": "يقفز في البركة وينق",
+          "row": 0,
+          "col": 0,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "حليب",
+          "clue": "شراب أبيض من البقرة",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "فيل",
+          "clue": "حيوان ضخم له خرطوم",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "عنب",
+          "clue": "فاكهة في عناقيد",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 3
+        }
+      ]
+    },
+    {
+      "level": 109,
+      "world": 2,
+      "difficulty": "العالم 2 · سهل",
+      "rows": 5,
+      "cols": 5,
+      "grid": [
+        "##نجم",
+        "####د",
+        "#قطار",
+        "#ف##س",
+        "ملعقة"
+      ],
+      "words": [
+        {
+          "answer": "نجم",
+          "clue": "يلمع في السماء ليلاً",
+          "row": 0,
+          "col": 2,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "قطار",
+          "clue": "يسير على سكة",
+          "row": 2,
+          "col": 1,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "ملعقة",
+          "clue": "نأكل بها الحساء",
+          "row": 4,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "مدرسة",
+          "clue": "مكان للتعلم",
+          "row": 0,
+          "col": 4,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "قفل",
+          "clue": "يغلق الباب",
+          "row": 2,
+          "col": 1,
+          "direction": "down",
+          "number": 3
+        }
+      ]
+    },
+    {
+      "level": 110,
+      "world": 2,
+      "difficulty": "العالم 2 · سهل",
+      "rows": 4,
+      "cols": 5,
+      "grid": [
+        "ت#ك##",
+        "ف#راس",
+        "ا#س#ن",
+        "حديقة"
+      ],
+      "words": [
+        {
+          "answer": "راس",
+          "clue": "فوق الكتفين",
+          "row": 1,
+          "col": 2,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "حديقة",
+          "clue": "فيها أشجار وورود",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "تفاح",
+          "clue": "فاكهة حمراء أو خضراء",
+          "row": 0,
+          "col": 0,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "كرسي",
+          "clue": "نجلس عليه",
+          "row": 0,
+          "col": 2,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "سنة",
+          "clue": "اثنا عشر شهراً",
+          "row": 1,
+          "col": 4,
+          "direction": "down",
+          "number": 4
+        }
+      ]
+    },
+    {
+      "level": 111,
+      "world": 2,
+      "difficulty": "العالم 2 · سهل",
+      "rows": 3,
+      "cols": 7,
+      "grid": [
+        "ذ#زجاجة",
+        "ئ##ب#د#",
+        "بطانية#"
+      ],
+      "words": [
+        {
+          "answer": "زجاجة",
+          "clue": "وعاء للماء",
+          "row": 0,
+          "col": 2,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "بطانية",
+          "clue": "غطاء دافئ للسرير",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "ذئب",
+          "clue": "يعوي في الليل",
+          "row": 0,
+          "col": 0,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "جبن",
+          "clue": "يصنع من الحليب",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "جدة",
+          "clue": "أم الأب أو الأم",
+          "row": 0,
+          "col": 5,
+          "direction": "down",
+          "number": 4
+        }
+      ]
+    },
+    {
+      "level": 112,
+      "world": 2,
+      "difficulty": "العالم 2 · سهل",
+      "rows": 4,
+      "cols": 6,
+      "grid": [
+        "###م##",
+        "ربيع#س",
+        "#ص#ط#ل",
+        "سلحفاة"
+      ],
+      "words": [
+        {
+          "answer": "ربيع",
+          "clue": "فصل الأزهار",
+          "row": 1,
+          "col": 0,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "سلحفاة",
+          "clue": "زاحف بطيء له درع",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "معطف",
+          "clue": "ملابس للشتاء",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "بصل",
+          "clue": "يبكينا عند تقطيعه",
+          "row": 1,
+          "col": 1,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "سلة",
+          "clue": "وعاء نضع فيه الفاكهة",
+          "row": 1,
+          "col": 5,
+          "direction": "down",
+          "number": 4
+        }
+      ]
+    },
+    {
+      "level": 113,
+      "world": 2,
+      "difficulty": "العالم 2 · سهل",
+      "rows": 3,
+      "cols": 7,
+      "grid": [
+        "#طاحونة",
+        "#ب#ق#م#",
+        "فلفل#ر#"
+      ],
+      "words": [
+        {
+          "answer": "طاحونة",
+          "clue": "تطحن الحبوب",
+          "row": 0,
+          "col": 1,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "فلفل",
+          "clue": "حار أو حلو",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "طبل",
+          "clue": "آلة نضربها بالعصا",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "حقل",
+          "clue": "أرض مزروعة",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "نمر",
+          "clue": "قط كبير مخطط",
+          "row": 0,
+          "col": 5,
+          "direction": "down",
+          "number": 3
+        }
+      ]
+    },
+    {
+      "level": 114,
+      "world": 2,
+      "difficulty": "العالم 2 · سهل",
+      "rows": 4,
+      "cols": 5,
+      "grid": [
+        "##د##",
+        "سقف#ف",
+        "ل#ت#ض",
+        "مزرعة"
+      ],
+      "words": [
+        {
+          "answer": "سقف",
+          "clue": "أعلى الغرفة",
+          "row": 1,
+          "col": 0,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "مزرعة",
+          "clue": "مكان فيه حقول وحيوانات",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "دفتر",
+          "clue": "نكتب فيه الواجب",
+          "row": 0,
+          "col": 2,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "سلم",
+          "clue": "نصعد عليه",
+          "row": 1,
+          "col": 0,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "فضة",
+          "clue": "معدن المركز الثاني",
+          "row": 1,
+          "col": 4,
+          "direction": "down",
+          "number": 3
+        }
+      ]
+    },
+    {
+      "level": 115,
+      "world": 2,
+      "difficulty": "العالم 2 · سهل",
+      "rows": 4,
+      "cols": 6,
+      "grid": [
+        "#صاروخ",
+        "#د#ع#ب",
+        "صياد#ا",
+        "#ق###ز"
+      ],
+      "words": [
+        {
+          "answer": "صاروخ",
+          "clue": "ينطلق إلى الفضاء",
+          "row": 0,
+          "col": 1,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "صياد",
+          "clue": "يصطاد السمك",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "صديق",
+          "clue": "رفيق تحبه",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "رعد",
+          "clue": "صوت قوي في العاصفة",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "خباز",
+          "clue": "يصنع الخبز",
+          "row": 0,
+          "col": 5,
+          "direction": "down",
+          "number": 3
+        }
+      ]
+    },
+    {
+      "level": 116,
+      "world": 2,
+      "difficulty": "العالم 2 · سهل",
+      "rows": 5,
+      "cols": 5,
+      "grid": [
+        "#زبدة",
+        "##ط##",
+        "#طابع",
+        "##ط#م",
+        "ثلاجة"
+      ],
+      "words": [
+        {
+          "answer": "زبدة",
+          "clue": "تصنع من القشدة",
+          "row": 0,
+          "col": 1,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "طابع",
+          "clue": "نلصقه على الرسالة",
+          "row": 2,
+          "col": 1,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "ثلاجة",
+          "clue": "تبرد الطعام",
+          "row": 4,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "بطاطا",
+          "clue": "نصنع منها البطاطس المقلية",
+          "row": 0,
+          "col": 2,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "عمة",
+          "clue": "أخت الأب",
+          "row": 2,
+          "col": 4,
+          "direction": "down",
+          "number": 4
+        }
+      ]
+    },
+    {
+      "level": 117,
+      "world": 2,
+      "difficulty": "العالم 2 · سهل",
+      "rows": 3,
+      "cols": 8,
+      "grid": [
+        "###دراجة",
+        "خيار##ز#",
+        "###جزيرة"
+      ],
+      "words": [
+        {
+          "answer": "دراجة",
+          "clue": "لها عجلتان",
+          "row": 0,
+          "col": 3,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "خيار",
+          "clue": "خضار أخضر طويل",
+          "row": 1,
+          "col": 0,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "جزيرة",
+          "clue": "أرض يحيط بها الماء",
+          "row": 2,
+          "col": 3,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "درج",
+          "clue": "نصعد عليه بين الطوابق",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "جزر",
+          "clue": "خضار برتقالي يحبه الأرنب",
+          "row": 0,
+          "col": 6,
+          "direction": "down",
+          "number": 2
+        }
+      ]
+    },
+    {
+      "level": 118,
+      "world": 2,
+      "difficulty": "العالم 2 · سهل",
+      "rows": 5,
+      "cols": 6,
+      "grid": [
+        "#طماطم",
+        "##ط##خ",
+        "حجر##ب",
+        "##قفاز",
+        "##ة###"
+      ],
+      "words": [
+        {
+          "answer": "طماطم",
+          "clue": "خضار أحمر للسلطة",
+          "row": 0,
+          "col": 1,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "حجر",
+          "clue": "قطعة من الصخر",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "قفاز",
+          "clue": "يدفئ اليد",
+          "row": 3,
+          "col": 2,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "مطرقة",
+          "clue": "أداة لدق المسمار",
+          "row": 0,
+          "col": 2,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "مخبز",
+          "clue": "نشتري منه الخبز",
+          "row": 0,
+          "col": 5,
+          "direction": "down",
+          "number": 3
+        }
+      ]
+    },
+    {
+      "level": 119,
+      "world": 2,
+      "difficulty": "العالم 2 · سهل",
+      "rows": 5,
+      "cols": 6,
+      "grid": [
+        "دب####",
+        "#بيانو",
+        "#غ##س#",
+        "كاميرا",
+        "#ء####"
+      ],
+      "words": [
+        {
+          "answer": "دب",
+          "clue": "حيوان ضخم يحب العسل",
+          "row": 0,
+          "col": 0,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "بيانو",
+          "clue": "آلة مفاتيحها بيضاء وسوداء",
+          "row": 1,
+          "col": 1,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "كاميرا",
+          "clue": "آلة التصوير",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "ببغاء",
+          "clue": "طائر يقلد الكلام",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "نسر",
+          "clue": "طائر جارح قوي",
+          "row": 1,
+          "col": 4,
+          "direction": "down",
+          "number": 4
+        }
+      ]
+    },
+    {
+      "level": 120,
+      "world": 2,
+      "difficulty": "العالم 2 · سهل",
+      "rows": 6,
+      "cols": 5,
+      "grid": [
+        "#ش###",
+        "#ر##م",
+        "#ط##م",
+        "جيتار",
+        "س###ض",
+        "رسالة"
+      ],
+      "words": [
+        {
+          "answer": "جيتار",
+          "clue": "آلة لها ستة أوتار",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "رسالة",
+          "clue": "نكتبها ونرسلها",
+          "row": 5,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "شرطي",
+          "clue": "يحفظ الأمن في الشارع",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "ممرضة",
+          "clue": "تساعد الطبيب",
+          "row": 1,
+          "col": 4,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "جسر",
+          "clue": "نعبر عليه النهر",
+          "row": 3,
+          "col": 0,
+          "direction": "down",
+          "number": 3
+        }
+      ]
+    },
+    {
+      "level": 121,
+      "world": 2,
+      "difficulty": "العالم 2 · متوسط",
+      "rows": 3,
+      "cols": 7,
+      "grid": [
+        "ل#حافلة",
+        "غ#و#ر##",
+        "زيتون##"
+      ],
+      "words": [
+        {
+          "answer": "حافلة",
+          "clue": "تنقل الركاب",
+          "row": 0,
+          "col": 2,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "زيتون",
+          "clue": "ثمر أخضر أو أسود",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "لغز",
+          "clue": "سؤال يحتاج إلى تفكير",
+          "row": 0,
+          "col": 0,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "حوت",
+          "clue": "أكبر حيوان بحري",
+          "row": 0,
+          "col": 2,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "فرن",
+          "clue": "نخبز فيه",
+          "row": 0,
+          "col": 4,
+          "direction": "down",
+          "number": 3
+        }
+      ]
+    },
+    {
+      "level": 122,
+      "world": 2,
+      "difficulty": "العالم 2 · متوسط",
+      "rows": 6,
+      "cols": 5,
+      "grid": [
+        "####و",
+        "####ر",
+        "#ق##د",
+        "نافذة",
+        "#ر#ه#",
+        "طبيب#"
+      ],
+      "words": [
+        {
+          "answer": "نافذة",
+          "clue": "فتحة زجاجية في الجدار",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "طبيب",
+          "clue": "يعالج المرضى",
+          "row": 5,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "وردة",
+          "clue": "زهرة جميلة",
+          "row": 0,
+          "col": 4,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "قارب",
+          "clue": "مركب صغير",
+          "row": 2,
+          "col": 1,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "ذهب",
+          "clue": "معدن المركز الأول",
+          "row": 3,
+          "col": 3,
+          "direction": "down",
+          "number": 4
+        }
+      ]
+    },
+    {
+      "level": 123,
+      "world": 2,
+      "difficulty": "العالم 2 · متوسط",
+      "rows": 6,
+      "cols": 5,
+      "grid": [
+        "#عجلة",
+        "#و###",
+        "مدينة",
+        "ط##خ#",
+        "ب##ل#",
+        "خوذة#"
+      ],
+      "words": [
+        {
+          "answer": "عجلة",
+          "clue": "جزء مستدير في الدراجة",
+          "row": 0,
+          "col": 1,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "مدينة",
+          "clue": "مكان كبير فيه بيوت كثيرة",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "خوذة",
+          "clue": "تحمي الرأس",
+          "row": 5,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "عود",
+          "clue": "آلة طرب عربية",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "مطبخ",
+          "clue": "نطبخ فيه",
+          "row": 2,
+          "col": 0,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "نخلة",
+          "clue": "شجرة التمر",
+          "row": 2,
+          "col": 3,
+          "direction": "down",
+          "number": 3
+        }
+      ]
+    },
+    {
+      "level": 124,
+      "world": 2,
+      "difficulty": "العالم 2 · متوسط",
+      "rows": 7,
+      "cols": 5,
+      "grid": [
+        "#جدار",
+        "####ح",
+        "####ل",
+        "محفظة",
+        "ت#ل##",
+        "حذاء#",
+        "ف#ح##"
+      ],
+      "words": [
+        {
+          "answer": "جدار",
+          "clue": "حائط",
+          "row": 0,
+          "col": 1,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "محفظة",
+          "clue": "نضع فيها النقود",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "حذاء",
+          "clue": "نلبسه في القدم",
+          "row": 5,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "رحلة",
+          "clue": "سفر قصير",
+          "row": 0,
+          "col": 4,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "متحف",
+          "clue": "نرى فيه الآثار",
+          "row": 3,
+          "col": 0,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "فلاح",
+          "clue": "يزرع الأرض",
+          "row": 3,
+          "col": 2,
+          "direction": "down",
+          "number": 4
+        }
+      ]
+    },
+    {
+      "level": 125,
+      "world": 2,
+      "difficulty": "العالم 2 · متوسط",
+      "rows": 4,
+      "cols": 7,
+      "grid": [
+        "و####ق#",
+        "ر#عائلة",
+        "قرش##ع#",
+        "ة#بومة#"
+      ],
+      "words": [
+        {
+          "answer": "عائلة",
+          "clue": "الأب والأم والأبناء",
+          "row": 1,
+          "col": 2,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "قرش",
+          "clue": "سمكة مفترسة",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "بومة",
+          "clue": "طائر يسهر الليل",
+          "row": 3,
+          "col": 2,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "ورقة",
+          "clue": "نكتب عليها أو تسقط من الشجر",
+          "row": 0,
+          "col": 0,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "قلعة",
+          "clue": "حصن الملوك قديماً",
+          "row": 0,
+          "col": 5,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "عشب",
+          "clue": "نبات أخضر قصير",
+          "row": 1,
+          "col": 2,
+          "direction": "down",
+          "number": 3
+        }
+      ]
+    },
+    {
+      "level": 126,
+      "world": 2,
+      "difficulty": "العالم 2 · متوسط",
+      "rows": 5,
+      "cols": 8,
+      "grid": [
+        "####خ#ش#",
+        "برق#رسام",
+        "##ر#ي#ح#",
+        "##دلفين#",
+        "######ة#"
+      ],
+      "words": [
+        {
+          "answer": "برق",
+          "clue": "ضوء خاطف في العاصفة",
+          "row": 1,
+          "col": 0,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "رسام",
+          "clue": "يرسم اللوحات",
+          "row": 1,
+          "col": 4,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "دلفين",
+          "clue": "حيوان بحري ذكي",
+          "row": 3,
+          "col": 2,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "خريف",
+          "clue": "فصل تساقط الأوراق",
+          "row": 0,
+          "col": 4,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "شاحنة",
+          "clue": "تنقل البضائع",
+          "row": 0,
+          "col": 6,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "قرد",
+          "clue": "يحب الموز ويتسلق الأشجار",
+          "row": 1,
+          "col": 2,
+          "direction": "down",
+          "number": 4
+        }
+      ]
+    },
+    {
+      "level": 127,
+      "world": 2,
+      "difficulty": "العالم 2 · متوسط",
+      "rows": 6,
+      "cols": 7,
+      "grid": [
+        "######م",
+        "###مطار",
+        "##غ#ي#ا",
+        "##زرافة",
+        "##ا#ر##",
+        "مثلث###"
+      ],
+      "words": [
+        {
+          "answer": "مطار",
+          "clue": "منه تقلع الطائرات",
+          "row": 1,
+          "col": 3,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "زرافة",
+          "clue": "أطول الحيوانات",
+          "row": 3,
+          "col": 2,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "مثلث",
+          "clue": "له ثلاثة أضلاع",
+          "row": 5,
+          "col": 0,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "مراة",
+          "clue": "نرى فيها وجهنا",
+          "row": 0,
+          "col": 6,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "طيار",
+          "clue": "يقود الطائرة",
+          "row": 1,
+          "col": 4,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "غزال",
+          "clue": "حيوان رشيق سريع",
+          "row": 2,
+          "col": 2,
+          "direction": "down",
+          "number": 4
+        }
+      ]
+    },
+    {
+      "level": 128,
+      "world": 2,
+      "difficulty": "العالم 2 · متوسط",
+      "rows": 8,
+      "cols": 7,
+      "grid": [
+        "####م##",
+        "####صيف",
+        "####ع##",
+        "#مهندس#",
+        "#م#ج###",
+        "#ح#ا###",
+        "دائرة##",
+        "#ة#####"
+      ],
+      "words": [
+        {
+          "answer": "صيف",
+          "clue": "فصل الحر",
+          "row": 1,
+          "col": 4,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "مهندس",
+          "clue": "يصمم الآلات والمباني",
+          "row": 3,
+          "col": 1,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "دائرة",
+          "clue": "شكل مستدير",
+          "row": 6,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "مصعد",
+          "clue": "يرفعنا بين الطوابق",
+          "row": 0,
+          "col": 4,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "ممحاة",
+          "clue": "تمسح خط القلم",
+          "row": 3,
+          "col": 1,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "نجار",
+          "clue": "يصنع الأثاث من الخشب",
+          "row": 3,
+          "col": 3,
+          "direction": "down",
+          "number": 4
+        }
+      ]
+    },
+    {
+      "level": 129,
+      "world": 2,
+      "difficulty": "العالم 2 · متوسط",
+      "rows": 6,
+      "cols": 6,
+      "grid": [
+        "مكتبة#",
+        "ر####ش",
+        "بسكويت",
+        "ع##ا#ا",
+        "###د#ء",
+        "#قرية#"
+      ],
+      "words": [
+        {
+          "answer": "مكتبة",
+          "clue": "نستعير منها الكتب",
+          "row": 0,
+          "col": 0,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "بسكويت",
+          "clue": "حلوى مقرمشة",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "قرية",
+          "clue": "مكان صغير في الريف",
+          "row": 5,
+          "col": 1,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "مربع",
+          "clue": "له أربعة أضلاع متساوية",
+          "row": 0,
+          "col": 0,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "شتاء",
+          "clue": "فصل البرد",
+          "row": 1,
+          "col": 5,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "وادي",
+          "clue": "منخفض بين جبلين",
+          "row": 2,
+          "col": 3,
+          "direction": "down",
+          "number": 4
+        }
+      ]
+    },
+    {
+      "level": 130,
+      "world": 2,
+      "difficulty": "العالم 2 · متوسط",
+      "rows": 4,
+      "cols": 8,
+      "grid": [
+        "###غ#م##",
+        "معكرونة#",
+        "#ي#ف#ا##",
+        "كنبة#خوخ"
+      ],
+      "words": [
+        {
+          "answer": "معكرونة",
+          "clue": "عجين إيطالي",
+          "row": 1,
+          "col": 0,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "كنبة",
+          "clue": "أريكة نجلس عليها",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "خوخ",
+          "clue": "فاكهة ناعمة الملمس",
+          "row": 3,
+          "col": 5,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "غرفة",
+          "clue": "جزء من البيت",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "مناخ",
+          "clue": "حالة الجو على المدى الطويل",
+          "row": 0,
+          "col": 5,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "عين",
+          "clue": "نرى بها",
+          "row": 1,
+          "col": 1,
+          "direction": "down",
+          "number": 4
+        }
+      ]
+    },
+    {
+      "level": 131,
+      "world": 2,
+      "difficulty": "العالم 2 · متوسط",
+      "rows": 5,
+      "cols": 7,
+      "grid": [
+        "##تمساح",
+        "#ل#ا###",
+        "#اسنان#",
+        "#م#ج#ا#",
+        "فاصوليا"
+      ],
+      "words": [
+        {
+          "answer": "تمساح",
+          "clue": "زاحف ضخم في الأنهار",
+          "row": 0,
+          "col": 2,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "اسنان",
+          "clue": "نمضغ بها",
+          "row": 2,
+          "col": 1,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "فاصوليا",
+          "clue": "بقول نطبخها",
+          "row": 4,
+          "col": 0,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "مانجو",
+          "clue": "فاكهة استوائية صفراء حلوة",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "لاما",
+          "clue": "حيوان جبلي في أمريكا الجنوبية",
+          "row": 1,
+          "col": 1,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "ناي",
+          "clue": "آلة نفخ من القصب",
+          "row": 2,
+          "col": 5,
+          "direction": "down",
+          "number": 5
+        }
+      ]
+    },
+    {
+      "level": 132,
+      "world": 2,
+      "difficulty": "العالم 2 · متوسط",
+      "rows": 5,
+      "cols": 7,
+      "grid": [
+        "##س#ع#ك",
+        "مغناطيس",
+        "ه#ج#ل#ك",
+        "رياضة#س",
+        "##ب###ي"
+      ],
+      "words": [
+        {
+          "answer": "مغناطيس",
+          "clue": "يجذب الحديد",
+          "row": 1,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "رياضة",
+          "clue": "نشاط بدني",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "سنجاب",
+          "clue": "يجمع البندق",
+          "row": 0,
+          "col": 2,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "عطلة",
+          "clue": "يوم راحة",
+          "row": 0,
+          "col": 4,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "كسكسي",
+          "clue": "طبق مغاربي مشهور",
+          "row": 0,
+          "col": 6,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "مهر",
+          "clue": "حصان صغير",
+          "row": 1,
+          "col": 0,
+          "direction": "down",
+          "number": 4
+        }
+      ]
+    },
+    {
+      "level": 133,
+      "world": 2,
+      "difficulty": "العالم 2 · متوسط",
+      "rows": 7,
+      "cols": 6,
+      "grid": [
+        "####ك#",
+        "#ملفوف",
+        "#غ##س#",
+        "#اعصار",
+        "#م###ئ",
+        "ارجوحة",
+        "#ة####"
+      ],
+      "words": [
+        {
+          "answer": "ملفوف",
+          "clue": "كرنب",
+          "row": 1,
+          "col": 1,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "اعصار",
+          "clue": "عاصفة دوارة عنيفة",
+          "row": 3,
+          "col": 1,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "ارجوحة",
+          "clue": "نتأرجح عليها",
+          "row": 5,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "كوسا",
+          "clue": "خضار أخضر نحشوه",
+          "row": 0,
+          "col": 4,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "مغامرة",
+          "clue": "رحلة مثيرة",
+          "row": 1,
+          "col": 1,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "رئة",
+          "clue": "عضو التنفس",
+          "row": 3,
+          "col": 5,
+          "direction": "down",
+          "number": 4
+        }
+      ]
+    },
+    {
+      "level": 134,
+      "world": 2,
+      "difficulty": "العالم 2 · متوسط",
+      "rows": 6,
+      "cols": 6,
+      "grid": [
+        "####م#",
+        "ثعبان#",
+        "و#ط#ظ#",
+        "مهرجان",
+        "##ي#ر#",
+        "طاقة##"
+      ],
+      "words": [
+        {
+          "answer": "ثعبان",
+          "clue": "زاحف بلا أرجل",
+          "row": 1,
+          "col": 0,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "مهرجان",
+          "clue": "احتفال كبير",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "طاقة",
+          "clue": "القدرة على العمل",
+          "row": 5,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "منظار",
+          "clue": "نرى به البعيد",
+          "row": 0,
+          "col": 4,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "ثوم",
+          "clue": "له رائحة قوية في الطبخ",
+          "row": 1,
+          "col": 0,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "بطريق",
+          "clue": "طائر لا يطير يعيش في القطب",
+          "row": 1,
+          "col": 2,
+          "direction": "down",
+          "number": 3
+        }
+      ]
+    },
+    {
+      "level": 135,
+      "world": 2,
+      "difficulty": "العالم 2 · متوسط",
+      "rows": 3,
+      "cols": 8,
+      "grid": [
+        "شروق#فصل",
+        "###ل#ه#غ",
+        "##ابجدية"
+      ],
+      "words": [
+        {
+          "answer": "شروق",
+          "clue": "طلوع الشمس",
+          "row": 0,
+          "col": 0,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "فصل",
+          "clue": "جزء من الكتاب",
+          "row": 0,
+          "col": 5,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "ابجدية",
+          "clue": "حروف اللغة مرتبة",
+          "row": 2,
+          "col": 2,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "قلب",
+          "clue": "يضخ الدم",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "فهد",
+          "clue": "أسرع حيوان بري",
+          "row": 0,
+          "col": 5,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "لغة",
+          "clue": "العربية مثال لها",
+          "row": 0,
+          "col": 7,
+          "direction": "down",
+          "number": 4
+        }
+      ]
+    },
+    {
+      "level": 136,
+      "world": 2,
+      "difficulty": "العالم 2 · متوسط",
+      "rows": 4,
+      "cols": 7,
+      "grid": [
+        "#غ####ح",
+        "كرز#فطر",
+        "#و##ا#ي",
+        "#بطارية"
+      ],
+      "words": [
+        {
+          "answer": "كرز",
+          "clue": "فاكهة حمراء صغيرة",
+          "row": 1,
+          "col": 0,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "فطر",
+          "clue": "ينبت بعد المطر",
+          "row": 1,
+          "col": 4,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "بطارية",
+          "clue": "مصدر طاقة صغير",
+          "row": 3,
+          "col": 1,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "غروب",
+          "clue": "مغيب الشمس",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "حرية",
+          "clue": "عكس العبودية",
+          "row": 0,
+          "col": 6,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "فار",
+          "clue": "يحب الجبن",
+          "row": 1,
+          "col": 4,
+          "direction": "down",
+          "number": 4
+        }
+      ]
+    },
+    {
+      "level": 137,
+      "world": 2,
+      "difficulty": "العالم 2 · متوسط",
+      "rows": 4,
+      "cols": 8,
+      "grid": [
+        "##خ##عدس",
+        "حاسوب#م#",
+        "ك###ط#ي#",
+        "ميدالية#"
+      ],
+      "words": [
+        {
+          "answer": "عدس",
+          "clue": "بقول نصنع منها الشوربة",
+          "row": 0,
+          "col": 5,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "حاسوب",
+          "clue": "جهاز للعمل والتعلم",
+          "row": 1,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "ميدالية",
+          "clue": "جائزة تعلق في الرقبة",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "خس",
+          "clue": "ورق أخضر للسلطة",
+          "row": 0,
+          "col": 2,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "دمية",
+          "clue": "لعبة على شكل طفل",
+          "row": 0,
+          "col": 6,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "حكم",
+          "clue": "يدير المباراة",
+          "row": 1,
+          "col": 0,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "بطل",
+          "clue": "الفائز الأول",
+          "row": 1,
+          "col": 4,
+          "direction": "down",
+          "number": 5
+        }
+      ]
+    },
+    {
+      "level": 138,
+      "world": 2,
+      "difficulty": "العالم 2 · متوسط",
+      "rows": 5,
+      "cols": 8,
+      "grid": [
+        "##مشمش##",
+        "ع##ط####",
+        "انترنت##",
+        "ل##ن#وعل",
+        "مثلجات##"
+      ],
+      "words": [
+        {
+          "answer": "مشمش",
+          "clue": "فاكهة برتقالية صغيرة",
+          "row": 0,
+          "col": 2,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "انترنت",
+          "clue": "شبكة عالمية",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "وعل",
+          "clue": "تيس الجبل",
+          "row": 3,
+          "col": 5,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "مثلجات",
+          "clue": "حلوى باردة",
+          "row": 4,
+          "col": 0,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "شطرنج",
+          "clue": "لعبة الملك والوزير",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "عالم",
+          "clue": "باحث في المختبر",
+          "row": 1,
+          "col": 0,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "توت",
+          "clue": "فاكهة صغيرة حمراء أو سوداء",
+          "row": 2,
+          "col": 5,
+          "direction": "down",
+          "number": 5
+        }
+      ]
+    },
+    {
+      "level": 139,
+      "world": 2,
+      "difficulty": "العالم 2 · متوسط",
+      "rows": 7,
+      "cols": 6,
+      "grid": [
+        "جاذبية",
+        "ا##و##",
+        "محقق##",
+        "و#ب###",
+        "سلطة##",
+        "##ا###",
+        "#منارة"
+      ],
+      "words": [
+        {
+          "answer": "جاذبية",
+          "clue": "قوة تشدنا إلى الأرض",
+          "row": 0,
+          "col": 0,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "محقق",
+          "clue": "يبحث عن الأدلة ويحل الألغاز",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "سلطة",
+          "clue": "خضار مقطعة",
+          "row": 4,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "منارة",
+          "clue": "برج يرشد السفن",
+          "row": 6,
+          "col": 1,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "جاموس",
+          "clue": "يشبه البقرة ويحب الماء",
+          "row": 0,
+          "col": 0,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "بوق",
+          "clue": "آلة نفخ نحاسية",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "قبطان",
+          "clue": "قائد السفينة",
+          "row": 2,
+          "col": 2,
+          "direction": "down",
+          "number": 4
+        }
+      ]
+    },
+    {
+      "level": 140,
+      "world": 2,
+      "difficulty": "العالم 2 · متوسط",
+      "rows": 5,
+      "cols": 7,
+      "grid": [
+        "##بوصلة",
+        "##ل#م##",
+        "##بيتزا",
+        "زحل###ف",
+        "###فريق"
+      ],
+      "words": [
+        {
+          "answer": "بوصلة",
+          "clue": "تشير إلى الشمال",
+          "row": 0,
+          "col": 2,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "بيتزا",
+          "clue": "فطيرة إيطالية بالجبن",
+          "row": 2,
+          "col": 2,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "زحل",
+          "clue": "كوكب له حلقات جميلة",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "فريق",
+          "clue": "مجموعة لاعبين",
+          "row": 4,
+          "col": 3,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "بلبل",
+          "clue": "طائر مغرد",
+          "row": 0,
+          "col": 2,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "صمت",
+          "clue": "سكوت تام",
+          "row": 0,
+          "col": 4,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "افق",
+          "clue": "حيث تلتقي الأرض بالسماء",
+          "row": 2,
+          "col": 6,
+          "direction": "down",
+          "number": 4
+        }
+      ]
+    },
+    {
+      "level": 141,
+      "world": 2,
+      "difficulty": "العالم 2 · صعب",
+      "rows": 4,
+      "cols": 9,
+      "grid": [
+        "حمامة#ع#م",
+        "#ذ#ا##شعر",
+        "#ن#ع##ا#ي",
+        "#بازلاء#خ"
+      ],
+      "words": [
+        {
+          "answer": "حمامة",
+          "clue": "طائر السلام",
+          "row": 0,
+          "col": 0,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "شعر",
+          "clue": "كلام موزون مقفى",
+          "row": 1,
+          "col": 6,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "بازلاء",
+          "clue": "حبات خضراء صغيرة",
+          "row": 3,
+          "col": 1,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "مذنب",
+          "clue": "جسم جليدي له ذيل",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "ماعز",
+          "clue": "حيوان يتسلق الصخور",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "عشاء",
+          "clue": "وجبة المساء",
+          "row": 0,
+          "col": 6,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "مريخ",
+          "clue": "الكوكب الأحمر",
+          "row": 0,
+          "col": 8,
+          "direction": "down",
+          "number": 5
+        }
+      ]
+    },
+    {
+      "level": 142,
+      "world": 2,
+      "difficulty": "العالم 2 · صعب",
+      "rows": 4,
+      "cols": 8,
+      "grid": [
+        "#####قصر",
+        "ه#مجهر#م",
+        "د##ر#ف#ا",
+        "فراولة#ن"
+      ],
+      "words": [
+        {
+          "answer": "قصر",
+          "clue": "بيت الملك",
+          "row": 0,
+          "col": 5,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "مجهر",
+          "clue": "يكبر الأشياء الصغيرة جداً",
+          "row": 1,
+          "col": 2,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "فراولة",
+          "clue": "فاكهة حمراء بذورها على سطحها",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "قرفة",
+          "clue": "توابل من لحاء شجرة",
+          "row": 0,
+          "col": 5,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "رمان",
+          "clue": "فاكهة حباتها حمراء",
+          "row": 0,
+          "col": 7,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "هدف",
+          "clue": "إصابة المرمى",
+          "row": 1,
+          "col": 0,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "جرو",
+          "clue": "كلب صغير",
+          "row": 1,
+          "col": 3,
+          "direction": "down",
+          "number": 5
+        }
+      ]
+    },
+    {
+      "level": 143,
+      "world": 2,
+      "difficulty": "العالم 2 · صعب",
+      "rows": 5,
+      "cols": 9,
+      "grid": [
+        "#ق#خنفساء",
+        "مربي#ا###",
+        "#ص#مجرة##",
+        "شاشة#س###",
+        "#ن#######"
+      ],
+      "words": [
+        {
+          "answer": "خنفساء",
+          "clue": "حشرة لها غطاء صلب",
+          "row": 0,
+          "col": 3,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "مربي",
+          "clue": "فاكهة مطبوخة بالسكر",
+          "row": 1,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "مجرة",
+          "clue": "درب التبانة مثال لها",
+          "row": 2,
+          "col": 3,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "شاشة",
+          "clue": "نرى عليها الصور",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "قرصان",
+          "clue": "لص البحار",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "خيمة",
+          "clue": "بيت من قماش للتخييم",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "فارس",
+          "clue": "محارب على حصانه",
+          "row": 0,
+          "col": 5,
+          "direction": "down",
+          "number": 3
+        }
+      ]
+    },
+    {
+      "level": 144,
+      "world": 2,
+      "difficulty": "العالم 2 · صعب",
+      "rows": 8,
+      "cols": 6,
+      "grid": [
+        "##ك##ب",
+        "#باندا",
+        "##س##ل",
+        "###ف#و",
+        "#توازن",
+        "#ن#ن##",
+        "اسطورة",
+        "###س##"
+      ],
+      "words": [
+        {
+          "answer": "باندا",
+          "clue": "دب أبيض وأسود يأكل الخيزران",
+          "row": 1,
+          "col": 1,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "توازن",
+          "clue": "ثبات واستقرار",
+          "row": 4,
+          "col": 1,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "اسطورة",
+          "clue": "حكاية قديمة خيالية",
+          "row": 6,
+          "col": 0,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "كاس",
+          "clue": "جائزة البطولة",
+          "row": 0,
+          "col": 2,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "بالون",
+          "clue": "ننفخه في الحفلات",
+          "row": 0,
+          "col": 5,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "فانوس",
+          "clue": "مصباح تقليدي محمول",
+          "row": 3,
+          "col": 3,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "تنس",
+          "clue": "رياضة بالمضرب والكرة",
+          "row": 4,
+          "col": 1,
+          "direction": "down",
+          "number": 5
+        }
+      ]
+    },
+    {
+      "level": 145,
+      "world": 2,
+      "difficulty": "العالم 2 · صعب",
+      "rows": 4,
+      "cols": 8,
+      "grid": [
+        "صبر###ج#",
+        "ح#ك#كيوي",
+        "فيضان#ا#",
+        "ي###ز#ز#"
+      ],
+      "words": [
+        {
+          "answer": "صبر",
+          "clue": "مفتاح الفرج",
+          "row": 0,
+          "col": 0,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "كيوي",
+          "clue": "فاكهة خضراء من الداخل وبنية الجلد",
+          "row": 1,
+          "col": 4,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "فيضان",
+          "clue": "ماء يغمر الأرض",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "صحفي",
+          "clue": "يكتب الأخبار",
+          "row": 0,
+          "col": 0,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "ركض",
+          "clue": "جري",
+          "row": 0,
+          "col": 2,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "جواز",
+          "clue": "وثيقة السفر",
+          "row": 0,
+          "col": 6,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "كنز",
+          "clue": "ثروة مدفونة",
+          "row": 1,
+          "col": 4,
+          "direction": "down",
+          "number": 4
+        }
+      ]
+    },
+    {
+      "level": 146,
+      "world": 2,
+      "difficulty": "العالم 2 · صعب",
+      "rows": 9,
+      "cols": 5,
+      "grid": [
+        "ديك##",
+        "##و#ع",
+        "##ا#ض",
+        "##ل#ل",
+        "شجاعة",
+        "#و#ص#",
+        "#ا#ي#",
+        "صفارة",
+        "#ة###"
+      ],
+      "words": [
+        {
+          "answer": "ديك",
+          "clue": "يصيح عند الفجر",
+          "row": 0,
+          "col": 0,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "شجاعة",
+          "clue": "عكس الجبن",
+          "row": 4,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "صفارة",
+          "clue": "ينفخ فيها الحكم",
+          "row": 7,
+          "col": 0,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "كوالا",
+          "clue": "حيوان أسترالي ينام كثيراً",
+          "row": 0,
+          "col": 2,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "عضلة",
+          "clue": "تساعدنا على الحركة",
+          "row": 1,
+          "col": 4,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "جوافة",
+          "clue": "فاكهة خضراء عطرة",
+          "row": 4,
+          "col": 1,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "عصير",
+          "clue": "شراب من الفاكهة",
+          "row": 4,
+          "col": 3,
+          "direction": "down",
+          "number": 6
+        }
+      ]
+    },
+    {
+      "level": 147,
+      "world": 2,
+      "difficulty": "العالم 2 · صعب",
+      "rows": 7,
+      "cols": 9,
+      "grid": [
+        "كوكب#####",
+        "###ا#معدة",
+        "#ك#ذ#ر###",
+        "اناناس###",
+        "#غ#ج#ا###",
+        "#رواية###",
+        "###ن#####"
+      ],
+      "words": [
+        {
+          "answer": "كوكب",
+          "clue": "الأرض أو المريخ",
+          "row": 0,
+          "col": 0,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "معدة",
+          "clue": "تهضم الطعام",
+          "row": 1,
+          "col": 5,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "اناناس",
+          "clue": "فاكهة استوائية شائكة",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "رواية",
+          "clue": "قصة طويلة",
+          "row": 5,
+          "col": 1,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "باذنجان",
+          "clue": "خضار بنفسجي",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "مرساة",
+          "clue": "تثبت السفينة",
+          "row": 1,
+          "col": 5,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "كنغر",
+          "clue": "يقفز وله جراب",
+          "row": 2,
+          "col": 1,
+          "direction": "down",
+          "number": 4
+        }
+      ]
+    },
+    {
+      "level": 148,
+      "world": 2,
+      "difficulty": "العالم 2 · صعب",
+      "rows": 5,
+      "cols": 8,
+      "grid": [
+        "ن#######",
+        "ز#د#ح#ش#",
+        "هرم#مظلة",
+        "ة#ا#ا#ا#",
+        "##غوريلا"
+      ],
+      "words": [
+        {
+          "answer": "هرم",
+          "clue": "بناء فرعوني ضخم",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "مظلة",
+          "clue": "تحمينا من المطر",
+          "row": 2,
+          "col": 4,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "غوريلا",
+          "clue": "أكبر القردة",
+          "row": 4,
+          "col": 2,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "نزهة",
+          "clue": "خروج للتنزه في الطبيعة",
+          "row": 0,
+          "col": 0,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "دماغ",
+          "clue": "نفكر به",
+          "row": 1,
+          "col": 2,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "حمار",
+          "clue": "يحمل الأثقال",
+          "row": 1,
+          "col": 4,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "شلال",
+          "clue": "ماء ينحدر من مكان عال",
+          "row": 1,
+          "col": 6,
+          "direction": "down",
+          "number": 4
+        }
+      ]
+    },
+    {
+      "level": 149,
+      "world": 2,
+      "difficulty": "العالم 2 · صعب",
+      "rows": 8,
+      "cols": 6,
+      "grid": [
+        "##ق#م#",
+        "##ا#ح#",
+        "#تمثال",
+        "##و#م#",
+        "اكسجين",
+        "#س###ي",
+        "لوحة#ز",
+        "#ف###ك"
+      ],
+      "words": [
+        {
+          "answer": "تمثال",
+          "clue": "منحوتة على شكل إنسان",
+          "row": 2,
+          "col": 1,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "اكسجين",
+          "clue": "غاز نتنفسه",
+          "row": 4,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "لوحة",
+          "clue": "عمل فني مرسوم",
+          "row": 6,
+          "col": 0,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "قاموس",
+          "clue": "كتاب معاني الكلمات",
+          "row": 0,
+          "col": 2,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "محامي",
+          "clue": "يدافع عن موكله في المحكمة",
+          "row": 0,
+          "col": 4,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "كسوف",
+          "clue": "حين يحجب القمر الشمس",
+          "row": 4,
+          "col": 1,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "نيزك",
+          "clue": "حجر من الفضاء يسقط على الأرض",
+          "row": 4,
+          "col": 5,
+          "direction": "down",
+          "number": 6
+        }
+      ]
+    },
+    {
+      "level": 150,
+      "world": 2,
+      "difficulty": "العالم 2 · صعب",
+      "rows": 7,
+      "cols": 7,
+      "grid": [
+        "####ش##",
+        "####ط##",
+        "صيدلي##",
+        "#ع##ر##",
+        "#ساعة#غ",
+        "#و#س##ص",
+        "#بهلوان"
+      ],
+      "words": [
+        {
+          "answer": "صيدلي",
+          "clue": "يبيع الأدوية",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "ساعة",
+          "clue": "تعرفنا الوقت",
+          "row": 4,
+          "col": 1,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "بهلوان",
+          "clue": "لاعب السيرك",
+          "row": 6,
+          "col": 1,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "شطيرة",
+          "clue": "خبز محشو",
+          "row": 0,
+          "col": 4,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "يعسوب",
+          "clue": "حشرة بأجنحة شفافة",
+          "row": 2,
+          "col": 1,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "عسل",
+          "clue": "يصنعه النحل",
+          "row": 4,
+          "col": 3,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "غصن",
+          "clue": "فرع الشجرة",
+          "row": 4,
+          "col": 6,
+          "direction": "down",
+          "number": 6
+        }
+      ]
+    },
+    {
+      "level": 151,
+      "world": 2,
+      "difficulty": "العالم 2 · صعب",
+      "rows": 6,
+      "cols": 8,
+      "grid": [
+        "#ل####ك#",
+        "#ح##خلية",
+        "#نظيف#م#",
+        "##ه#ي#ي#",
+        "جغرافيا#",
+        "#د####ء#"
+      ],
+      "words": [
+        {
+          "answer": "خلية",
+          "clue": "وحدة بناء الكائن الحي",
+          "row": 1,
+          "col": 4,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "نظيف",
+          "clue": "ليس متسخاً",
+          "row": 2,
+          "col": 1,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "جغرافيا",
+          "clue": "علم الأرض والأماكن",
+          "row": 4,
+          "col": 0,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "لحن",
+          "clue": "نغمة موسيقية",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "كيمياء",
+          "clue": "علم المواد وتفاعلاتها",
+          "row": 0,
+          "col": 6,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "خفيف",
+          "clue": "عكس ثقيل",
+          "row": 1,
+          "col": 4,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "ظهر",
+          "clue": "منتصف النهار",
+          "row": 2,
+          "col": 2,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "غد",
+          "clue": "اليوم الذي بعد اليوم",
+          "row": 4,
+          "col": 1,
+          "direction": "down",
+          "number": 7
+        }
+      ]
+    },
+    {
+      "level": 152,
+      "world": 2,
+      "difficulty": "العالم 2 · صعب",
+      "rows": 7,
+      "cols": 6,
+      "grid": [
+        "###ص#غ",
+        "###د#ر",
+        "#كويكب",
+        "#س##ب#",
+        "ارخبيل",
+        "م#ط#ر#",
+        "س#ة###"
+      ],
+      "words": [
+        {
+          "answer": "كويكب",
+          "clue": "جسم صخري يدور حول الشمس",
+          "row": 2,
+          "col": 1,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "ارخبيل",
+          "clue": "مجموعة جزر متقاربة",
+          "row": 4,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "صدي",
+          "clue": "صوت يرتد من الجبل",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "غرب",
+          "clue": "تغرب فيه الشمس",
+          "row": 0,
+          "col": 5,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "كسر",
+          "clue": "النصف مثال له",
+          "row": 2,
+          "col": 1,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "كبير",
+          "clue": "عكس صغير",
+          "row": 2,
+          "col": 4,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "امس",
+          "clue": "اليوم الذي قبل اليوم",
+          "row": 4,
+          "col": 0,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "خطة",
+          "clue": "ترتيب لما سنفعله",
+          "row": 4,
+          "col": 2,
+          "direction": "down",
+          "number": 6
+        }
+      ]
+    },
+    {
+      "level": 153,
+      "world": 2,
+      "difficulty": "العالم 2 · صعب",
+      "rows": 6,
+      "cols": 10,
+      "grid": [
+        "#خ########",
+        "كاتب##م###",
+        "#ر#اختراع#",
+        "#جار##و#ر#",
+        "###د#هندسة",
+        "######ة###"
+      ],
+      "words": [
+        {
+          "answer": "كاتب",
+          "clue": "يؤلف الكتب",
+          "row": 1,
+          "col": 0,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "اختراع",
+          "clue": "شيء جديد يبتكره الإنسان",
+          "row": 2,
+          "col": 3,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "جار",
+          "clue": "يسكن بجانبنا",
+          "row": 3,
+          "col": 1,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "هندسة",
+          "clue": "علم الأشكال",
+          "row": 4,
+          "col": 5,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "answer": "خارج",
+          "clue": "عكس داخل",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "بارد",
+          "clue": "عكس حار",
+          "row": 1,
+          "col": 3,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "مرونة",
+          "clue": "القدرة على التكيف",
+          "row": 1,
+          "col": 6,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "عرس",
+          "clue": "حفل زواج",
+          "row": 2,
+          "col": 8,
+          "direction": "down",
+          "number": 6
+        }
+      ]
+    },
+    {
+      "level": 154,
+      "world": 2,
+      "difficulty": "العالم 2 · صعب",
+      "rows": 8,
+      "cols": 8,
+      "grid": [
+        "#####ج#ب",
+        "#####ب#ر",
+        "##احترام",
+        "###ا###ج",
+        "خوارزمية",
+        "#ق###ص##",
+        "#تلسكوب#",
+        "#####ر##"
+      ],
+      "words": [
+        {
+          "answer": "احترام",
+          "clue": "تقدير الآخرين",
+          "row": 2,
+          "col": 2,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "خوارزمية",
+          "clue": "خطوات منظمة لحل مسألة",
+          "row": 4,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "تلسكوب",
+          "clue": "منظار فلكي",
+          "row": 6,
+          "col": 1,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "answer": "جبر",
+          "clue": "فرع من الرياضيات فيه مجهول",
+          "row": 0,
+          "col": 5,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "برمجة",
+          "clue": "كتابة أوامر للحاسوب",
+          "row": 0,
+          "col": 7,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "حار",
+          "clue": "عكس بارد",
+          "row": 2,
+          "col": 3,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "وقت",
+          "clue": "يقاس بالساعة",
+          "row": 4,
+          "col": 1,
+          "direction": "down",
+          "number": 6
+        },
+        {
+          "answer": "مصور",
+          "clue": "يلتقط الصور",
+          "row": 4,
+          "col": 5,
+          "direction": "down",
+          "number": 7
+        }
+      ]
+    },
+    {
+      "level": 155,
+      "world": 2,
+      "difficulty": "العالم 2 · صعب",
+      "rows": 5,
+      "cols": 8,
+      "grid": [
+        "#تاريخ#ض",
+        "#####ر#و",
+        "ت#فيزياء",
+        "حلو##ط##",
+        "ت#قارة##"
+      ],
+      "words": [
+        {
+          "answer": "تاريخ",
+          "clue": "علم الماضي",
+          "row": 0,
+          "col": 1,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "فيزياء",
+          "clue": "علم الحركة والطاقة",
+          "row": 2,
+          "col": 2,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "حلو",
+          "clue": "طعم السكر",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "قارة",
+          "clue": "آسيا أو أفريقيا",
+          "row": 4,
+          "col": 2,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "خريطة",
+          "clue": "رسم يوضح الأماكن",
+          "row": 0,
+          "col": 5,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "ضوء",
+          "clue": "عكس الظلام",
+          "row": 0,
+          "col": 7,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "تحت",
+          "clue": "عكس فوق",
+          "row": 2,
+          "col": 0,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "فوق",
+          "clue": "عكس تحت",
+          "row": 2,
+          "col": 2,
+          "direction": "down",
+          "number": 5
+        }
+      ]
+    },
+    {
+      "level": 156,
+      "world": 2,
+      "difficulty": "العالم 2 · صعب",
+      "rows": 4,
+      "cols": 10,
+      "grid": [
+        "مالح#صداقة",
+        "###د#و#ث##",
+        "#م#امتنان#",
+        "بريد###ر##"
+      ],
+      "words": [
+        {
+          "answer": "مالح",
+          "clue": "طعم ماء البحر",
+          "row": 0,
+          "col": 0,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "صداقة",
+          "clue": "علاقة بين صديقين",
+          "row": 0,
+          "col": 5,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "امتنان",
+          "clue": "شكر وعرفان",
+          "row": 2,
+          "col": 3,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "بريد",
+          "clue": "خدمة إرسال الرسائل",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "حداد",
+          "clue": "يعمل بالحديد والنار",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "صوت",
+          "clue": "نسمعه بآذاننا",
+          "row": 0,
+          "col": 5,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "اثار",
+          "clue": "بقايا حضارات قديمة",
+          "row": 0,
+          "col": 7,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "مر",
+          "clue": "طعم القهوة بلا سكر",
+          "row": 2,
+          "col": 1,
+          "direction": "down",
+          "number": 5
+        }
+      ]
+    },
+    {
+      "level": 157,
+      "world": 2,
+      "difficulty": "العالم 2 · صعب",
+      "rows": 4,
+      "cols": 10,
+      "grid": [
+        "#بطيء###م#",
+        "#ج#س#طموح#",
+        "معماري##ي#",
+        "#ة#ر#ف#قطر"
+      ],
+      "words": [
+        {
+          "answer": "بطيء",
+          "clue": "عكس سريع",
+          "row": 0,
+          "col": 1,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "طموح",
+          "clue": "رغبة قوية في النجاح",
+          "row": 1,
+          "col": 5,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "معماري",
+          "clue": "مصمم المباني",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "قطر",
+          "clue": "خط يمر بمركز الدائرة",
+          "row": 3,
+          "col": 7,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "بجعة",
+          "clue": "طائر أبيض رشيق",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "يسار",
+          "clue": "عكس اليمين",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "محيط",
+          "clue": "أكبر المسطحات المائية",
+          "row": 0,
+          "col": 8,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "طيف",
+          "clue": "ألوان الضوء مجتمعة",
+          "row": 1,
+          "col": 5,
+          "direction": "down",
+          "number": 4
+        }
+      ]
+    },
+    {
+      "level": 158,
+      "world": 2,
+      "difficulty": "العالم 2 · صعب",
+      "rows": 5,
+      "cols": 9,
+      "grid": [
+        "خليج####ظ",
+        "ا##مستطيل",
+        "ت##ي##و##",
+        "ممثل#ضيف#",
+        "ة#####ل##"
+      ],
+      "words": [
+        {
+          "answer": "خليج",
+          "clue": "بحر يدخل في اليابسة",
+          "row": 0,
+          "col": 0,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "مستطيل",
+          "clue": "شكل له أربع زوايا قائمة",
+          "row": 1,
+          "col": 3,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "ممثل",
+          "clue": "يؤدي الأدوار في الأفلام",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "ضيف",
+          "clue": "زائر في البيت",
+          "row": 3,
+          "col": 5,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "خاتمة",
+          "clue": "نهاية الكتاب",
+          "row": 0,
+          "col": 0,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "جميل",
+          "clue": "حسن المنظر",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "ظل",
+          "clue": "يتبعنا تحت الشمس",
+          "row": 0,
+          "col": 8,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "طويل",
+          "clue": "عكس قصير",
+          "row": 1,
+          "col": 6,
+          "direction": "down",
+          "number": 5
+        }
+      ]
+    },
+    {
+      "level": 159,
+      "world": 2,
+      "difficulty": "العالم 2 · صعب",
+      "rows": 10,
+      "cols": 5,
+      "grid": [
+        "##ح##",
+        "#قنفذ",
+        "##ي#ر",
+        "مكنسة",
+        "و##ا#",
+        "ع##ئ#",
+        "دقيقة",
+        "#ص###",
+        "#ي###",
+        "#ر###"
+      ],
+      "words": [
+        {
+          "answer": "قنفذ",
+          "clue": "حيوان صغير شوكي",
+          "row": 1,
+          "col": 1,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "مكنسة",
+          "clue": "ننظف بها الأرض",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "دقيقة",
+          "clue": "ستون ثانية",
+          "row": 6,
+          "col": 0,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "حنين",
+          "clue": "شوق إلى الماضي",
+          "row": 0,
+          "col": 2,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "ذرة",
+          "clue": "أصغر جزء من العنصر",
+          "row": 1,
+          "col": 4,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "موعد",
+          "clue": "وقت متفق عليه",
+          "row": 3,
+          "col": 0,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "سائق",
+          "clue": "يقود السيارة",
+          "row": 3,
+          "col": 3,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "قصير",
+          "clue": "عكس طويل",
+          "row": 6,
+          "col": 1,
+          "direction": "down",
+          "number": 7
+        }
+      ]
+    },
+    {
+      "level": 160,
+      "world": 2,
+      "difficulty": "العالم 2 · صعب",
+      "rows": 9,
+      "cols": 7,
+      "grid": [
+        "####ب##",
+        "##تعاون",
+        "####ل#و",
+        "####ي#ا",
+        "###مهنة",
+        "#س#ق###",
+        "معادلة#",
+        "#ي#م###",
+        "هدية###"
+      ],
+      "words": [
+        {
+          "answer": "تعاون",
+          "clue": "عمل مشترك",
+          "row": 1,
+          "col": 2,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "مهنة",
+          "clue": "عمل الإنسان",
+          "row": 4,
+          "col": 3,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "معادلة",
+          "clue": "فيها علامة يساوي",
+          "row": 6,
+          "col": 0,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "هدية",
+          "clue": "نقدمها في المناسبات",
+          "row": 8,
+          "col": 0,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "باليه",
+          "clue": "رقص على أطراف الأصابع",
+          "row": 0,
+          "col": 4,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "نواة",
+          "clue": "مركز الخلية",
+          "row": 1,
+          "col": 6,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "مقدمة",
+          "clue": "بداية الكتاب",
+          "row": 4,
+          "col": 3,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "سعيد",
+          "clue": "فرحان",
+          "row": 5,
+          "col": 1,
+          "direction": "down",
+          "number": 5
+        }
+      ]
+    },
+    {
+      "level": 161,
+      "world": 2,
+      "difficulty": "العالم 2 · خبير",
+      "rows": 5,
+      "cols": 9,
+      "grid": [
+        "##ت#ن#فجر",
+        "مزارع##ن#",
+        "ص#ج#اسبوع",
+        "مترجم##ب#",
+        "م###ة####"
+      ],
+      "words": [
+        {
+          "answer": "فجر",
+          "clue": "أول ضوء في الصباح",
+          "row": 0,
+          "col": 6,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "مزارع",
+          "clue": "يزرع الأرض ويربي الحيوانات",
+          "row": 1,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "اسبوع",
+          "clue": "سبعة أيام",
+          "row": 2,
+          "col": 4,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "مترجم",
+          "clue": "ينقل الكلام من لغة إلى أخرى",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "تاجر",
+          "clue": "يبيع ويشتري",
+          "row": 0,
+          "col": 2,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "نعامة",
+          "clue": "أكبر الطيور",
+          "row": 0,
+          "col": 4,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "جنوب",
+          "clue": "عكس الشمال",
+          "row": 0,
+          "col": 7,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "مصمم",
+          "clue": "يبتكر الأشكال والرسوم",
+          "row": 1,
+          "col": 0,
+          "direction": "down",
+          "number": 5
+        }
+      ]
+    },
+    {
+      "level": 162,
+      "world": 2,
+      "difficulty": "العالم 2 · خبير",
+      "rows": 5,
+      "cols": 10,
+      "grid": [
+        "##م##تشبيه",
+        "##ن#ف##ن#ض",
+        "##شرق##د#ب",
+        "##و#مخطوطة",
+        "حفرية##ل##"
+      ],
+      "words": [
+        {
+          "answer": "تشبيه",
+          "clue": "وصف شيء بشيء آخر بأداة",
+          "row": 0,
+          "col": 5,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "شرق",
+          "clue": "تشرق منه الشمس",
+          "row": 2,
+          "col": 2,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "مخطوطة",
+          "clue": "كتاب مكتوب باليد",
+          "row": 3,
+          "col": 4,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "حفرية",
+          "clue": "بقايا كائن قديم في الصخر",
+          "row": 4,
+          "col": 0,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "answer": "منشور",
+          "clue": "يحلل الضوء إلى ألوان",
+          "row": 0,
+          "col": 2,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "بندول",
+          "clue": "ثقل يتأرجح في الساعة",
+          "row": 0,
+          "col": 7,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "هضبة",
+          "clue": "أرض مرتفعة مستوية",
+          "row": 0,
+          "col": 9,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "فقمة",
+          "clue": "حيوان بحري يعيش في الجليد",
+          "row": 1,
+          "col": 4,
+          "direction": "down",
+          "number": 5
+        }
+      ]
+    },
+    {
+      "level": 163,
+      "world": 2,
+      "difficulty": "العالم 2 · خبير",
+      "rows": 6,
+      "cols": 8,
+      "grid": [
+        "#م######",
+        "قديم##ه#",
+        "#ي#روبوت",
+        "ثريا##ي#",
+        "###دعوة#",
+        "موظف####"
+      ],
+      "words": [
+        {
+          "answer": "قديم",
+          "clue": "عكس جديد",
+          "row": 1,
+          "col": 0,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "روبوت",
+          "clue": "إنسان آلي",
+          "row": 2,
+          "col": 3,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "ثريا",
+          "clue": "مصباح فاخر معلق في السقف",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "دعوة",
+          "clue": "طلب الحضور إلى حفل",
+          "row": 4,
+          "col": 3,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "موظف",
+          "clue": "يعمل في شركة",
+          "row": 5,
+          "col": 0,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "answer": "مدير",
+          "clue": "رئيس العمل",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "مرادف",
+          "clue": "كلمة لها المعنى نفسه",
+          "row": 1,
+          "col": 3,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "هوية",
+          "clue": "بطاقة تعريف الشخص",
+          "row": 1,
+          "col": 6,
+          "direction": "down",
+          "number": 4
+        }
+      ]
+    },
+    {
+      "level": 164,
+      "world": 2,
+      "difficulty": "العالم 2 · خبير",
+      "rows": 9,
+      "cols": 5,
+      "grid": [
+        "###م#",
+        "قصيدة",
+        "#غ#ا#",
+        "بيطري",
+        "#ر##م",
+        "##ث#ي",
+        "##قرن",
+        "##ي##",
+        "حفلة#"
+      ],
+      "words": [
+        {
+          "answer": "قصيدة",
+          "clue": "أبيات من الشعر",
+          "row": 1,
+          "col": 0,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "بيطري",
+          "clue": "طبيب الحيوانات",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "قرن",
+          "clue": "مئة سنة",
+          "row": 6,
+          "col": 2,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "حفلة",
+          "clue": "اجتماع للفرح",
+          "row": 8,
+          "col": 0,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "answer": "مدار",
+          "clue": "مسار الكوكب",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "صغير",
+          "clue": "عكس كبير",
+          "row": 1,
+          "col": 1,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "يمين",
+          "clue": "عكس اليسار",
+          "row": 3,
+          "col": 4,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "ثقيل",
+          "clue": "عكس خفيف",
+          "row": 5,
+          "col": 2,
+          "direction": "down",
+          "number": 6
+        }
+      ]
+    },
+    {
+      "level": 165,
+      "world": 2,
+      "difficulty": "العالم 2 · خبير",
+      "rows": 8,
+      "cols": 7,
+      "grid": [
+        "#مروحة#",
+        "#ي##ز##",
+        "#زاوية#",
+        "#ا##ن##",
+        "مناخ#ف#",
+        "س##ي#ض#",
+        "ا#طاووس",
+        "ء##ط#ل#"
+      ],
+      "words": [
+        {
+          "answer": "مروحة",
+          "clue": "تحرك الهواء في الصيف",
+          "row": 0,
+          "col": 1,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "زاوية",
+          "clue": "تقاس بالدرجات",
+          "row": 2,
+          "col": 1,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "مناخ",
+          "clue": "حالة الجو على المدى الطويل",
+          "row": 4,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "طاووس",
+          "clue": "طائر ذيله ملون رائع",
+          "row": 6,
+          "col": 2,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "ميزان",
+          "clue": "أداة لقياس الوزن",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "حزين",
+          "clue": "عكس سعيد",
+          "row": 0,
+          "col": 4,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "مساء",
+          "clue": "آخر النهار",
+          "row": 4,
+          "col": 0,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "خياط",
+          "clue": "يخيط الملابس",
+          "row": 4,
+          "col": 3,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "فضول",
+          "clue": "حب المعرفة",
+          "row": 4,
+          "col": 5,
+          "direction": "down",
+          "number": 6
+        }
+      ]
+    },
+    {
+      "level": 166,
+      "world": 2,
+      "difficulty": "العالم 2 · خبير",
+      "rows": 10,
+      "cols": 8,
+      "grid": [
+        "##فرعون#",
+        "######ظ#",
+        "###محرار",
+        "######ف#",
+        "##فصاحة#",
+        "#####ر##",
+        "ح#تجربة#",
+        "ا##د#ا##",
+        "مومياء##",
+        "ض##د####"
+      ],
+      "words": [
+        {
+          "answer": "فرعون",
+          "clue": "ملك مصر القديمة",
+          "row": 0,
+          "col": 2,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "محرار",
+          "clue": "يقيس درجة الحرارة",
+          "row": 2,
+          "col": 3,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "فصاحة",
+          "clue": "حسن البيان في الكلام",
+          "row": 4,
+          "col": 2,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "تجربة",
+          "clue": "اختبار في المختبر",
+          "row": 6,
+          "col": 2,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "مومياء",
+          "clue": "جسد محنط قديم",
+          "row": 8,
+          "col": 0,
+          "direction": "across",
+          "number": 9
+        },
+        {
+          "answer": "نظافة",
+          "clue": "عكس الوساخة",
+          "row": 0,
+          "col": 6,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "حرباء",
+          "clue": "زاحف يغير لونه",
+          "row": 4,
+          "col": 5,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "حامض",
+          "clue": "طعم الليمون",
+          "row": 6,
+          "col": 0,
+          "direction": "down",
+          "number": 6
+        },
+        {
+          "answer": "جديد",
+          "clue": "عكس قديم",
+          "row": 6,
+          "col": 3,
+          "direction": "down",
+          "number": 8
+        }
+      ]
+    },
+    {
+      "level": 167,
+      "world": 2,
+      "difficulty": "العالم 2 · خبير",
+      "rows": 6,
+      "cols": 8,
+      "grid": [
+        "#####س##",
+        "###صقر##",
+        "ح##ح#ي#د",
+        "مستنقع#ا",
+        "ص#ا#ر##خ",
+        "##ج#شمال"
+      ],
+      "words": [
+        {
+          "answer": "صقر",
+          "clue": "طائر الصيد عند العرب",
+          "row": 1,
+          "col": 3,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "مستنقع",
+          "clue": "أرض موحلة",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "شمال",
+          "clue": "عكس الجنوب",
+          "row": 5,
+          "col": 4,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "answer": "سريع",
+          "clue": "عكس بطيء",
+          "row": 0,
+          "col": 5,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "صحن",
+          "clue": "نضع فيه الطعام",
+          "row": 1,
+          "col": 3,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "حمص",
+          "clue": "بقول نصنع منه الفلافل",
+          "row": 2,
+          "col": 0,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "داخل",
+          "clue": "عكس خارج",
+          "row": 2,
+          "col": 7,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "تاج",
+          "clue": "يلبسه الملك",
+          "row": 3,
+          "col": 2,
+          "direction": "down",
+          "number": 6
+        },
+        {
+          "answer": "قرش",
+          "clue": "سمكة مفترسة",
+          "row": 3,
+          "col": 4,
+          "direction": "down",
+          "number": 7
+        }
+      ]
+    },
+    {
+      "level": 168,
+      "world": 2,
+      "difficulty": "العالم 2 · خبير",
+      "rows": 9,
+      "cols": 7,
+      "grid": [
+        "###خ###",
+        "ن#اسفنج",
+        "ج#ر##د#",
+        "مغناطيس",
+        "##ب#ا#ف",
+        "####ح#ي",
+        "##صنوبر",
+        "####ن##",
+        "####ة##"
+      ],
+      "words": [
+        {
+          "answer": "اسفنج",
+          "clue": "كائن بحري يمتص الماء",
+          "row": 1,
+          "col": 2,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "مغناطيس",
+          "clue": "يجذب الحديد",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "صنوبر",
+          "clue": "شجرة دائمة الخضرة",
+          "row": 6,
+          "col": 2,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "answer": "خس",
+          "clue": "ورق أخضر للسلطة",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "نجم",
+          "clue": "يلمع في السماء ليلاً",
+          "row": 1,
+          "col": 0,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "ارنب",
+          "clue": "حيوان أذناه طويلتان",
+          "row": 1,
+          "col": 2,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "ندي",
+          "clue": "قطرات الماء صباحاً",
+          "row": 1,
+          "col": 5,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "طاحونة",
+          "clue": "تطحن الحبوب",
+          "row": 3,
+          "col": 4,
+          "direction": "down",
+          "number": 6
+        },
+        {
+          "answer": "سفير",
+          "clue": "ممثل دولته في الخارج",
+          "row": 3,
+          "col": 6,
+          "direction": "down",
+          "number": 7
+        }
+      ]
+    },
+    {
+      "level": 169,
+      "world": 2,
+      "difficulty": "العالم 2 · خبير",
+      "rows": 5,
+      "cols": 9,
+      "grid": [
+        "#####بحر#",
+        "###فار###",
+        "#و#ط#كتاب",
+        "ارجوحة##ئ",
+        "#د#ر##فطر"
+      ],
+      "words": [
+        {
+          "answer": "بحر",
+          "clue": "ماء مالح واسع",
+          "row": 0,
+          "col": 5,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "فار",
+          "clue": "يحب الجبن",
+          "row": 1,
+          "col": 3,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "كتاب",
+          "clue": "نقرأ فيه",
+          "row": 2,
+          "col": 5,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "ارجوحة",
+          "clue": "نتأرجح عليها",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "فطر",
+          "clue": "ينبت بعد المطر",
+          "row": 4,
+          "col": 6,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "بركة",
+          "clue": "ماء قليل راكد",
+          "row": 0,
+          "col": 5,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "فطور",
+          "clue": "وجبة الصباح",
+          "row": 1,
+          "col": 3,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "ورد",
+          "clue": "زهر جميل الرائحة",
+          "row": 2,
+          "col": 1,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "بئر",
+          "clue": "حفرة عميقة فيها ماء",
+          "row": 2,
+          "col": 8,
+          "direction": "down",
+          "number": 5
+        }
+      ]
+    },
+    {
+      "level": 170,
+      "world": 2,
+      "difficulty": "العالم 2 · خبير",
+      "rows": 4,
+      "cols": 10,
+      "grid": [
+        "ح#ف#####س#",
+        "وعل#سنديان",
+        "ت#فحم#ر#ح#",
+        "##ل#ك#عجلة"
+      ],
+      "words": [
+        {
+          "answer": "وعل",
+          "clue": "تيس الجبل",
+          "row": 1,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "سنديان",
+          "clue": "شجرة قوية الخشب",
+          "row": 1,
+          "col": 4,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "فحم",
+          "clue": "وقود أسود",
+          "row": 2,
+          "col": 2,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "عجلة",
+          "clue": "جزء مستدير في الدراجة",
+          "row": 3,
+          "col": 6,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "answer": "حوت",
+          "clue": "أكبر حيوان بحري",
+          "row": 0,
+          "col": 0,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "فلفل",
+          "clue": "حار أو حلو",
+          "row": 0,
+          "col": 2,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "ساحل",
+          "clue": "شاطئ البحر",
+          "row": 0,
+          "col": 8,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "سمك",
+          "clue": "يعيش في الماء وله زعانف",
+          "row": 1,
+          "col": 4,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "درع",
+          "clue": "يحمي المحارب",
+          "row": 1,
+          "col": 6,
+          "direction": "down",
+          "number": 6
+        }
+      ]
+    },
+    {
+      "level": 171,
+      "world": 2,
+      "difficulty": "العالم 2 · خبير",
+      "rows": 8,
+      "cols": 6,
+      "grid": [
+        "ج#####",
+        "ذ###دف",
+        "ريشة#ن",
+        "##ه##ا",
+        "كهرباء",
+        "ر#ز#ل#",
+        "متاهة#",
+        "##د###"
+      ],
+      "words": [
+        {
+          "answer": "دف",
+          "clue": "آلة إيقاع مستديرة",
+          "row": 1,
+          "col": 4,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "ريشة",
+          "clue": "قلم الكاتب قديماً",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "كهرباء",
+          "clue": "تضيء المصابيح",
+          "row": 4,
+          "col": 0,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "متاهة",
+          "clue": "طرق متشابكة يضيع فيها المرء",
+          "row": 6,
+          "col": 0,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "answer": "جذر",
+          "clue": "جزء النبات تحت الأرض",
+          "row": 0,
+          "col": 0,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "فناء",
+          "clue": "ساحة داخل البيت",
+          "row": 1,
+          "col": 5,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "شهرزاد",
+          "clue": "راوية ألف ليلة وليلة",
+          "row": 2,
+          "col": 2,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "كرم",
+          "clue": "صفة حاتم الطائي",
+          "row": 4,
+          "col": 0,
+          "direction": "down",
+          "number": 6
+        },
+        {
+          "answer": "الة",
+          "clue": "جهاز يعمل",
+          "row": 4,
+          "col": 4,
+          "direction": "down",
+          "number": 7
+        }
+      ]
+    },
+    {
+      "level": 172,
+      "world": 2,
+      "difficulty": "العالم 2 · خبير",
+      "rows": 5,
+      "cols": 8,
+      "grid": [
+        "#زنبق#ض#",
+        "ز#ح#معدن",
+        "ربابة##و",
+        "##س##حبر",
+        "#######س"
+      ],
+      "words": [
+        {
+          "answer": "زنبق",
+          "clue": "زهرة بيضاء",
+          "row": 0,
+          "col": 1,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "معدن",
+          "clue": "ذهب أو فضة أو حديد",
+          "row": 1,
+          "col": 4,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "ربابة",
+          "clue": "آلة وترية بدوية",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "answer": "حبر",
+          "clue": "سائل القلم",
+          "row": 3,
+          "col": 5,
+          "direction": "across",
+          "number": 9
+        },
+        {
+          "answer": "نحاس",
+          "clue": "معدن أحمر اللون",
+          "row": 0,
+          "col": 2,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "قمة",
+          "clue": "أعلى الجبل",
+          "row": 0,
+          "col": 4,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "ضد",
+          "clue": "عكس",
+          "row": 0,
+          "col": 6,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "زر",
+          "clue": "يغلق القميص",
+          "row": 1,
+          "col": 0,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "نورس",
+          "clue": "طائر يحلق فوق البحر",
+          "row": 1,
+          "col": 7,
+          "direction": "down",
+          "number": 7
+        }
+      ]
+    },
+    {
+      "level": 173,
+      "world": 2,
+      "difficulty": "العالم 2 · خبير",
+      "rows": 5,
+      "cols": 9,
+      "grid": [
+        "شعير####م",
+        "###ياسمين",
+        "#قمح##ق#ش",
+        "#ط#ا##صوف",
+        "#نعناع##ة"
+      ],
+      "words": [
+        {
+          "answer": "شعير",
+          "clue": "حبوب يأكلها الحصان",
+          "row": 0,
+          "col": 0,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "ياسمين",
+          "clue": "زهر أبيض عطر",
+          "row": 1,
+          "col": 3,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "قمح",
+          "clue": "نطحنه لنصنع الدقيق",
+          "row": 2,
+          "col": 1,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "صوف",
+          "clue": "من الخروف",
+          "row": 3,
+          "col": 6,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "نعناع",
+          "clue": "نبات نضعه في الشاي",
+          "row": 4,
+          "col": 1,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "answer": "ريحان",
+          "clue": "نبات عطري",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "منشفة",
+          "clue": "نجفف بها الجسم",
+          "row": 0,
+          "col": 8,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "مقص",
+          "clue": "أداة للقص",
+          "row": 1,
+          "col": 6,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "قطن",
+          "clue": "نبات أبيض نصنع منه الملابس",
+          "row": 2,
+          "col": 1,
+          "direction": "down",
+          "number": 6
+        }
+      ]
+    },
+    {
+      "level": 174,
+      "world": 2,
+      "difficulty": "العالم 2 · خبير",
+      "rows": 5,
+      "cols": 11,
+      "grid": [
+        "###ج#م#ط##ح",
+        "#تسونامي##ك",
+        "#ي#ر#ر#نسيم",
+        "سندباد####ة",
+        "د##########"
+      ],
+      "words": [
+        {
+          "answer": "تسونامي",
+          "clue": "موجة عملاقة بعد زلزال بحري",
+          "row": 1,
+          "col": 1,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "نسيم",
+          "clue": "ريح لطيفة",
+          "row": 2,
+          "col": 7,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "سندباد",
+          "clue": "بحار الحكايات العربية",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "جورب",
+          "clue": "نلبسه قبل الحذاء",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "مارد",
+          "clue": "جني عملاق في الحكايات",
+          "row": 0,
+          "col": 5,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "طين",
+          "clue": "تراب مبلل",
+          "row": 0,
+          "col": 7,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "حكمة",
+          "clue": "قول قصير مفيد",
+          "row": 0,
+          "col": 10,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "تين",
+          "clue": "فاكهة حلوة بذورها صغيرة",
+          "row": 1,
+          "col": 1,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "سد",
+          "clue": "يحجز ماء النهر",
+          "row": 3,
+          "col": 0,
+          "direction": "down",
+          "number": 7
+        }
+      ]
+    },
+    {
+      "level": 175,
+      "world": 2,
+      "difficulty": "العالم 2 · خبير",
+      "rows": 8,
+      "cols": 7,
+      "grid": [
+        "حلم####",
+        "##ش####",
+        "خيط####",
+        "ز####و#",
+        "فسيفساء",
+        "#ا#خ#ح#",
+        "#قلادة#",
+        "###ر###"
+      ],
+      "words": [
+        {
+          "answer": "حلم",
+          "clue": "ما نراه في النوم",
+          "row": 0,
+          "col": 0,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "خيط",
+          "clue": "نستعمله مع الإبرة",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "فسيفساء",
+          "clue": "صورة من قطع صغيرة ملونة",
+          "row": 4,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "قلادة",
+          "clue": "حلية في العنق",
+          "row": 6,
+          "col": 1,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "answer": "مشط",
+          "clue": "نرتب به الشعر",
+          "row": 0,
+          "col": 2,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "خزف",
+          "clue": "أوان مزججة من الطين",
+          "row": 2,
+          "col": 0,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "واحة",
+          "clue": "ماء وخضرة في الصحراء",
+          "row": 3,
+          "col": 5,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "ساق",
+          "clue": "جزء النبات الذي يحمل الأوراق",
+          "row": 4,
+          "col": 1,
+          "direction": "down",
+          "number": 6
+        },
+        {
+          "answer": "فخار",
+          "clue": "أوان من الطين المحروق",
+          "row": 4,
+          "col": 3,
+          "direction": "down",
+          "number": 7
+        }
+      ]
+    },
+    {
+      "level": 176,
+      "world": 2,
+      "difficulty": "العالم 2 · خبير",
+      "rows": 6,
+      "cols": 7,
+      "grid": [
+        "#ص#####",
+        "#خ###ك#",
+        "كركم#ه#",
+        "و#م#سفح",
+        "ن#و#ه#ط",
+        "#عندليب"
+      ],
+      "words": [
+        {
+          "answer": "كركم",
+          "clue": "توابل صفراء",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "سفح",
+          "clue": "أسفل الجبل",
+          "row": 3,
+          "col": 4,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "عندليب",
+          "clue": "طائر حسن الصوت",
+          "row": 5,
+          "col": 1,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "صخر",
+          "clue": "حجارة صلبة",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "كهف",
+          "clue": "مغارة في الجبل",
+          "row": 1,
+          "col": 5,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "كون",
+          "clue": "كل ما هو موجود",
+          "row": 2,
+          "col": 0,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "كمون",
+          "clue": "بذور تستعمل في الطبخ",
+          "row": 2,
+          "col": 2,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "سهل",
+          "clue": "أرض منبسطة",
+          "row": 3,
+          "col": 4,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "حطب",
+          "clue": "خشب للنار",
+          "row": 3,
+          "col": 6,
+          "direction": "down",
+          "number": 6
+        }
+      ]
+    },
+    {
+      "level": 177,
+      "world": 2,
+      "difficulty": "العالم 2 · خبير",
+      "rows": 4,
+      "cols": 11,
+      "grid": [
+        "#زعفران#ج#ف",
+        "#م#ل#م##بدر",
+        "بريك#لهجة#ح",
+        "#د#########"
+      ],
+      "words": [
+        {
+          "answer": "زعفران",
+          "clue": "أغلى التوابل",
+          "row": 0,
+          "col": 1,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "بدر",
+          "clue": "القمر كاملاً",
+          "row": 1,
+          "col": 8,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "بريك",
+          "clue": "ورقة رقيقة محشوة تقلى",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "لهجة",
+          "clue": "طريقة كلام أهل بلد",
+          "row": 2,
+          "col": 5,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "answer": "زمرد",
+          "clue": "حجر كريم أخضر",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "فلك",
+          "clue": "علم النجوم",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "امل",
+          "clue": "رجاء",
+          "row": 0,
+          "col": 5,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "جبة",
+          "clue": "لباس تقليدي تونسي",
+          "row": 0,
+          "col": 8,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "فرح",
+          "clue": "سعادة غامرة",
+          "row": 0,
+          "col": 10,
+          "direction": "down",
+          "number": 5
+        }
+      ]
+    },
+    {
+      "level": 178,
+      "world": 2,
+      "difficulty": "العالم 2 · خبير",
+      "rows": 8,
+      "cols": 5,
+      "grid": [
+        "بساط#",
+        "ل###ك",
+        "و#ع#ا",
+        "طاجين",
+        "##ي#و",
+        "قانون",
+        "و##ت#",
+        "سوار#"
+      ],
+      "words": [
+        {
+          "answer": "بساط",
+          "clue": "بساط علاء الدين الطائر",
+          "row": 0,
+          "col": 0,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "طاجين",
+          "clue": "طبق يطهى في إناء فخاري",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "قانون",
+          "clue": "آلة وترية عربية",
+          "row": 5,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "سوار",
+          "clue": "حلية في المعصم",
+          "row": 7,
+          "col": 0,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "بلوط",
+          "clue": "شجرة ثمرتها البلوط",
+          "row": 0,
+          "col": 0,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "كانون",
+          "clue": "موقد فخاري تقليدي",
+          "row": 1,
+          "col": 4,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "عجين",
+          "clue": "خليط الدقيق والماء",
+          "row": 2,
+          "col": 2,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "قوس",
+          "clue": "شكل منحن",
+          "row": 5,
+          "col": 0,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "وتر",
+          "clue": "خيط العود",
+          "row": 5,
+          "col": 3,
+          "direction": "down",
+          "number": 6
+        }
+      ]
+    },
+    {
+      "level": 179,
+      "world": 2,
+      "difficulty": "العالم 2 · خبير",
+      "rows": 10,
+      "cols": 8,
+      "grid": [
+        "###خ####",
+        "##صابون#",
+        "###ت##ظ#",
+        "###مزمار",
+        "##ا#ي#ر#",
+        "##عنترة#",
+        "##ت#####",
+        "##دهليز#",
+        "جحا#####",
+        "##لؤلؤ##"
+      ],
+      "words": [
+        {
+          "answer": "صابون",
+          "clue": "ننظف به أيدينا",
+          "row": 1,
+          "col": 2,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "مزمار",
+          "clue": "آلة نفخ شعبية",
+          "row": 3,
+          "col": 3,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "عنترة",
+          "clue": "الفارس الشاعر العبسي",
+          "row": 5,
+          "col": 2,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "دهليز",
+          "clue": "ممر طويل",
+          "row": 7,
+          "col": 2,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "answer": "جحا",
+          "clue": "بطل النوادر المضحكة",
+          "row": 8,
+          "col": 0,
+          "direction": "across",
+          "number": 9
+        },
+        {
+          "answer": "لؤلؤ",
+          "clue": "جوهرة تخرج من المحار",
+          "row": 9,
+          "col": 2,
+          "direction": "across",
+          "number": 10
+        },
+        {
+          "answer": "خاتم",
+          "clue": "حلقة في الإصبع",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "نظارة",
+          "clue": "تساعد على الرؤية",
+          "row": 1,
+          "col": 6,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "زيت",
+          "clue": "نقلي به الطعام",
+          "row": 3,
+          "col": 4,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "اعتدال",
+          "clue": "تساوي الليل والنهار",
+          "row": 4,
+          "col": 2,
+          "direction": "down",
+          "number": 6
+        }
+      ]
+    },
+    {
+      "level": 180,
+      "world": 2,
+      "difficulty": "العالم 2 · خبير",
+      "rows": 10,
+      "cols": 6,
+      "grid": [
+        "#ايقاع",
+        "تل###ط",
+        "#منشار",
+        "#ا##ب#",
+        "#سجادة",
+        "####ا#",
+        "##سجع#",
+        "###ل##",
+        "#حرير#",
+        "###د##"
+      ],
+      "words": [
+        {
+          "answer": "ايقاع",
+          "clue": "نبض الموسيقى",
+          "row": 0,
+          "col": 1,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "تل",
+          "clue": "جبل صغير",
+          "row": 1,
+          "col": 0,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "منشار",
+          "clue": "أداة لقطع الخشب",
+          "row": 2,
+          "col": 1,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "سجادة",
+          "clue": "بساط منسوج",
+          "row": 4,
+          "col": 1,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "سجع",
+          "clue": "توافق أواخر الجمل",
+          "row": 6,
+          "col": 2,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "حرير",
+          "clue": "قماش ناعم من دودة القز",
+          "row": 8,
+          "col": 1,
+          "direction": "across",
+          "number": 9
+        },
+        {
+          "answer": "الماس",
+          "clue": "أصلب الأحجار الكريمة",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "عطر",
+          "clue": "رائحة طيبة",
+          "row": 0,
+          "col": 5,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "ابداع",
+          "clue": "إنتاج شيء جديد",
+          "row": 2,
+          "col": 4,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "جليد",
+          "clue": "ماء متجمد",
+          "row": 6,
+          "col": 3,
+          "direction": "down",
+          "number": 8
+        }
+      ]
+    },
+    {
+      "level": 181,
+      "world": 2,
+      "difficulty": "العالم 2 · أستاذ",
+      "rows": 9,
+      "cols": 6,
+      "grid": [
+        "ف##س#ب",
+        "صبار#خ",
+        "ح##ا#ا",
+        "ي#غبار",
+        "##ص###",
+        "#عنقاء",
+        "#ن#ف##",
+        "ابرة##",
+        "#ر####"
+      ],
+      "words": [
+        {
+          "answer": "صبار",
+          "clue": "نبات صحراوي شائك",
+          "row": 1,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "غبار",
+          "clue": "تراب ناعم في الهواء",
+          "row": 3,
+          "col": 2,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "عنقاء",
+          "clue": "طائر خرافي",
+          "row": 5,
+          "col": 1,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "ابرة",
+          "clue": "نخيط بها",
+          "row": 7,
+          "col": 0,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "answer": "فصحي",
+          "clue": "اللغة العربية الرسمية",
+          "row": 0,
+          "col": 0,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "سراب",
+          "clue": "ماء يتخيله المسافر في الصحراء",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "بخار",
+          "clue": "ماء ساخن صار غازاً",
+          "row": 0,
+          "col": 5,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "غصن",
+          "clue": "فرع الشجرة",
+          "row": 3,
+          "col": 2,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "عنبر",
+          "clue": "عطر ثمين يخرج من الحوت",
+          "row": 5,
+          "col": 1,
+          "direction": "down",
+          "number": 6
+        },
+        {
+          "answer": "قفة",
+          "clue": "سلة من السعف للتسوق",
+          "row": 5,
+          "col": 3,
+          "direction": "down",
+          "number": 7
+        }
+      ]
+    },
+    {
+      "level": 182,
+      "world": 2,
+      "difficulty": "العالم 2 · أستاذ",
+      "rows": 11,
+      "cols": 5,
+      "grid": [
+        "###ق#",
+        "#جيب#",
+        "#ن#ة#",
+        "#ا##ف",
+        "مسمار",
+        "##ق#ش",
+        "م#ه#ا",
+        "سكينة",
+        "ر##ج#",
+        "حزام#",
+        "###ة#"
+      ],
+      "words": [
+        {
+          "answer": "جيب",
+          "clue": "نضع فيه أشياءنا في الملابس",
+          "row": 1,
+          "col": 1,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "مسمار",
+          "clue": "ندقه بالمطرقة",
+          "row": 4,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "سكينة",
+          "clue": "هدوء النفس",
+          "row": 7,
+          "col": 0,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "حزام",
+          "clue": "نشده على الخصر",
+          "row": 9,
+          "col": 0,
+          "direction": "across",
+          "number": 9
+        },
+        {
+          "answer": "قبة",
+          "clue": "سقف مستدير",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "جناس",
+          "clue": "تشابه كلمتين في اللفظ",
+          "row": 1,
+          "col": 1,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "فرشاة",
+          "clue": "ننظف بها الأسنان",
+          "row": 3,
+          "col": 4,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "مقهي",
+          "clue": "مكان لشرب القهوة",
+          "row": 4,
+          "col": 2,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "مسرح",
+          "clue": "تعرض عليه المسرحيات",
+          "row": 6,
+          "col": 0,
+          "direction": "down",
+          "number": 6
+        },
+        {
+          "answer": "نجمة",
+          "clue": "نجم صغير",
+          "row": 7,
+          "col": 3,
+          "direction": "down",
+          "number": 8
+        }
+      ]
+    },
+    {
+      "level": 183,
+      "world": 2,
+      "difficulty": "العالم 2 · أستاذ",
+      "rows": 6,
+      "cols": 9,
+      "grid": [
+        "#هريسة###",
+        "#ي#م####ت",
+        "دلتا#ب##ف",
+        "ه##محرك#ا",
+        "شرفة#ز##ؤ",
+        "ة####خيال"
+      ],
+      "words": [
+        {
+          "answer": "هريسة",
+          "clue": "معجون الفلفل الحار",
+          "row": 0,
+          "col": 1,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "دلتا",
+          "clue": "مصب النهر المروحي",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "محرك",
+          "clue": "يحرك السيارة",
+          "row": 3,
+          "col": 3,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "شرفة",
+          "clue": "بلكونة",
+          "row": 4,
+          "col": 0,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "خيال",
+          "clue": "تصور ما ليس موجوداً",
+          "row": 5,
+          "col": 5,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "answer": "هيل",
+          "clue": "توابل تضاف للقهوة العربية",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "يمامة",
+          "clue": "طائر يشبه الحمامة",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "تفاؤل",
+          "clue": "توقع الخير",
+          "row": 1,
+          "col": 8,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "دهشة",
+          "clue": "تعجب شديد",
+          "row": 2,
+          "col": 0,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "برزخ",
+          "clue": "يابسة ضيقة بين بحرين",
+          "row": 2,
+          "col": 5,
+          "direction": "down",
+          "number": 5
+        }
+      ]
+    },
+    {
+      "level": 184,
+      "world": 2,
+      "difficulty": "العالم 2 · أستاذ",
+      "rows": 7,
+      "cols": 9,
+      "grid": [
+        "ج#######خ",
+        "ل#####مثل",
+        "دقيق#ش#م#",
+        "#ن#نافورة",
+        "#ط#ا#ق#ة#",
+        "ذروة#####",
+        "#ة#######"
+      ],
+      "words": [
+        {
+          "answer": "مثل",
+          "clue": "قول شائع يضرب",
+          "row": 1,
+          "col": 6,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "دقيق",
+          "clue": "طحين",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "نافورة",
+          "clue": "ماء يتدفق في الحديقة",
+          "row": 3,
+          "col": 3,
+          "direction": "across",
+          "number": 9
+        },
+        {
+          "answer": "ذروة",
+          "clue": "أعلى نقطة",
+          "row": 5,
+          "col": 0,
+          "direction": "across",
+          "number": 10
+        },
+        {
+          "answer": "جلد",
+          "clue": "غطاء الجسم",
+          "row": 0,
+          "col": 0,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "خل",
+          "clue": "سائل حامض للسلطة",
+          "row": 0,
+          "col": 8,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "ثمرة",
+          "clue": "ما تحمله الشجرة",
+          "row": 1,
+          "col": 7,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "قنطرة",
+          "clue": "جسر مقوس",
+          "row": 2,
+          "col": 1,
+          "direction": "down",
+          "number": 6
+        },
+        {
+          "answer": "قناة",
+          "clue": "مجرى مائي صناعي",
+          "row": 2,
+          "col": 3,
+          "direction": "down",
+          "number": 7
+        },
+        {
+          "answer": "شفق",
+          "clue": "ضوء أحمر بعد الغروب",
+          "row": 2,
+          "col": 5,
+          "direction": "down",
+          "number": 8
+        }
+      ]
+    },
+    {
+      "level": 185,
+      "world": 2,
+      "difficulty": "العالم 2 · أستاذ",
+      "rows": 11,
+      "cols": 6,
+      "grid": [
+        "#ضباب#",
+        "ث#ر#ذ#",
+        "ق#غ#ر#",
+        "بصيرة#",
+        "#ق####",
+        "#ينبوع",
+        "#ع##ف#",
+        "##محار",
+        "##و#ء#",
+        "##ج###",
+        "##ة###"
+      ],
+      "words": [
+        {
+          "answer": "ضباب",
+          "clue": "غيم قريب من الأرض",
+          "row": 0,
+          "col": 1,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "بصيرة",
+          "clue": "رؤية القلب",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "ينبوع",
+          "clue": "ماء يخرج من الأرض",
+          "row": 5,
+          "col": 1,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "محار",
+          "clue": "يعيش داخل صدفة",
+          "row": 7,
+          "col": 2,
+          "direction": "across",
+          "number": 9
+        },
+        {
+          "answer": "برغي",
+          "clue": "مسمار ملولب",
+          "row": 0,
+          "col": 2,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "بذرة",
+          "clue": "منها ينبت النبات",
+          "row": 0,
+          "col": 4,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "ثقب",
+          "clue": "فتحة صغيرة",
+          "row": 1,
+          "col": 0,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "صقيع",
+          "clue": "برد شديد يجمد الماء",
+          "row": 3,
+          "col": 1,
+          "direction": "down",
+          "number": 6
+        },
+        {
+          "answer": "وفاء",
+          "clue": "حفظ العهد",
+          "row": 5,
+          "col": 4,
+          "direction": "down",
+          "number": 8
+        },
+        {
+          "answer": "موجة",
+          "clue": "ترتفع في البحر",
+          "row": 7,
+          "col": 2,
+          "direction": "down",
+          "number": 9
+        }
+      ]
+    },
+    {
+      "level": 186,
+      "world": 2,
+      "difficulty": "العالم 2 · أستاذ",
+      "rows": 6,
+      "cols": 6,
+      "grid": [
+        "#جيتار",
+        "يد#ن#ئ",
+        "ا##سنة",
+        "قط##ز#",
+        "و##شهر",
+        "ت###ة#"
+      ],
+      "words": [
+        {
+          "answer": "جيتار",
+          "clue": "آلة لها ستة أوتار",
+          "row": 0,
+          "col": 1,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "يد",
+          "clue": "فيها خمسة أصابع",
+          "row": 1,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "سنة",
+          "clue": "اثنا عشر شهراً",
+          "row": 2,
+          "col": 3,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "قط",
+          "clue": "حيوان أليف يموء",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "شهر",
+          "clue": "ثلاثون يوماً تقريباً",
+          "row": 4,
+          "col": 3,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "answer": "جد",
+          "clue": "والد الأب",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "تنس",
+          "clue": "رياضة بالمضرب والكرة",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "رئة",
+          "clue": "عضو التنفس",
+          "row": 0,
+          "col": 5,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "ياقوت",
+          "clue": "حجر كريم أحمر",
+          "row": 1,
+          "col": 0,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "نزهة",
+          "clue": "خروج للتنزه في الطبيعة",
+          "row": 2,
+          "col": 4,
+          "direction": "down",
+          "number": 6
+        }
+      ]
+    },
+    {
+      "level": 187,
+      "world": 2,
+      "difficulty": "العالم 2 · أستاذ",
+      "rows": 7,
+      "cols": 9,
+      "grid": [
+        "وشاح###م#",
+        "#ا#منظار#",
+        "#ي#ا#ه#ج#",
+        "###مهرجان",
+        "نحلة###ن#",
+        "##ح######",
+        "#سنجاب###"
+      ],
+      "words": [
+        {
+          "answer": "وشاح",
+          "clue": "يلف حول العنق",
+          "row": 0,
+          "col": 0,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "منظار",
+          "clue": "نرى به البعيد",
+          "row": 1,
+          "col": 3,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "مهرجان",
+          "clue": "احتفال كبير",
+          "row": 3,
+          "col": 3,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "نحلة",
+          "clue": "حشرة تصنع العسل",
+          "row": 4,
+          "col": 0,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "answer": "سنجاب",
+          "clue": "يجمع البندق",
+          "row": 6,
+          "col": 1,
+          "direction": "across",
+          "number": 10
+        },
+        {
+          "answer": "شاي",
+          "clue": "مشروب ساخن من أوراق نبات",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "حمامة",
+          "clue": "طائر السلام",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "مرجان",
+          "clue": "كائن بحري يشكل الشعاب",
+          "row": 0,
+          "col": 7,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "ظهر",
+          "clue": "منتصف النهار",
+          "row": 1,
+          "col": 5,
+          "direction": "down",
+          "number": 6
+        },
+        {
+          "answer": "لحن",
+          "clue": "نغمة موسيقية",
+          "row": 4,
+          "col": 2,
+          "direction": "down",
+          "number": 9
+        }
+      ]
+    },
+    {
+      "level": 188,
+      "world": 2,
+      "difficulty": "العالم 2 · أستاذ",
+      "rows": 9,
+      "cols": 6,
+      "grid": [
+        "كناية#",
+        "ر#####",
+        "زخرفة#",
+        "#ز#ي##",
+        "#ا#لبن",
+        "#م##ل#",
+        "كيمياء",
+        "##ط#غ#",
+        "ممرضة#"
+      ],
+      "words": [
+        {
+          "answer": "كناية",
+          "clue": "تعبير بمعنى غير مباشر",
+          "row": 0,
+          "col": 0,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "زخرفة",
+          "clue": "نقوش جميلة",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "لبن",
+          "clue": "حليب رائب",
+          "row": 4,
+          "col": 3,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "كيمياء",
+          "clue": "علم المواد وتفاعلاتها",
+          "row": 6,
+          "col": 0,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "ممرضة",
+          "clue": "تساعد الطبيب",
+          "row": 8,
+          "col": 0,
+          "direction": "across",
+          "number": 9
+        },
+        {
+          "answer": "كرز",
+          "clue": "فاكهة حمراء صغيرة",
+          "row": 0,
+          "col": 0,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "خزامي",
+          "clue": "زهرة بنفسجية عطرة",
+          "row": 2,
+          "col": 1,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "فيل",
+          "clue": "حيوان ضخم له خرطوم",
+          "row": 2,
+          "col": 3,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "بلاغة",
+          "clue": "فن الكلام المؤثر",
+          "row": 4,
+          "col": 4,
+          "direction": "down",
+          "number": 6
+        },
+        {
+          "answer": "مطر",
+          "clue": "ماء ينزل من الغيوم",
+          "row": 6,
+          "col": 2,
+          "direction": "down",
+          "number": 8
+        }
+      ]
+    },
+    {
+      "level": 189,
+      "world": 2,
+      "difficulty": "العالم 2 · أستاذ",
+      "rows": 8,
+      "cols": 6,
+      "grid": [
+        "حديقة#",
+        "م##ب##",
+        "ا##عود",
+        "سلطة##",
+        "#ي##غ#",
+        "تلسكوب",
+        "##ق#ل#",
+        "صدفة##"
+      ],
+      "words": [
+        {
+          "answer": "حديقة",
+          "clue": "فيها أشجار وورود",
+          "row": 0,
+          "col": 0,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "عود",
+          "clue": "آلة طرب عربية",
+          "row": 2,
+          "col": 3,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "سلطة",
+          "clue": "خضار مقطعة",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "تلسكوب",
+          "clue": "منظار فلكي",
+          "row": 5,
+          "col": 0,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "صدفة",
+          "clue": "لقاء دون موعد",
+          "row": 7,
+          "col": 0,
+          "direction": "across",
+          "number": 9
+        },
+        {
+          "answer": "حماس",
+          "clue": "نشاط واندفاع",
+          "row": 0,
+          "col": 0,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "قبعة",
+          "clue": "غطاء للرأس",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "ليل",
+          "clue": "وقت الظلام",
+          "row": 3,
+          "col": 1,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "غول",
+          "clue": "كائن مخيف في الحكايات",
+          "row": 4,
+          "col": 4,
+          "direction": "down",
+          "number": 6
+        },
+        {
+          "answer": "سقف",
+          "clue": "أعلى الغرفة",
+          "row": 5,
+          "col": 2,
+          "direction": "down",
+          "number": 8
+        }
+      ]
+    },
+    {
+      "level": 190,
+      "world": 2,
+      "difficulty": "العالم 2 · أستاذ",
+      "rows": 10,
+      "cols": 6,
+      "grid": [
+        "#خ####",
+        "شطرنج#",
+        "###ا##",
+        "غوريلا",
+        "ا###و#",
+        "زيتون#",
+        "##و##ه",
+        "#بترول",
+        "#####ا",
+        "#####ل"
+      ],
+      "words": [
+        {
+          "answer": "شطرنج",
+          "clue": "لعبة الملك والوزير",
+          "row": 1,
+          "col": 0,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "غوريلا",
+          "clue": "أكبر القردة",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "زيتون",
+          "clue": "ثمر أخضر أو أسود",
+          "row": 5,
+          "col": 0,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "بترول",
+          "clue": "زيت يستخرج من الأرض",
+          "row": 7,
+          "col": 1,
+          "direction": "across",
+          "number": 9
+        },
+        {
+          "answer": "خط",
+          "clue": "فن الكتابة الجميلة",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "ناي",
+          "clue": "آلة نفخ من القصب",
+          "row": 1,
+          "col": 3,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "غاز",
+          "clue": "مادة كالهواء",
+          "row": 3,
+          "col": 0,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "لون",
+          "clue": "أحمر أو أزرق مثلاً",
+          "row": 3,
+          "col": 4,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "توت",
+          "clue": "فاكهة صغيرة حمراء أو سوداء",
+          "row": 5,
+          "col": 2,
+          "direction": "down",
+          "number": 7
+        },
+        {
+          "answer": "هلال",
+          "clue": "القمر في أول الشهر",
+          "row": 6,
+          "col": 5,
+          "direction": "down",
+          "number": 8
+        }
+      ]
+    },
+    {
+      "level": 191,
+      "world": 2,
+      "difficulty": "العالم 2 · أستاذ",
+      "rows": 8,
+      "cols": 8,
+      "grid": [
+        "####م###",
+        "#بحيرة##",
+        "#ط######",
+        "بائع#عسل",
+        "#ط#ش#م##",
+        "جاذبية##",
+        "ز#######",
+        "رعد#####"
+      ],
+      "words": [
+        {
+          "answer": "بحيرة",
+          "clue": "ماء تحيط به اليابسة",
+          "row": 1,
+          "col": 1,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "بائع",
+          "clue": "يبيع في المحل",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "عسل",
+          "clue": "يصنعه النحل",
+          "row": 3,
+          "col": 5,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "جاذبية",
+          "clue": "قوة تشدنا إلى الأرض",
+          "row": 5,
+          "col": 0,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "رعد",
+          "clue": "صوت قوي في العاصفة",
+          "row": 7,
+          "col": 0,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "مر",
+          "clue": "طعم القهوة بلا سكر",
+          "row": 0,
+          "col": 4,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "بطاطا",
+          "clue": "نصنع منها البطاطس المقلية",
+          "row": 1,
+          "col": 1,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "عشب",
+          "clue": "نبات أخضر قصير",
+          "row": 3,
+          "col": 3,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "عمة",
+          "clue": "أخت الأب",
+          "row": 3,
+          "col": 5,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "جزر",
+          "clue": "خضار برتقالي يحبه الأرنب",
+          "row": 5,
+          "col": 0,
+          "direction": "down",
+          "number": 6
+        }
+      ]
+    },
+    {
+      "level": 192,
+      "world": 2,
+      "difficulty": "العالم 2 · أستاذ",
+      "rows": 11,
+      "cols": 5,
+      "grid": [
+        "##ه##",
+        "##د##",
+        "#تفاح",
+        "#ق###",
+        "ضوضاء",
+        "#ي#ف#",
+        "#محقق",
+        "##ر#ل",
+        "#طابع",
+        "##ر#ة",
+        "كرة##"
+      ],
+      "words": [
+        {
+          "answer": "تفاح",
+          "clue": "فاكهة حمراء أو خضراء",
+          "row": 2,
+          "col": 1,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "ضوضاء",
+          "clue": "أصوات مزعجة",
+          "row": 4,
+          "col": 0,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "محقق",
+          "clue": "يبحث عن الأدلة ويحل الألغاز",
+          "row": 6,
+          "col": 1,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "طابع",
+          "clue": "نلصقه على الرسالة",
+          "row": 8,
+          "col": 1,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "answer": "كرة",
+          "clue": "نلعب بها في الملعب",
+          "row": 10,
+          "col": 0,
+          "direction": "across",
+          "number": 9
+        },
+        {
+          "answer": "هدف",
+          "clue": "إصابة المرمى",
+          "row": 0,
+          "col": 2,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "تقويم",
+          "clue": "جدول الأيام والشهور",
+          "row": 2,
+          "col": 1,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "افق",
+          "clue": "حيث تلتقي الأرض بالسماء",
+          "row": 4,
+          "col": 3,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "حرارة",
+          "clue": "عكس البرودة",
+          "row": 6,
+          "col": 2,
+          "direction": "down",
+          "number": 6
+        },
+        {
+          "answer": "قلعة",
+          "clue": "حصن الملوك قديماً",
+          "row": 6,
+          "col": 4,
+          "direction": "down",
+          "number": 7
+        }
+      ]
+    },
+    {
+      "level": 193,
+      "world": 2,
+      "difficulty": "العالم 2 · أستاذ",
+      "rows": 8,
+      "cols": 8,
+      "grid": [
+        "#د###غ##",
+        "ميدالية#",
+        "#ك#ذ#م#م",
+        "##كنبة#ش",
+        "##و#ر##م",
+        "كلب#قماش",
+        "######خ#",
+        "######ت#"
+      ],
+      "words": [
+        {
+          "answer": "ميدالية",
+          "clue": "جائزة تعلق في الرقبة",
+          "row": 1,
+          "col": 0,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "كنبة",
+          "clue": "أريكة نجلس عليها",
+          "row": 3,
+          "col": 2,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "كلب",
+          "clue": "حيوان أليف ينبح",
+          "row": 5,
+          "col": 0,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "answer": "قماش",
+          "clue": "نصنع منه الملابس",
+          "row": 5,
+          "col": 4,
+          "direction": "across",
+          "number": 9
+        },
+        {
+          "answer": "ديك",
+          "clue": "يصيح عند الفجر",
+          "row": 0,
+          "col": 1,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "غيمة",
+          "clue": "بيضاء في السماء",
+          "row": 0,
+          "col": 5,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "اذن",
+          "clue": "نسمع بها",
+          "row": 1,
+          "col": 3,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "مشمش",
+          "clue": "فاكهة برتقالية صغيرة",
+          "row": 2,
+          "col": 7,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "كوب",
+          "clue": "نشرب فيه",
+          "row": 3,
+          "col": 2,
+          "direction": "down",
+          "number": 6
+        },
+        {
+          "answer": "برق",
+          "clue": "ضوء خاطف في العاصفة",
+          "row": 3,
+          "col": 4,
+          "direction": "down",
+          "number": 7
+        },
+        {
+          "answer": "اخت",
+          "clue": "بنت أمك وأبيك",
+          "row": 5,
+          "col": 6,
+          "direction": "down",
+          "number": 10
+        }
+      ]
+    },
+    {
+      "level": 194,
+      "world": 2,
+      "difficulty": "العالم 2 · أستاذ",
+      "rows": 10,
+      "cols": 6,
+      "grid": [
+        "###سكر",
+        "####ا#",
+        "#نرجس#",
+        "##ك###",
+        "#حضيض#",
+        "#ك####",
+        "#مريخ#",
+        "ع#ح#ي#",
+        "مثلجات",
+        "##ة#ر#"
+      ],
+      "words": [
+        {
+          "answer": "سكر",
+          "clue": "حلو نضعه في الشاي",
+          "row": 0,
+          "col": 3,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "نرجس",
+          "clue": "زهر أصفر جميل",
+          "row": 2,
+          "col": 1,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "حضيض",
+          "clue": "أدنى نقطة",
+          "row": 4,
+          "col": 1,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "مريخ",
+          "clue": "الكوكب الأحمر",
+          "row": 6,
+          "col": 1,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "مثلجات",
+          "clue": "حلوى باردة",
+          "row": 8,
+          "col": 0,
+          "direction": "across",
+          "number": 10
+        },
+        {
+          "answer": "كاس",
+          "clue": "جائزة البطولة",
+          "row": 0,
+          "col": 4,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "ركض",
+          "clue": "جري",
+          "row": 2,
+          "col": 2,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "حكم",
+          "clue": "يدير المباراة",
+          "row": 4,
+          "col": 1,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "رحلة",
+          "clue": "سفر قصير",
+          "row": 6,
+          "col": 2,
+          "direction": "down",
+          "number": 7
+        },
+        {
+          "answer": "خيار",
+          "clue": "خضار أخضر طويل",
+          "row": 6,
+          "col": 4,
+          "direction": "down",
+          "number": 8
+        },
+        {
+          "answer": "عم",
+          "clue": "أخو الأب",
+          "row": 7,
+          "col": 0,
+          "direction": "down",
+          "number": 9
+        }
+      ]
+    },
+    {
+      "level": 195,
+      "world": 2,
+      "difficulty": "العالم 2 · أستاذ",
+      "rows": 4,
+      "cols": 12,
+      "grid": [
+        "اختراع#ق#حار",
+        "م####ن#طبل##",
+        "###اوبرا#ي##",
+        "كثيب###روبوت"
+      ],
+      "words": [
+        {
+          "answer": "اختراع",
+          "clue": "شيء جديد يبتكره الإنسان",
+          "row": 0,
+          "col": 0,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "حار",
+          "clue": "عكس بارد",
+          "row": 0,
+          "col": 9,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "طبل",
+          "clue": "آلة نضربها بالعصا",
+          "row": 1,
+          "col": 7,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "اوبرا",
+          "clue": "مسرحية غنائية",
+          "row": 2,
+          "col": 3,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "كثيب",
+          "clue": "تل من الرمل",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "روبوت",
+          "clue": "إنسان آلي",
+          "row": 3,
+          "col": 7,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "answer": "ام",
+          "clue": "الوالدة",
+          "row": 0,
+          "col": 0,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "عنب",
+          "clue": "فاكهة في عناقيد",
+          "row": 0,
+          "col": 5,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "قطار",
+          "clue": "يسير على سكة",
+          "row": 0,
+          "col": 7,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "حليب",
+          "clue": "شراب أبيض من البقرة",
+          "row": 0,
+          "col": 9,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "اب",
+          "clue": "الوالد",
+          "row": 2,
+          "col": 3,
+          "direction": "down",
+          "number": 6
+        }
+      ]
+    },
+    {
+      "level": 196,
+      "world": 2,
+      "difficulty": "العالم 2 · أستاذ",
+      "rows": 7,
+      "cols": 9,
+      "grid": [
+        "#######ك#",
+        "##م#شجاعة",
+        "#قلب#ب#ك#",
+        "##ع#قرية#",
+        "##قصر#س##",
+        "بطة#نهار#",
+        "######ر##"
+      ],
+      "words": [
+        {
+          "answer": "شجاعة",
+          "clue": "عكس الجبن",
+          "row": 1,
+          "col": 4,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "قلب",
+          "clue": "يضخ الدم",
+          "row": 2,
+          "col": 1,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "قرية",
+          "clue": "مكان صغير في الريف",
+          "row": 3,
+          "col": 4,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "قصر",
+          "clue": "بيت الملك",
+          "row": 4,
+          "col": 2,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "answer": "بطة",
+          "clue": "طائر يسبح في البركة",
+          "row": 5,
+          "col": 0,
+          "direction": "across",
+          "number": 9
+        },
+        {
+          "answer": "نهار",
+          "clue": "وقت الضوء",
+          "row": 5,
+          "col": 4,
+          "direction": "across",
+          "number": 10
+        },
+        {
+          "answer": "كعكة",
+          "clue": "حلوى عيد الميلاد",
+          "row": 0,
+          "col": 7,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "ملعقة",
+          "clue": "نأكل بها الحساء",
+          "row": 1,
+          "col": 2,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "جبر",
+          "clue": "فرع من الرياضيات فيه مجهول",
+          "row": 1,
+          "col": 5,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "قرن",
+          "clue": "مئة سنة",
+          "row": 3,
+          "col": 4,
+          "direction": "down",
+          "number": 6
+        },
+        {
+          "answer": "يسار",
+          "clue": "عكس اليمين",
+          "row": 3,
+          "col": 6,
+          "direction": "down",
+          "number": 7
+        }
+      ]
+    },
+    {
+      "level": 197,
+      "world": 2,
+      "difficulty": "العالم 2 · أستاذ",
+      "rows": 10,
+      "cols": 6,
+      "grid": [
+        "###غ##",
+        "#حجر##",
+        "ف##فجر",
+        "مهنة#م",
+        "##س##ا",
+        "#بركان",
+        "ط##س##",
+        "مجهر##",
+        "و#####",
+        "ح#####"
+      ],
+      "words": [
+        {
+          "answer": "حجر",
+          "clue": "قطعة من الصخر",
+          "row": 1,
+          "col": 1,
+          "direction": "across",
+          "number": 2
+        },
+        {
+          "answer": "فجر",
+          "clue": "أول ضوء في الصباح",
+          "row": 2,
+          "col": 3,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "مهنة",
+          "clue": "عمل الإنسان",
+          "row": 3,
+          "col": 0,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "بركان",
+          "clue": "جبل يقذف الحمم",
+          "row": 5,
+          "col": 1,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "answer": "مجهر",
+          "clue": "يكبر الأشياء الصغيرة جداً",
+          "row": 7,
+          "col": 0,
+          "direction": "across",
+          "number": 11
+        },
+        {
+          "answer": "غرفة",
+          "clue": "جزء من البيت",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 1
+        },
+        {
+          "answer": "فم",
+          "clue": "نأكل به",
+          "row": 2,
+          "col": 0,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "رمان",
+          "clue": "فاكهة حباتها حمراء",
+          "row": 2,
+          "col": 5,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "نسر",
+          "clue": "طائر جارح قوي",
+          "row": 3,
+          "col": 2,
+          "direction": "down",
+          "number": 7
+        },
+        {
+          "answer": "كسر",
+          "clue": "النصف مثال له",
+          "row": 5,
+          "col": 3,
+          "direction": "down",
+          "number": 9
+        },
+        {
+          "answer": "طموح",
+          "clue": "رغبة قوية في النجاح",
+          "row": 6,
+          "col": 0,
+          "direction": "down",
+          "number": 10
+        }
+      ]
+    },
+    {
+      "level": 198,
+      "world": 2,
+      "difficulty": "العالم 2 · أستاذ",
+      "rows": 5,
+      "cols": 12,
+      "grid": [
+        "خيمة########",
+        "##ت#ق###بومة",
+        "صبر#صمت###ص#",
+        "ق#ج#ي#اخطبوط",
+        "ر#مبرمج###ر#"
+      ],
+      "words": [
+        {
+          "answer": "خيمة",
+          "clue": "بيت من قماش للتخييم",
+          "row": 0,
+          "col": 0,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "بومة",
+          "clue": "طائر يسهر الليل",
+          "row": 1,
+          "col": 8,
+          "direction": "across",
+          "number": 4
+        },
+        {
+          "answer": "صبر",
+          "clue": "مفتاح الفرج",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 6
+        },
+        {
+          "answer": "صمت",
+          "clue": "سكوت تام",
+          "row": 2,
+          "col": 4,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "اخطبوط",
+          "clue": "له ثمانية أذرع",
+          "row": 3,
+          "col": 6,
+          "direction": "across",
+          "number": 9
+        },
+        {
+          "answer": "مبرمج",
+          "clue": "يكتب برامج الحاسوب",
+          "row": 4,
+          "col": 2,
+          "direction": "across",
+          "number": 10
+        },
+        {
+          "answer": "مترجم",
+          "clue": "ينقل الكلام من لغة إلى أخرى",
+          "row": 0,
+          "col": 2,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "قصير",
+          "clue": "عكس طويل",
+          "row": 1,
+          "col": 4,
+          "direction": "down",
+          "number": 3
+        },
+        {
+          "answer": "مصور",
+          "clue": "يلتقط الصور",
+          "row": 1,
+          "col": 10,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "صقر",
+          "clue": "طائر الصيد عند العرب",
+          "row": 2,
+          "col": 0,
+          "direction": "down",
+          "number": 6
+        },
+        {
+          "answer": "تاج",
+          "clue": "يلبسه الملك",
+          "row": 2,
+          "col": 6,
+          "direction": "down",
+          "number": 8
+        }
+      ]
+    },
+    {
+      "level": 199,
+      "world": 2,
+      "difficulty": "العالم 2 · أستاذ",
+      "rows": 6,
+      "cols": 9,
+      "grid": [
+        "موظف##ذهب",
+        "###ضيف##ط",
+        "نخلة#ر##ا",
+        "####صنوبر",
+        "##ندي###ي",
+        "####فصاحة"
+      ],
+      "words": [
+        {
+          "answer": "موظف",
+          "clue": "يعمل في شركة",
+          "row": 0,
+          "col": 0,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "ذهب",
+          "clue": "معدن المركز الأول",
+          "row": 0,
+          "col": 6,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "ضيف",
+          "clue": "زائر في البيت",
+          "row": 1,
+          "col": 3,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "نخلة",
+          "clue": "شجرة التمر",
+          "row": 2,
+          "col": 0,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "صنوبر",
+          "clue": "شجرة دائمة الخضرة",
+          "row": 3,
+          "col": 4,
+          "direction": "across",
+          "number": 8
+        },
+        {
+          "answer": "ندي",
+          "clue": "قطرات الماء صباحاً",
+          "row": 4,
+          "col": 2,
+          "direction": "across",
+          "number": 9
+        },
+        {
+          "answer": "فصاحة",
+          "clue": "حسن البيان في الكلام",
+          "row": 5,
+          "col": 4,
+          "direction": "across",
+          "number": 10
+        },
+        {
+          "answer": "فضة",
+          "clue": "معدن المركز الثاني",
+          "row": 0,
+          "col": 3,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "بطارية",
+          "clue": "مصدر طاقة صغير",
+          "row": 0,
+          "col": 8,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "فرن",
+          "clue": "نخبز فيه",
+          "row": 1,
+          "col": 5,
+          "direction": "down",
+          "number": 6
+        },
+        {
+          "answer": "صيف",
+          "clue": "فصل الحر",
+          "row": 3,
+          "col": 4,
+          "direction": "down",
+          "number": 8
+        }
+      ]
+    },
+    {
+      "level": 200,
+      "world": 2,
+      "difficulty": "العالم 2 · أستاذ",
+      "rows": 8,
+      "cols": 9,
+      "grid": [
+        "######سوق",
+        "يعسوب###ف",
+        "##ر##غزال",
+        "##ي##ر#ن#",
+        "##عنكبوت#",
+        "####ت##ر#",
+        "####اسفنج",
+        "##ذئب##ت#"
+      ],
+      "words": [
+        {
+          "answer": "سوق",
+          "clue": "مكان للبيع والشراء",
+          "row": 0,
+          "col": 6,
+          "direction": "across",
+          "number": 1
+        },
+        {
+          "answer": "يعسوب",
+          "clue": "حشرة بأجنحة شفافة",
+          "row": 1,
+          "col": 0,
+          "direction": "across",
+          "number": 3
+        },
+        {
+          "answer": "غزال",
+          "clue": "حيوان رشيق سريع",
+          "row": 2,
+          "col": 5,
+          "direction": "across",
+          "number": 5
+        },
+        {
+          "answer": "عنكبوت",
+          "clue": "ينسج بيته",
+          "row": 4,
+          "col": 2,
+          "direction": "across",
+          "number": 7
+        },
+        {
+          "answer": "اسفنج",
+          "clue": "كائن بحري يمتص الماء",
+          "row": 6,
+          "col": 4,
+          "direction": "across",
+          "number": 9
+        },
+        {
+          "answer": "ذئب",
+          "clue": "يعوي في الليل",
+          "row": 7,
+          "col": 2,
+          "direction": "across",
+          "number": 10
+        },
+        {
+          "answer": "قفل",
+          "clue": "يغلق الباب",
+          "row": 0,
+          "col": 8,
+          "direction": "down",
+          "number": 2
+        },
+        {
+          "answer": "سريع",
+          "clue": "عكس بطيء",
+          "row": 1,
+          "col": 2,
+          "direction": "down",
+          "number": 4
+        },
+        {
+          "answer": "غرب",
+          "clue": "تغرب فيه الشمس",
+          "row": 2,
+          "col": 5,
+          "direction": "down",
+          "number": 5
+        },
+        {
+          "answer": "انترنت",
+          "clue": "شبكة عالمية",
+          "row": 2,
+          "col": 7,
+          "direction": "down",
+          "number": 6
+        },
+        {
+          "answer": "كتاب",
+          "clue": "نقرأ فيه",
+          "row": 4,
+          "col": 4,
+          "direction": "down",
+          "number": 8
+        }
+      ]
     }
   ]
 }

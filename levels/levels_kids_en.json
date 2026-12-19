@@ -1,0 +1,1758 @@
+{
+ "title": "للصغار",
+ "levels": [
+  {
+   "rows": 3,
+   "cols": 6,
+   "grid": [
+    "##S###",
+    "##U###",
+    "PENCIL"
+   ],
+   "words": [
+    {
+     "answer": "PENCIL",
+     "clue": "We write with it",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "✏️"
+    },
+    {
+     "answer": "SUN",
+     "clue": "It shines in the day",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 1,
+     "picture": "☀️"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 6,
+   "grid": [
+    "TURTLE",
+    "####E#",
+    "####G#"
+   ],
+   "words": [
+    {
+     "answer": "TURTLE",
+     "clue": "It walks slowly",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "🐢"
+    },
+    {
+     "answer": "LEG",
+     "clue": "We walk with it",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "🦵"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 6,
+   "grid": [
+    "#C####",
+    "CARROT",
+    "#P####"
+   ],
+   "words": [
+    {
+     "answer": "CARROT",
+     "clue": "An orange vegetable",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🥕"
+    },
+    {
+     "answer": "CAP",
+     "clue": "We wear it on our head",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🧢"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 6,
+   "grid": [
+    "####B#",
+    "MONKEY",
+    "####E#"
+   ],
+   "words": [
+    {
+     "answer": "MONKEY",
+     "clue": "It loves bananas",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐒"
+    },
+    {
+     "answer": "BEE",
+     "clue": "It makes honey",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 1,
+     "picture": "🐝"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 5,
+   "grid": [
+    "B####",
+    "U####",
+    "SHIRT"
+   ],
+   "words": [
+    {
+     "answer": "SHIRT",
+     "clue": "We wear it every day",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "👕"
+    },
+    {
+     "answer": "BUS",
+     "clue": "It takes us to school",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "🚌"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 6,
+   "grid": [
+    "#####E",
+    "#####A",
+    "FLOWER"
+   ],
+   "words": [
+    {
+     "answer": "FLOWER",
+     "clue": "It grows in the garden",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🌼"
+    },
+    {
+     "answer": "EAR",
+     "clue": "We hear with it",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 1,
+     "picture": "👂"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 5,
+   "grid": [
+    "##B##",
+    "##E##",
+    "PLANE",
+    "##R##"
+   ],
+   "words": [
+    {
+     "answer": "PLANE",
+     "clue": "It flies in the sky",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "✈️"
+    },
+    {
+     "answer": "BEAR",
+     "clue": "It loves honey",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 1,
+     "picture": "🐻"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 6,
+   "grid": [
+    "##T###",
+    "CHERRY",
+    "O#N###",
+    "W#T###"
+   ],
+   "words": [
+    {
+     "answer": "CHERRY",
+     "clue": "A small red fruit with a stone",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🍒"
+    },
+    {
+     "answer": "TENT",
+     "clue": "A house made of cloth",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 1,
+     "picture": "⛺"
+    },
+    {
+     "answer": "COW",
+     "clue": "It gives us milk",
+     "row": 1,
+     "col": 0,
+     "direction": "down",
+     "number": 2,
+     "picture": "🐄"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 6,
+   "grid": [
+    "BREAD#",
+    "##Y###",
+    "#TEDDY"
+   ],
+   "words": [
+    {
+     "answer": "BREAD",
+     "clue": "We eat it every day",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "🍞"
+    },
+    {
+     "answer": "TEDDY",
+     "clue": "A soft toy bear",
+     "row": 2,
+     "col": 1,
+     "direction": "across",
+     "number": 3,
+     "picture": "🧸"
+    },
+    {
+     "answer": "EYE",
+     "clue": "We see with it",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 2,
+     "picture": "👁️"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 5,
+   "grid": [
+    "O###B",
+    "WHALE",
+    "L###D"
+   ],
+   "words": [
+    {
+     "answer": "WHALE",
+     "clue": "The biggest animal in the sea",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐳"
+    },
+    {
+     "answer": "OWL",
+     "clue": "It stays up at night",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "🦉"
+    },
+    {
+     "answer": "BED",
+     "clue": "We sleep in it",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "🛏️"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 5,
+   "grid": [
+    "A###C",
+    "N###A",
+    "TIGER"
+   ],
+   "words": [
+    {
+     "answer": "TIGER",
+     "clue": "A big striped cat",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐯"
+    },
+    {
+     "answer": "ANT",
+     "clue": "A tiny busy insect",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "🐜"
+    },
+    {
+     "answer": "CAR",
+     "clue": "It has four wheels",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "🚗"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 6,
+   "grid": [
+    "#R####",
+    "ROCKET",
+    "#S#E##",
+    "#E#Y##"
+   ],
+   "words": [
+    {
+     "answer": "ROCKET",
+     "clue": "It goes to space",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🚀"
+    },
+    {
+     "answer": "ROSE",
+     "clue": "A pretty flower",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🌹"
+    },
+    {
+     "answer": "KEY",
+     "clue": "It opens the door",
+     "row": 1,
+     "col": 3,
+     "direction": "down",
+     "number": 3,
+     "picture": "🔑"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 6,
+   "grid": [
+    "MILK##",
+    "##I###",
+    "##O###",
+    "BANANA"
+   ],
+   "words": [
+    {
+     "answer": "MILK",
+     "clue": "A white drink",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "🥛"
+    },
+    {
+     "answer": "BANANA",
+     "clue": "A long yellow fruit",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🍌"
+    },
+    {
+     "answer": "LION",
+     "clue": "King of the jungle",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 2,
+     "picture": "🦁"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 7,
+   "grid": [
+    "E##S###",
+    "G##E###",
+    "GIRAFFE"
+   ],
+   "words": [
+    {
+     "answer": "GIRAFFE",
+     "clue": "Its neck is very long",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🦒"
+    },
+    {
+     "answer": "EGG",
+     "clue": "The hen lays it",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "🥚"
+    },
+    {
+     "answer": "SEA",
+     "clue": "Lots of blue water",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 2,
+     "picture": "🌊"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 7,
+   "grid": [
+    "##B###C",
+    "##A###O",
+    "##L###R",
+    "BALLOON"
+   ],
+   "words": [
+    {
+     "answer": "BALLOON",
+     "clue": "We blow it up at parties",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🎈"
+    },
+    {
+     "answer": "BALL",
+     "clue": "We play football with it",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 1,
+     "picture": "⚽"
+    },
+    {
+     "answer": "CORN",
+     "clue": "Yellow kernels",
+     "row": 0,
+     "col": 6,
+     "direction": "down",
+     "number": 2,
+     "picture": "🌽"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 5,
+   "grid": [
+    "CLOCK",
+    "###A#",
+    "MOUTH"
+   ],
+   "words": [
+    {
+     "answer": "CLOCK",
+     "clue": "It tells the time",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "⏰"
+    },
+    {
+     "answer": "MOUTH",
+     "clue": "We eat with it",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "👄"
+    },
+    {
+     "answer": "CAT",
+     "clue": "It says meow",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 2,
+     "picture": "🐱"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 7,
+   "grid": [
+    "DOLPHIN",
+    "####E##",
+    "CROWN##"
+   ],
+   "words": [
+    {
+     "answer": "DOLPHIN",
+     "clue": "A clever sea animal",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "🐬"
+    },
+    {
+     "answer": "CROWN",
+     "clue": "The king wears it",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "👑"
+    },
+    {
+     "answer": "HEN",
+     "clue": "It lays eggs",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "🐔"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 7,
+   "grid": [
+    "D##M###",
+    "OCTOPUS",
+    "G##O###",
+    "###N###"
+   ],
+   "words": [
+    {
+     "answer": "OCTOPUS",
+     "clue": "It has eight arms",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐙"
+    },
+    {
+     "answer": "DOG",
+     "clue": "It says woof woof",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "🐶"
+    },
+    {
+     "answer": "MOON",
+     "clue": "It shines at night",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 2,
+     "picture": "🌙"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 7,
+   "grid": [
+    "F#B####",
+    "ROOSTER",
+    "O#A####",
+    "G#T####"
+   ],
+   "words": [
+    {
+     "answer": "ROOSTER",
+     "clue": "It crows in the morning",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐓"
+    },
+    {
+     "answer": "FROG",
+     "clue": "It is green and jumps",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "🐸"
+    },
+    {
+     "answer": "BOAT",
+     "clue": "A small boat",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 2,
+     "picture": "🛶"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 7,
+   "grid": [
+    "##S##F#",
+    "PENGUIN",
+    "##A##S#",
+    "##K##H#",
+    "##E####"
+   ],
+   "words": [
+    {
+     "answer": "PENGUIN",
+     "clue": "It lives on the ice",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐧"
+    },
+    {
+     "answer": "SNAKE",
+     "clue": "It has no legs",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 1,
+     "picture": "🐍"
+    },
+    {
+     "answer": "FISH",
+     "clue": "It swims in the water",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 2,
+     "picture": "🐟"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 6,
+   "grid": [
+    "#T#S##",
+    "GRAPES",
+    "#E#O##",
+    "LEMON#",
+    "###N##"
+   ],
+   "words": [
+    {
+     "answer": "GRAPES",
+     "clue": "Fruit in a bunch",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🍇"
+    },
+    {
+     "answer": "LEMON",
+     "clue": "Yellow and sour",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🍋"
+    },
+    {
+     "answer": "TREE",
+     "clue": "It has green leaves",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🌳"
+    },
+    {
+     "answer": "SPOON",
+     "clue": "For eating soup",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 2,
+     "picture": "🥄"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 6,
+   "grid": [
+    "#S#P##",
+    "#TRAIN",
+    "#A#L##",
+    "DRUM##"
+   ],
+   "words": [
+    {
+     "answer": "TRAIN",
+     "clue": "It runs on rails",
+     "row": 1,
+     "col": 1,
+     "direction": "across",
+     "number": 3,
+     "picture": "🚆"
+    },
+    {
+     "answer": "DRUM",
+     "clue": "We bang on it",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🥁"
+    },
+    {
+     "answer": "STAR",
+     "clue": "It twinkles in the sky",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "⭐"
+    },
+    {
+     "answer": "PALM",
+     "clue": "The date tree",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 2,
+     "picture": "🌴"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 6,
+   "grid": [
+    "#C##G#",
+    "RABBIT",
+    "#K##F#",
+    "HEART#"
+   ],
+   "words": [
+    {
+     "answer": "RABBIT",
+     "clue": "It has long ears",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐰"
+    },
+    {
+     "answer": "HEART",
+     "clue": "The sign of love",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "❤️"
+    },
+    {
+     "answer": "CAKE",
+     "clue": "For a birthday",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🎂"
+    },
+    {
+     "answer": "GIFT",
+     "clue": "A present for a party",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "🎁"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 5,
+   "grid": [
+    "####B",
+    "PHONE",
+    "#A##L",
+    "SNAIL",
+    "#D###"
+   ],
+   "words": [
+    {
+     "answer": "PHONE",
+     "clue": "To talk to grandpa",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "📱"
+    },
+    {
+     "answer": "SNAIL",
+     "clue": "It carries its house",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🐌"
+    },
+    {
+     "answer": "BELL",
+     "clue": "It goes ding dong",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 1,
+     "picture": "🔔"
+    },
+    {
+     "answer": "HAND",
+     "clue": "It has five fingers",
+     "row": 1,
+     "col": 1,
+     "direction": "down",
+     "number": 3,
+     "picture": "✋"
+    }
+   ]
+  },
+  {
+   "rows": 7,
+   "cols": 6,
+   "grid": [
+    "####C#",
+    "####H#",
+    "####E#",
+    "#SHEEP",
+    "#H##S#",
+    "HORSE#",
+    "#E####"
+   ],
+   "words": [
+    {
+     "answer": "SHEEP",
+     "clue": "It has white wool",
+     "row": 3,
+     "col": 1,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐑"
+    },
+    {
+     "answer": "HORSE",
+     "clue": "We ride on its back",
+     "row": 5,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐴"
+    },
+    {
+     "answer": "CHEESE",
+     "clue": "Mice love it",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 1,
+     "picture": "🧀"
+    },
+    {
+     "answer": "SHOE",
+     "clue": "We wear it on our foot",
+     "row": 3,
+     "col": 1,
+     "direction": "down",
+     "number": 2,
+     "picture": "👟"
+    }
+   ]
+  },
+  {
+   "rows": 6,
+   "cols": 5,
+   "grid": [
+    "#S###",
+    "#T###",
+    "#A#F#",
+    "#RAIN",
+    "###R#",
+    "HONEY"
+   ],
+   "words": [
+    {
+     "answer": "RAIN",
+     "clue": "Water falling from clouds",
+     "row": 3,
+     "col": 1,
+     "direction": "across",
+     "number": 3,
+     "picture": "🌧️"
+    },
+    {
+     "answer": "HONEY",
+     "clue": "Sweet, made by bees",
+     "row": 5,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🍯"
+    },
+    {
+     "answer": "STAR",
+     "clue": "It twinkles in the sky",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "⭐"
+    },
+    {
+     "answer": "FIRE",
+     "clue": "Hot, don't touch it",
+     "row": 2,
+     "col": 3,
+     "direction": "down",
+     "number": 2,
+     "picture": "🔥"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 8,
+   "grid": [
+    "#B####D#",
+    "MUSHROOM",
+    "#L####O#",
+    "#BIRD#R#"
+   ],
+   "words": [
+    {
+     "answer": "MUSHROOM",
+     "clue": "It grows after the rain",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🍄"
+    },
+    {
+     "answer": "BIRD",
+     "clue": "It sings in the tree",
+     "row": 3,
+     "col": 1,
+     "direction": "across",
+     "number": 4,
+     "picture": "🐦"
+    },
+    {
+     "answer": "BULB",
+     "clue": "It lights up the room",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "💡"
+    },
+    {
+     "answer": "DOOR",
+     "clue": "We open it to go in",
+     "row": 0,
+     "col": 6,
+     "direction": "down",
+     "number": 2,
+     "picture": "🚪"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 8,
+   "grid": [
+    "S#####B#",
+    "HEDGEHOG",
+    "I#####O#",
+    "P##DUCK#"
+   ],
+   "words": [
+    {
+     "answer": "HEDGEHOG",
+     "clue": "It has spikes",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🦔"
+    },
+    {
+     "answer": "DUCK",
+     "clue": "It swims in the pond",
+     "row": 3,
+     "col": 3,
+     "direction": "across",
+     "number": 4,
+     "picture": "🦆"
+    },
+    {
+     "answer": "SHIP",
+     "clue": "It sails on the sea",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "🚢"
+    },
+    {
+     "answer": "BOOK",
+     "clue": "We read it",
+     "row": 0,
+     "col": 6,
+     "direction": "down",
+     "number": 2,
+     "picture": "📖"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 8,
+   "grid": [
+    "MOUNTAIN",
+    "O###R###",
+    "UMBRELLA",
+    "S###E###",
+    "E#######"
+   ],
+   "words": [
+    {
+     "answer": "MOUNTAIN",
+     "clue": "It is very high",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "⛰️"
+    },
+    {
+     "answer": "UMBRELLA",
+     "clue": "It keeps the rain off",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "☂️"
+    },
+    {
+     "answer": "MOUSE",
+     "clue": "It loves cheese",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "🐭"
+    },
+    {
+     "answer": "TREE",
+     "clue": "It has green leaves",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "🌳"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 8,
+   "grid": [
+    "B#######",
+    "I##HOUSE",
+    "K#####U#",
+    "ELEPHANT"
+   ],
+   "words": [
+    {
+     "answer": "HOUSE",
+     "clue": "We live in it",
+     "row": 1,
+     "col": 3,
+     "direction": "across",
+     "number": 2,
+     "picture": "🏠"
+    },
+    {
+     "answer": "ELEPHANT",
+     "clue": "It has a long trunk",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🐘"
+    },
+    {
+     "answer": "BIKE",
+     "clue": "It has two wheels",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "🚲"
+    },
+    {
+     "answer": "SUN",
+     "clue": "It shines in the day",
+     "row": 1,
+     "col": 6,
+     "direction": "down",
+     "number": 3,
+     "picture": "☀️"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 8,
+   "grid": [
+    "#SNOW###",
+    "##O##C##",
+    "MUSHROOM",
+    "##E##W##"
+   ],
+   "words": [
+    {
+     "answer": "SNOW",
+     "clue": "White and cold",
+     "row": 0,
+     "col": 1,
+     "direction": "across",
+     "number": 1,
+     "picture": "❄️"
+    },
+    {
+     "answer": "MUSHROOM",
+     "clue": "It grows after the rain",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🍄"
+    },
+    {
+     "answer": "NOSE",
+     "clue": "We smell with it",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 2,
+     "picture": "👃"
+    },
+    {
+     "answer": "COW",
+     "clue": "It gives us milk",
+     "row": 1,
+     "col": 5,
+     "direction": "down",
+     "number": 3,
+     "picture": "🐄"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 7,
+   "grid": [
+    "##C####",
+    "##H####",
+    "##APPLE",
+    "##I###Y",
+    "GIRAFFE"
+   ],
+   "words": [
+    {
+     "answer": "APPLE",
+     "clue": "A red fruit",
+     "row": 2,
+     "col": 2,
+     "direction": "across",
+     "number": 2,
+     "picture": "🍎"
+    },
+    {
+     "answer": "GIRAFFE",
+     "clue": "Its neck is very long",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🦒"
+    },
+    {
+     "answer": "CHAIR",
+     "clue": "We sit on it",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 1,
+     "picture": "🪑"
+    },
+    {
+     "answer": "EYE",
+     "clue": "We see with it",
+     "row": 2,
+     "col": 6,
+     "direction": "down",
+     "number": 3,
+     "picture": "👁️"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 9,
+   "grid": [
+    "#C#######",
+    "RABBIT###",
+    "#M#E#####",
+    "#ELEPHANT",
+    "#L#######"
+   ],
+   "words": [
+    {
+     "answer": "RABBIT",
+     "clue": "It has long ears",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐰"
+    },
+    {
+     "answer": "ELEPHANT",
+     "clue": "It has a long trunk",
+     "row": 3,
+     "col": 1,
+     "direction": "across",
+     "number": 4,
+     "picture": "🐘"
+    },
+    {
+     "answer": "CAMEL",
+     "clue": "Ship of the desert",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🐪"
+    },
+    {
+     "answer": "BEE",
+     "clue": "It makes honey",
+     "row": 1,
+     "col": 3,
+     "direction": "down",
+     "number": 3,
+     "picture": "🐝"
+    }
+   ]
+  },
+  {
+   "rows": 8,
+   "cols": 6,
+   "grid": [
+    "#F####",
+    "MILK#O",
+    "#R###W",
+    "PENCIL",
+    "###L##",
+    "###O##",
+    "###U##",
+    "###D##"
+   ],
+   "words": [
+    {
+     "answer": "MILK",
+     "clue": "A white drink",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🥛"
+    },
+    {
+     "answer": "PENCIL",
+     "clue": "We write with it",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "✏️"
+    },
+    {
+     "answer": "FIRE",
+     "clue": "Hot, don't touch it",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🔥"
+    },
+    {
+     "answer": "OWL",
+     "clue": "It stays up at night",
+     "row": 1,
+     "col": 5,
+     "direction": "down",
+     "number": 3,
+     "picture": "🦉"
+    },
+    {
+     "answer": "CLOUD",
+     "clue": "White in the sky",
+     "row": 3,
+     "col": 3,
+     "direction": "down",
+     "number": 5,
+     "picture": "☁️"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 6,
+   "grid": [
+    "##B#N#",
+    "CARROT",
+    "A#E#S#",
+    "PLANE#",
+    "##D###"
+   ],
+   "words": [
+    {
+     "answer": "CARROT",
+     "clue": "An orange vegetable",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🥕"
+    },
+    {
+     "answer": "PLANE",
+     "clue": "It flies in the sky",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "✈️"
+    },
+    {
+     "answer": "BREAD",
+     "clue": "We eat it every day",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 1,
+     "picture": "🍞"
+    },
+    {
+     "answer": "NOSE",
+     "clue": "We smell with it",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "👃"
+    },
+    {
+     "answer": "CAP",
+     "clue": "We wear it on our head",
+     "row": 1,
+     "col": 0,
+     "direction": "down",
+     "number": 3,
+     "picture": "🧢"
+    }
+   ]
+  },
+  {
+   "rows": 8,
+   "cols": 7,
+   "grid": [
+    "#####H#",
+    "##HONEY",
+    "#####D#",
+    "#####G#",
+    "##BIKE#",
+    "##A##H#",
+    "BALLOON",
+    "##L##G#"
+   ],
+   "words": [
+    {
+     "answer": "HONEY",
+     "clue": "Sweet, made by bees",
+     "row": 1,
+     "col": 2,
+     "direction": "across",
+     "number": 2,
+     "picture": "🍯"
+    },
+    {
+     "answer": "BIKE",
+     "clue": "It has two wheels",
+     "row": 4,
+     "col": 2,
+     "direction": "across",
+     "number": 3,
+     "picture": "🚲"
+    },
+    {
+     "answer": "BALLOON",
+     "clue": "We blow it up at parties",
+     "row": 6,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🎈"
+    },
+    {
+     "answer": "HEDGEHOG",
+     "clue": "It has spikes",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 1,
+     "picture": "🦔"
+    },
+    {
+     "answer": "BALL",
+     "clue": "We play football with it",
+     "row": 4,
+     "col": 2,
+     "direction": "down",
+     "number": 3,
+     "picture": "⚽"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 8,
+   "grid": [
+    "####R###",
+    "#OCTOPUS",
+    "B###S##E",
+    "UMBRELLA",
+    "S#######"
+   ],
+   "words": [
+    {
+     "answer": "OCTOPUS",
+     "clue": "It has eight arms",
+     "row": 1,
+     "col": 1,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐙"
+    },
+    {
+     "answer": "UMBRELLA",
+     "clue": "It keeps the rain off",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 5,
+     "picture": "☂️"
+    },
+    {
+     "answer": "ROSE",
+     "clue": "A pretty flower",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 1,
+     "picture": "🌹"
+    },
+    {
+     "answer": "SEA",
+     "clue": "Lots of blue water",
+     "row": 1,
+     "col": 7,
+     "direction": "down",
+     "number": 3,
+     "picture": "🌊"
+    },
+    {
+     "answer": "BUS",
+     "clue": "It takes us to school",
+     "row": 2,
+     "col": 0,
+     "direction": "down",
+     "number": 4,
+     "picture": "🚌"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 7,
+   "grid": [
+    "CAMEL##",
+    "O#O##L#",
+    "ROOSTER",
+    "N#N##G#"
+   ],
+   "words": [
+    {
+     "answer": "CAMEL",
+     "clue": "Ship of the desert",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "🐪"
+    },
+    {
+     "answer": "ROOSTER",
+     "clue": "It crows in the morning",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🐓"
+    },
+    {
+     "answer": "CORN",
+     "clue": "Yellow kernels",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "🌽"
+    },
+    {
+     "answer": "MOON",
+     "clue": "It shines at night",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 2,
+     "picture": "🌙"
+    },
+    {
+     "answer": "LEG",
+     "clue": "We walk with it",
+     "row": 1,
+     "col": 5,
+     "direction": "down",
+     "number": 3,
+     "picture": "🦵"
+    }
+   ]
+  },
+  {
+   "rows": 7,
+   "cols": 8,
+   "grid": [
+    "###P###M",
+    "###E###O",
+    "MOUNTAIN",
+    "###G#N#K",
+    "##TURTLE",
+    "###I###Y",
+    "###N####"
+   ],
+   "words": [
+    {
+     "answer": "MOUNTAIN",
+     "clue": "It is very high",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "⛰️"
+    },
+    {
+     "answer": "TURTLE",
+     "clue": "It walks slowly",
+     "row": 4,
+     "col": 2,
+     "direction": "across",
+     "number": 5,
+     "picture": "🐢"
+    },
+    {
+     "answer": "PENGUIN",
+     "clue": "It lives on the ice",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 1,
+     "picture": "🐧"
+    },
+    {
+     "answer": "MONKEY",
+     "clue": "It loves bananas",
+     "row": 0,
+     "col": 7,
+     "direction": "down",
+     "number": 2,
+     "picture": "🐒"
+    },
+    {
+     "answer": "ANT",
+     "clue": "A tiny busy insect",
+     "row": 2,
+     "col": 5,
+     "direction": "down",
+     "number": 4,
+     "picture": "🐜"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 7,
+   "grid": [
+    "#H#####",
+    "#O#####",
+    "#ROCKET",
+    "#S#A#A#",
+    "TENT#R#"
+   ],
+   "words": [
+    {
+     "answer": "ROCKET",
+     "clue": "It goes to space",
+     "row": 2,
+     "col": 1,
+     "direction": "across",
+     "number": 2,
+     "picture": "🚀"
+    },
+    {
+     "answer": "TENT",
+     "clue": "A house made of cloth",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "number": 5,
+     "picture": "⛺"
+    },
+    {
+     "answer": "HORSE",
+     "clue": "We ride on its back",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🐴"
+    },
+    {
+     "answer": "CAT",
+     "clue": "It says meow",
+     "row": 2,
+     "col": 3,
+     "direction": "down",
+     "number": 3,
+     "picture": "🐱"
+    },
+    {
+     "answer": "EAR",
+     "clue": "We hear with it",
+     "row": 2,
+     "col": 5,
+     "direction": "down",
+     "number": 4,
+     "picture": "👂"
+    }
+   ]
+  }
+ ]
+}

@@ -4,9 +4,11 @@ A crossword game for ages 5 and up in **Portuguese (main), Arabic, French and En
 Package name: `com.awsjana.crossword` · App name: **Aws Jana**.
 
 What's in it:
-- **World 1 + World 2**: 160 levels each in Portuguese, French and English, 200 in Arabic (World 2 has bigger grids), plus 40 picture levels for kids per language
+- **World 1 + World 2**: 160 levels each in Portuguese, French and English, 200 in Arabic (World 2 has bigger grids), plus 80 picture levels for kids per language and a "find the letter" mini-game
 - A daily puzzle (365 per language) with a streak counter
-- Coins (1 per solved word, more per level and daily puzzle) that pay for hints, 12 trophies
+- Coins (1 per solved word, more per level and daily puzzle) that pay for hints, 14 trophies
+- A first-launch tutorial, a 7-day daily gift, a lucky wheel (one free spin a day)
+- Share a result as an image (Android share sheet in the app, Web Share or copy on the web) and invite friends
 - Light / dark / automatic mode and 5 color themes, sounds and vibration, animations, read-aloud clues, large text
 - Saved progress per language, offline play
 - On the phone (Capacitor): bottom tab bar, compact header, Android back button goes back one screen, screen stays on during a puzzle

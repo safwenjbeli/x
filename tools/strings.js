@@ -31,9 +31,18 @@ ar:{
  coinsHow:(l,w)=>"اربح عملة لكل كلمة تحلّها، وعملات أكثر عند إنهاء المرحلة وتحدي اليوم. كشف حرف = "+l+" 🪙، كشف كلمة = "+w+" 🪙.",
  badgesH:"الأوسمة",themesH:"المظهر",modeH:"الوضع",modes:{auto:"تلقائي",light:"فاتح",dark:"داكن"},palH:"الألوان",
  pals:{teal:"فيروزي",ocean:"محيط",lavender:"خزامى",forest:"غابة",berry:"توت"},feelH:"الإحساس",vib:on=>"الاهتزاز: "+(on?"يعمل":"متوقف"),
- bdg:{first:["الخطوة الأولى","أنهِ أول مرحلة"],w10:["عشرة!","أنهِ 10 مراحل"],w50:["البطل","أنهِ 50 مرحلة"],perf:["بلا مساعدة","أنهِ مرحلة بدون تلميحات"],perf10:["الماسة","10 مراحل بدون تلميحات"],fast:["البرق","أنهِ مرحلة في أقل من دقيقة"],str3:["شعلة","3 أيام متتالية من تحدي اليوم"],str7:["أسبوع كامل","7 أيام متتالية"],kids:["صديق الصغار","10 مراحل للصغار"],rich:["الكنز","اجمع 500 عملة"],poly:["متعدد اللغات","العب بلغتين"],style:["الأنيق","غيّر المظهر"]},
+ bdg:{first:["الخطوة الأولى","أنهِ أول مرحلة"],w10:["عشرة!","أنهِ 10 مراحل"],w50:["البطل","أنهِ 50 مرحلة"],perf:["بلا مساعدة","أنهِ مرحلة بدون تلميحات"],perf10:["الماسة","10 مراحل بدون تلميحات"],fast:["البرق","أنهِ مرحلة في أقل من دقيقة"],str3:["شعلة","3 أيام متتالية من تحدي اليوم"],str7:["أسبوع كامل","7 أيام متتالية"],kids:["صديق الصغار","10 مراحل للصغار"],rich:["الكنز","اجمع 500 عملة"],poly:["متعدد اللغات","العب بلغتين"],style:["الأنيق","غيّر المظهر"],jack:["المحظوظ","اربح 100 في العجلة"],kids40:["البطل الصغير","40 مرحلة للصغار"]},
  world2:"العالم 2",world2Sub:n=>n+" مرحلة جديدة بشبكات أكبر — لمحترفي الكلمات المتقاطعة",
- navLevels:"المراحل",navKids:"الصغار",navDaily:"اليوم",navPrizes:"الجوائز"
+ navLevels:"المراحل",navKids:"الصغار",navDaily:"اليوم",navPrizes:"الجوائز",
+ close:"إغلاق",open:"افتح",tutWord:"قمر",tutCoinsWord:"كل كلمة صحيحة",
+ tut:[["grid","المس واكتب","المس مربعاً واكتب الحروف. تصبح الكلمة خضراء عندما تكون صحيحة."],["hint","العملات والتلميحات","كل كلمة تحلّها تمنحك عملات. استعملها لكشف حرف أو كلمة عندما تتوقف."],["🎁","عُد كل يوم","هدية يومية، عجلة الحظ، تحدي اليوم والأوسمة. استمتع!"]],
+ tutNext:"التالي",tutStart:"هيا نلعب!",tutSkip:"تخطَّ",tutAgain:"عرض الشرح",
+ giftT:"هدية اليوم",giftP:"عُد كل يوم: الهدية تكبر حتى اليوم السابع!",giftDay:n=>"يوم "+n,giftClaim:n=>"خذ "+n+" 🪙",giftGot:"تم!",giftCome:"عُد غداً 😊",giftReady:"هديتك في انتظارك!",giftDayOf:n=>"اليوم "+n+" من 7 · عُد غداً",
+ wheelT:"عجلة الحظ",wheelP:"دورة مجانية كل يوم. هل تربح الـ100؟",wheelSpin:"أدِر!",wheelWin:n=>"ربحت "+n+" 🪙!",wheelTomorrow:h=>"الدورة التالية بعد "+h,wheelReady:"دورة مجانية متاحة!",
+ share:"مشاركة",shareText:(l,s,t)=>"اوس جنا 🧩 "+l+" "+s+" في "+t+"! هل تستطيع أن تفعل أفضل؟",copied:"تم النسخ! الصقه في محادثة 😉",
+ inviteT:"ادعُ أصدقاءك",inviteP:"تحدَّ أصدقاءك في الكلمات المتقاطعة",inviteText:"ألعب اوس جنا، كلمات متقاطعة بالعربية والفرنسية والإنجليزية والبرتغالية 🧩 مجانية وبدون إعلانات!",inviteCard:"كلمات متقاطعة",inviteSub:"مجانية · 4 لغات · لكل الأعمار",
+ dailyLabel:"تحدي اليوم",
+ letterGame:"جد الحرف",letterGameP:"أي حرف ناقص؟ 8 جولات بالصور",lgDone:(a,n)=>a+" من "+n+"!",lgAgain:"العب مرة أخرى",lgListen:"استمع",kidsH2:"للأكبر قليلاً · 6+"
 },
 fr:{
  name:"Français",dir:"ltr",locale:"fr-FR",voice:"fr",
@@ -67,9 +76,18 @@ fr:{
  coinsHow:(l,w)=>"Gagne 1 pièce par mot trouvé, et plus en finissant un niveau ou le défi du jour. Révéler une lettre = "+l+" 🪙, révéler un mot = "+w+" 🪙.",
  badgesH:"Trophées",themesH:"Apparence",modeH:"Mode",modes:{auto:"Auto",light:"Clair",dark:"Sombre"},palH:"Couleurs",
  pals:{teal:"Turquoise",ocean:"Océan",lavender:"Lavande",forest:"Forêt",berry:"Framboise"},feelH:"Sensations",vib:on=>"Vibration : "+(on?"oui":"non"),
- bdg:{first:["Premier pas","Finis ton premier niveau"],w10:["Dix !","Finis 10 niveaux"],w50:["Champion","Finis 50 niveaux"],perf:["Sans aide","Un niveau sans indice"],perf10:["Diamant","10 niveaux sans indice"],fast:["Éclair","Un niveau en moins d'une minute"],str3:["En feu","3 jours de défi d'affilée"],str7:["Semaine parfaite","7 jours d'affilée"],kids:["Ami des petits","10 niveaux enfants"],rich:["Trésor","Gagne 500 pièces"],poly:["Polyglotte","Joue dans 2 langues"],style:["Styliste","Change l'apparence"]},
+ bdg:{first:["Premier pas","Finis ton premier niveau"],w10:["Dix !","Finis 10 niveaux"],w50:["Champion","Finis 50 niveaux"],perf:["Sans aide","Un niveau sans indice"],perf10:["Diamant","10 niveaux sans indice"],fast:["Éclair","Un niveau en moins d'une minute"],str3:["En feu","3 jours de défi d'affilée"],str7:["Semaine parfaite","7 jours d'affilée"],kids:["Ami des petits","10 niveaux enfants"],rich:["Trésor","Gagne 500 pièces"],poly:["Polyglotte","Joue dans 2 langues"],style:["Styliste","Change l'apparence"],jack:["Chanceux","Le 100 à la roue"],kids40:["Petit champion","40 niveaux enfants"]},
  world2:"Monde 2",world2Sub:n=>n+" nouveaux niveaux avec des grilles plus grandes",
- navLevels:"Niveaux",navKids:"Enfants",navDaily:"Défi",navPrizes:"Trophées"
+ navLevels:"Niveaux",navKids:"Enfants",navDaily:"Défi",navPrizes:"Trophées",
+ close:"Fermer",open:"Ouvrir",tutWord:"CHAT",tutCoinsWord:"Chaque mot trouvé",
+ tut:[["grid","Touche et écris","Touche une case et tape les lettres. Le mot devient vert quand il est juste."],["hint","Pièces et indices","Chaque mot trouvé rapporte des pièces. Utilise-les pour révéler une lettre ou un mot si tu bloques."],["🎁","Reviens chaque jour","Cadeau du jour, roue de la chance, défi du jour et trophées. Amuse-toi bien !"]],
+ tutNext:"Suivant",tutStart:"On joue !",tutSkip:"Passer",tutAgain:"Revoir le tutoriel",
+ giftT:"Cadeau du jour",giftP:"Reviens chaque jour : le cadeau grandit jusqu'au 7e jour !",giftDay:n=>"Jour "+n,giftClaim:n=>"Prendre "+n+" 🪙",giftGot:"Reçu !",giftCome:"Reviens demain 😊",giftReady:"Ton cadeau t'attend !",giftDayOf:n=>"Jour "+n+" sur 7 · reviens demain",
+ wheelT:"Roue de la chance",wheelP:"Un tour gratuit par jour. Tu tomberas sur le 100 ?",wheelSpin:"Tourner !",wheelWin:n=>"Tu gagnes "+n+" 🪙 !",wheelTomorrow:h=>"Prochain tour dans "+h,wheelReady:"Tour gratuit disponible !",
+ share:"Partager",shareText:(l,s,t)=>"Aws Jana 🧩 "+l+" "+s+" en "+t+" ! Tu fais mieux ?",copied:"Copié ! Colle-le dans une conversation 😉",
+ inviteT:"Invite tes amis",inviteP:"Défie tes amis aux mots croisés",inviteText:"Je joue à Aws Jana, des mots croisés en français, arabe, portugais et anglais 🧩 Gratuit et sans pub !",inviteCard:"Mots croisés",inviteSub:"Gratuit · 4 langues · pour tous les âges",
+ dailyLabel:"Défi du jour",
+ letterGame:"Trouve la lettre",letterGameP:"Quelle lettre manque ? 8 manches avec des images",lgDone:(a,n)=>a+" sur "+n+" !",lgAgain:"Rejouer",lgListen:"Écouter",kidsH2:"Pour les grands · 6+"
 },
 en:{
  name:"English",dir:"ltr",locale:"en-GB",voice:"en",
@@ -103,9 +121,18 @@ en:{
  coinsHow:(l,w)=>"Earn 1 coin for every word you solve, and more for finishing a level or the daily puzzle. Reveal a letter = "+l+" 🪙, reveal a word = "+w+" 🪙.",
  badgesH:"Trophies",themesH:"Look",modeH:"Mode",modes:{auto:"Auto",light:"Light",dark:"Dark"},palH:"Colors",
  pals:{teal:"Teal",ocean:"Ocean",lavender:"Lavender",forest:"Forest",berry:"Berry"},feelH:"Feel",vib:on=>"Vibration: "+(on?"on":"off"),
- bdg:{first:["First step","Finish your first level"],w10:["Ten!","Finish 10 levels"],w50:["Champion","Finish 50 levels"],perf:["No help","A level with no hints"],perf10:["Diamond","10 levels with no hints"],fast:["Lightning","A level in under a minute"],str3:["On fire","3-day daily streak"],str7:["Perfect week","7 days in a row"],kids:["Kids' friend","10 kids levels"],rich:["Treasure","Earn 500 coins"],poly:["Polyglot","Play in 2 languages"],style:["Stylist","Change the look"]},
+ bdg:{first:["First step","Finish your first level"],w10:["Ten!","Finish 10 levels"],w50:["Champion","Finish 50 levels"],perf:["No help","A level with no hints"],perf10:["Diamond","10 levels with no hints"],fast:["Lightning","A level in under a minute"],str3:["On fire","3-day daily streak"],str7:["Perfect week","7 days in a row"],kids:["Kids' friend","10 kids levels"],rich:["Treasure","Earn 500 coins"],poly:["Polyglot","Play in 2 languages"],style:["Stylist","Change the look"],jack:["Lucky","Hit 100 on the wheel"],kids40:["Little master","40 kids levels"]},
  world2:"World 2",world2Sub:n=>n+" new levels with bigger grids",
- navLevels:"Levels",navKids:"Kids",navDaily:"Daily",navPrizes:"Trophies"
+ navLevels:"Levels",navKids:"Kids",navDaily:"Daily",navPrizes:"Trophies",
+ close:"Close",open:"Open",tutWord:"WORD",tutCoinsWord:"Every solved word",
+ tut:[["grid","Tap and type","Tap a square and type the letters. A word turns green when it's right."],["hint","Coins and hints","Every solved word earns coins. Spend them to reveal a letter or a word when you're stuck."],["🎁","Come back every day","Daily gift, lucky wheel, daily puzzle and trophies. Have fun!"]],
+ tutNext:"Next",tutStart:"Let's play!",tutSkip:"Skip",tutAgain:"Show the tutorial",
+ giftT:"Daily gift",giftP:"Come back every day: the gift grows until day 7!",giftDay:n=>"Day "+n,giftClaim:n=>"Collect "+n+" 🪙",giftGot:"Collected!",giftCome:"Come back tomorrow 😊",giftReady:"Your gift is waiting!",giftDayOf:n=>"Day "+n+" of 7 · come back tomorrow",
+ wheelT:"Lucky wheel",wheelP:"One free spin a day. Will you hit the 100?",wheelSpin:"Spin!",wheelWin:n=>"You won "+n+" 🪙!",wheelTomorrow:h=>"Next spin in "+h,wheelReady:"Free spin ready!",
+ share:"Share",shareText:(l,s,t)=>"Aws Jana 🧩 "+l+" "+s+" in "+t+"! Can you beat it?",copied:"Copied! Paste it in a chat 😉",
+ inviteT:"Invite friends",inviteP:"Challenge your friends to a crossword",inviteText:"I'm playing Aws Jana, crosswords in English, Arabic, French and Portuguese 🧩 Free with no ads!",inviteCard:"Crosswords",inviteSub:"Free · 4 languages · for all ages",
+ dailyLabel:"Daily puzzle",
+ letterGame:"Find the letter",letterGameP:"Which letter is missing? 8 picture rounds",lgDone:(a,n)=>a+" out of "+n+"!",lgAgain:"Play again",lgListen:"Listen",kidsH2:"For bigger kids · 6+"
 },
 pt:{
  name:"Português",dir:"ltr",locale:"pt-BR",voice:"pt",
@@ -139,8 +166,17 @@ pt:{
  coinsHow:(l,w)=>"Ganhe 1 moeda por palavra resolvida, e mais ao terminar uma fase ou o desafio do dia. Revelar uma letra = "+l+" 🪙, revelar uma palavra = "+w+" 🪙.",
  badgesH:"Troféus",themesH:"Aparência",modeH:"Modo",modes:{auto:"Automático",light:"Claro",dark:"Escuro"},palH:"Cores",
  pals:{teal:"Turquesa",ocean:"Oceano",lavender:"Lavanda",forest:"Floresta",berry:"Framboesa"},feelH:"Sensações",vib:on=>"Vibração: "+(on?"ligada":"desligada"),
- bdg:{first:["Primeiro passo","Termine sua primeira fase"],w10:["Dez!","Termine 10 fases"],w50:["Campeão","Termine 50 fases"],perf:["Sem ajuda","Uma fase sem dicas"],perf10:["Diamante","10 fases sem dicas"],fast:["Relâmpago","Uma fase em menos de um minuto"],str3:["Pegando fogo","3 dias seguidos no desafio"],str7:["Semana perfeita","7 dias seguidos"],kids:["Amigo das crianças","10 fases infantis"],rich:["Tesouro","Ganhe 500 moedas"],poly:["Poliglota","Jogue em 2 idiomas"],style:["Estiloso","Mude a aparência"]},
+ bdg:{first:["Primeiro passo","Termine sua primeira fase"],w10:["Dez!","Termine 10 fases"],w50:["Campeão","Termine 50 fases"],perf:["Sem ajuda","Uma fase sem dicas"],perf10:["Diamante","10 fases sem dicas"],fast:["Relâmpago","Uma fase em menos de um minuto"],str3:["Pegando fogo","3 dias seguidos no desafio"],str7:["Semana perfeita","7 dias seguidos"],kids:["Amigo das crianças","10 fases infantis"],rich:["Tesouro","Ganhe 500 moedas"],poly:["Poliglota","Jogue em 2 idiomas"],style:["Estiloso","Mude a aparência"],jack:["Sortudo","Tire o 100 na roleta"],kids40:["Mestre mirim","40 fases infantis"]},
  world2:"Mundo 2",world2Sub:n=>n+" fases novas com grades maiores",
- navLevels:"Fases",navKids:"Crianças",navDaily:"Desafio",navPrizes:"Troféus"
+ navLevels:"Fases",navKids:"Crianças",navDaily:"Desafio",navPrizes:"Troféus",
+ close:"Fechar",open:"Abrir",tutWord:"SOL",tutCoinsWord:"Cada palavra certa",
+ tut:[["grid","Toque e escreva","Toque num quadrado e digite as letras. A palavra fica verde quando está certa."],["hint","Moedas e dicas","Cada palavra resolvida dá moedas. Use-as para revelar uma letra ou uma palavra quando travar."],["🎁","Volte todo dia","Presente diário, roleta da sorte, desafio do dia e troféus. Divirta-se!"]],
+ tutNext:"Próximo",tutStart:"Vamos jogar!",tutSkip:"Pular",tutAgain:"Ver o tutorial",
+ giftT:"Presente diário",giftP:"Volte todos os dias: o presente cresce até o 7º dia!",giftDay:n=>"Dia "+n,giftClaim:n=>"Pegar "+n+" 🪙",giftGot:"Recebido!",giftCome:"Volte amanhã 😊",giftReady:"Seu presente está esperando!",giftDayOf:n=>"Dia "+n+" de 7 · volte amanhã",
+ wheelT:"Roleta da sorte",wheelP:"Um giro grátis por dia. Será que sai o 100?",wheelSpin:"Girar!",wheelWin:n=>"Você ganhou "+n+" 🪙!",wheelTomorrow:h=>"Próximo giro em "+h,wheelReady:"Giro grátis disponível!",
+ share:"Compartilhar",shareText:(l,s,t)=>"Aws Jana 🧩 "+l+" "+s+" em "+t+"! Consegue fazer melhor?",copied:"Copiado! Cole numa conversa 😉",
+ inviteT:"Convide amigos",inviteP:"Desafie seus amigos nas palavras cruzadas",inviteText:"Estou jogando Aws Jana, palavras cruzadas em português, árabe, francês e inglês 🧩 Grátis e sem anúncios!",inviteCard:"Palavras Cruzadas",inviteSub:"Grátis · 4 idiomas · para todas as idades",
+ dailyLabel:"Desafio do dia",
+ letterGame:"Ache a letra",letterGameP:"Qual letra está faltando? 8 rodadas com figuras",lgDone:(a,n)=>a+" de "+n+" certas!",lgAgain:"Jogar de novo",lgListen:"Ouvir",kidsH2:"Para os maiores · 6+"
 }
 }

@@ -1738,6 +1738,2124 @@
      "picture": "🌧️"
     }
    ]
+  },
+  {
+   "rows": 3,
+   "cols": 5,
+   "grid": [
+    "#ث#ح#",
+    "حلزون",
+    "#ج#ت#"
+   ],
+   "words": [
+    {
+     "answer": "حلزون",
+     "clue": "يحمل بيته على ظهره",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐌"
+    },
+    {
+     "answer": "ثلج",
+     "clue": "أبيض وبارد",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "❄️"
+    },
+    {
+     "answer": "حوت",
+     "clue": "أكبر حيوان في البحر",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 2,
+     "picture": "🐳"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 5,
+   "grid": [
+    "ج####",
+    "ب#ف##",
+    "ليمون"
+   ],
+   "words": [
+    {
+     "answer": "ليمون",
+     "clue": "فاكهة صفراء حامضة",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🍋"
+    },
+    {
+     "answer": "جبل",
+     "clue": "عال جداً",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "⛰️"
+    },
+    {
+     "answer": "فم",
+     "clue": "نأكل به",
+     "row": 1,
+     "col": 2,
+     "direction": "down",
+     "number": 2,
+     "picture": "👄"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 5,
+   "grid": [
+    "###ش#",
+    "دجاجة",
+    "ب##ر#",
+    "###ة#"
+   ],
+   "words": [
+    {
+     "answer": "دجاجة",
+     "clue": "تضع البيض",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐔"
+    },
+    {
+     "answer": "شجرة",
+     "clue": "لها أوراق خضراء",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 1,
+     "picture": "🌳"
+    },
+    {
+     "answer": "دب",
+     "clue": "يحب العسل",
+     "row": 1,
+     "col": 0,
+     "direction": "down",
+     "number": 2,
+     "picture": "🐻"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 4,
+   "grid": [
+    "#قط#",
+    "#م##",
+    "خروف"
+   ],
+   "words": [
+    {
+     "answer": "قط",
+     "clue": "حيوان يقول مياو",
+     "row": 0,
+     "col": 1,
+     "direction": "across",
+     "number": 1,
+     "picture": "🐱"
+    },
+    {
+     "answer": "خروف",
+     "clue": "له صوف أبيض",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐑"
+    },
+    {
+     "answer": "قمر",
+     "clue": "يضيء في الليل",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🌙"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 5,
+   "grid": [
+    "ج####",
+    "ر#ب##",
+    "سفينة",
+    "##ض##"
+   ],
+   "words": [
+    {
+     "answer": "سفينة",
+     "clue": "تبحر في البحر",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🚢"
+    },
+    {
+     "answer": "جرس",
+     "clue": "يرن رن رن",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "🔔"
+    },
+    {
+     "answer": "بيض",
+     "clue": "تضعه الدجاجة",
+     "row": 1,
+     "col": 2,
+     "direction": "down",
+     "number": 2,
+     "picture": "🥚"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 5,
+   "grid": [
+    "####ك",
+    "عصفور",
+    "س###ة",
+    "ل####"
+   ],
+   "words": [
+    {
+     "answer": "عصفور",
+     "clue": "طائر صغير يغرد",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐦"
+    },
+    {
+     "answer": "كرة",
+     "clue": "نلعب بها",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 1,
+     "picture": "⚽"
+    },
+    {
+     "answer": "عسل",
+     "clue": "حلو تصنعه النحلة",
+     "row": 1,
+     "col": 0,
+     "direction": "down",
+     "number": 2,
+     "picture": "🍯"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 5,
+   "grid": [
+    "صاروخ",
+    "##ج#ب",
+    "##ل#ز"
+   ],
+   "words": [
+    {
+     "answer": "صاروخ",
+     "clue": "يطير إلى الفضاء",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "🚀"
+    },
+    {
+     "answer": "رجل",
+     "clue": "نمشي بها",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 2,
+     "picture": "🦵"
+    },
+    {
+     "answer": "خبز",
+     "clue": "نأكله كل يوم",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 3,
+     "picture": "🍞"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 5,
+   "grid": [
+    "ثعبان",
+    "##ح#م",
+    "#سرير"
+   ],
+   "words": [
+    {
+     "answer": "ثعبان",
+     "clue": "ليس له أرجل",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "🐍"
+    },
+    {
+     "answer": "سرير",
+     "clue": "ننام عليه",
+     "row": 2,
+     "col": 1,
+     "direction": "across",
+     "number": 4,
+     "picture": "🛏️"
+    },
+    {
+     "answer": "بحر",
+     "clue": "ماء كثير أزرق",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 2,
+     "picture": "🌊"
+    },
+    {
+     "answer": "نمر",
+     "clue": "قط كبير مخطط",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 3,
+     "picture": "🐯"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 5,
+   "grid": [
+    "####ذ",
+    "ش#ك#ر",
+    "ملعقة",
+    "س#ك##",
+    "##ة##"
+   ],
+   "words": [
+    {
+     "answer": "ملعقة",
+     "clue": "نأكل بها الحساء",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🥄"
+    },
+    {
+     "answer": "ذرة",
+     "clue": "حبوب صفراء",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 1,
+     "picture": "🌽"
+    },
+    {
+     "answer": "شمس",
+     "clue": "تشرق في النهار",
+     "row": 1,
+     "col": 0,
+     "direction": "down",
+     "number": 2,
+     "picture": "☀️"
+    },
+    {
+     "answer": "كعكة",
+     "clue": "في عيد الميلاد",
+     "row": 1,
+     "col": 2,
+     "direction": "down",
+     "number": 3,
+     "picture": "🎂"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 5,
+   "grid": [
+    "#ف#ك#",
+    "سيارة",
+    "#ل#س#",
+    "###يد"
+   ],
+   "words": [
+    {
+     "answer": "سيارة",
+     "clue": "لها أربع عجلات",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🚗"
+    },
+    {
+     "answer": "يد",
+     "clue": "لها خمسة أصابع",
+     "row": 3,
+     "col": 3,
+     "direction": "across",
+     "number": 4,
+     "picture": "✋"
+    },
+    {
+     "answer": "فيل",
+     "clue": "له خرطوم طويل",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🐘"
+    },
+    {
+     "answer": "كرسي",
+     "clue": "نجلس عليه",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 2,
+     "picture": "🪑"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 4,
+   "grid": [
+    "حليب",
+    "ص##و",
+    "ا##م",
+    "نجمة"
+   ],
+   "words": [
+    {
+     "answer": "حليب",
+     "clue": "شراب أبيض",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "🥛"
+    },
+    {
+     "answer": "نجمة",
+     "clue": "تلمع في السماء",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "⭐"
+    },
+    {
+     "answer": "حصان",
+     "clue": "نركب على ظهره",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "🐴"
+    },
+    {
+     "answer": "بومة",
+     "clue": "تسهر في الليل",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 2,
+     "picture": "🦉"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 6,
+   "grid": [
+    "قارب#ن",
+    "###ط#م",
+    "###ي#ل",
+    "##نخلة"
+   ],
+   "words": [
+    {
+     "answer": "قارب",
+     "clue": "مركب صغير",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "🛶"
+    },
+    {
+     "answer": "نخلة",
+     "clue": "شجرة التمر",
+     "row": 3,
+     "col": 2,
+     "direction": "across",
+     "number": 4,
+     "picture": "🌴"
+    },
+    {
+     "answer": "بطيخ",
+     "clue": "أحمر من الداخل",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 2,
+     "picture": "🍉"
+    },
+    {
+     "answer": "نملة",
+     "clue": "حشرة صغيرة نشيطة",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 3,
+     "picture": "🐜"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 6,
+   "grid": [
+    "####ه#",
+    "##وردة",
+    "#ك##ي#",
+    "فراشة#",
+    "#ز####"
+   ],
+   "words": [
+    {
+     "answer": "وردة",
+     "clue": "زهرة جميلة",
+     "row": 1,
+     "col": 2,
+     "direction": "across",
+     "number": 2,
+     "picture": "🌹"
+    },
+    {
+     "answer": "فراشة",
+     "clue": "أجنحتها ملونة",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🦋"
+    },
+    {
+     "answer": "هدية",
+     "clue": "نفرح بها في العيد",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 1,
+     "picture": "🎁"
+    },
+    {
+     "answer": "كرز",
+     "clue": "حبتان حمراوان",
+     "row": 2,
+     "col": 1,
+     "direction": "down",
+     "number": 3,
+     "picture": "🍒"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 5,
+   "grid": [
+    "تاج##",
+    "##ز#د",
+    "#ارنب"
+   ],
+   "words": [
+    {
+     "answer": "تاج",
+     "clue": "يلبسه الملك",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "👑"
+    },
+    {
+     "answer": "ارنب",
+     "clue": "أذناه طويلتان",
+     "row": 2,
+     "col": 1,
+     "direction": "across",
+     "number": 4,
+     "picture": "🐰"
+    },
+    {
+     "answer": "جزر",
+     "clue": "خضار برتقالي",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 2,
+     "picture": "🥕"
+    },
+    {
+     "answer": "دب",
+     "clue": "يحب العسل",
+     "row": 1,
+     "col": 4,
+     "direction": "down",
+     "number": 3,
+     "picture": "🐻"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 7,
+   "grid": [
+    "##ط#اذن",
+    "ثعبان##",
+    "##ل#ف##"
+   ],
+   "words": [
+    {
+     "answer": "اذن",
+     "clue": "نسمع بها",
+     "row": 0,
+     "col": 4,
+     "direction": "across",
+     "number": 2,
+     "picture": "👂"
+    },
+    {
+     "answer": "ثعبان",
+     "clue": "ليس له أرجل",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐍"
+    },
+    {
+     "answer": "طبل",
+     "clue": "نضربه فيصدر صوتاً",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 1,
+     "picture": "🥁"
+    },
+    {
+     "answer": "انف",
+     "clue": "نشم به",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "👃"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 6,
+   "grid": [
+    "###جمل",
+    "####ظ#",
+    "##ب#ل#",
+    "تفاحة#",
+    "##ب###"
+   ],
+   "words": [
+    {
+     "answer": "جمل",
+     "clue": "سفينة الصحراء",
+     "row": 0,
+     "col": 3,
+     "direction": "across",
+     "number": 1,
+     "picture": "🐪"
+    },
+    {
+     "answer": "تفاحة",
+     "clue": "فاكهة حمراء",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🍎"
+    },
+    {
+     "answer": "مظلة",
+     "clue": "تحمينا من المطر",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "☂️"
+    },
+    {
+     "answer": "باب",
+     "clue": "نفتحه وندخل",
+     "row": 2,
+     "col": 2,
+     "direction": "down",
+     "number": 3,
+     "picture": "🚪"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 5,
+   "grid": [
+    "قميص#",
+    "#ط###",
+    "دراجة",
+    "###ب#",
+    "###ن#"
+   ],
+   "words": [
+    {
+     "answer": "قميص",
+     "clue": "نلبسه كل يوم",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "👕"
+    },
+    {
+     "answer": "دراجة",
+     "clue": "لها عجلتان",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🚲"
+    },
+    {
+     "answer": "مطر",
+     "clue": "ماء ينزل من الغيم",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 2,
+     "picture": "🌧️"
+    },
+    {
+     "answer": "جبن",
+     "clue": "أصفر ويحبه الفأر",
+     "row": 2,
+     "col": 3,
+     "direction": "down",
+     "number": 4,
+     "picture": "🧀"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 6,
+   "grid": [
+    "###خ##",
+    "##غيمة",
+    "ي##م##",
+    "دمية##"
+   ],
+   "words": [
+    {
+     "answer": "غيمة",
+     "clue": "بيضاء في السماء",
+     "row": 1,
+     "col": 2,
+     "direction": "across",
+     "number": 2,
+     "picture": "☁️"
+    },
+    {
+     "answer": "دمية",
+     "clue": "لعبة نحضنها",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🧸"
+    },
+    {
+     "answer": "خيمة",
+     "clue": "بيت من قماش",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 1,
+     "picture": "⛺"
+    },
+    {
+     "answer": "يد",
+     "clue": "لها خمسة أصابع",
+     "row": 2,
+     "col": 0,
+     "direction": "down",
+     "number": 3,
+     "picture": "✋"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 7,
+   "grid": [
+    "###حذاء",
+    "#ت##ر##",
+    "طائرة##",
+    "#ج#####"
+   ],
+   "words": [
+    {
+     "answer": "حذاء",
+     "clue": "نلبسه في القدم",
+     "row": 0,
+     "col": 3,
+     "direction": "across",
+     "number": 1,
+     "picture": "👟"
+    },
+    {
+     "answer": "طائرة",
+     "clue": "تطير في السماء",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "✈️"
+    },
+    {
+     "answer": "ذرة",
+     "clue": "حبوب صفراء",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "🌽"
+    },
+    {
+     "answer": "تاج",
+     "clue": "يلبسه الملك",
+     "row": 1,
+     "col": 1,
+     "direction": "down",
+     "number": 3,
+     "picture": "👑"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 5,
+   "grid": [
+    "سمك#ج",
+    "##ر#ب",
+    "حلزون"
+   ],
+   "words": [
+    {
+     "answer": "سمك",
+     "clue": "يسبح في الماء",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "🐟"
+    },
+    {
+     "answer": "حلزون",
+     "clue": "يحمل بيته على ظهره",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🐌"
+    },
+    {
+     "answer": "كرز",
+     "clue": "حبتان حمراوان",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 2,
+     "picture": "🍒"
+    },
+    {
+     "answer": "جبن",
+     "clue": "أصفر ويحبه الفأر",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 3,
+     "picture": "🧀"
+    }
+   ]
+  },
+  {
+   "rows": 6,
+   "cols": 6,
+   "grid": [
+    "###ه#ز",
+    "ش##ا#ه",
+    "م##ت#ر",
+    "سلحفاة",
+    "##و###",
+    "##ت###"
+   ],
+   "words": [
+    {
+     "answer": "سلحفاة",
+     "clue": "تمشي ببطء",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🐢"
+    },
+    {
+     "answer": "هاتف",
+     "clue": "نتكلم به",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 1,
+     "picture": "📱"
+    },
+    {
+     "answer": "زهرة",
+     "clue": "تنبت في الحديقة",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 2,
+     "picture": "🌼"
+    },
+    {
+     "answer": "شمس",
+     "clue": "تشرق في النهار",
+     "row": 1,
+     "col": 0,
+     "direction": "down",
+     "number": 3,
+     "picture": "☀️"
+    },
+    {
+     "answer": "حوت",
+     "clue": "أكبر حيوان في البحر",
+     "row": 3,
+     "col": 2,
+     "direction": "down",
+     "number": 5,
+     "picture": "🐳"
+    }
+   ]
+  },
+  {
+   "rows": 3,
+   "cols": 5,
+   "grid": [
+    "عصفور",
+    "ي#ا#ج",
+    "نمر#ل"
+   ],
+   "words": [
+    {
+     "answer": "عصفور",
+     "clue": "طائر صغير يغرد",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "🐦"
+    },
+    {
+     "answer": "نمر",
+     "clue": "قط كبير مخطط",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🐯"
+    },
+    {
+     "answer": "عين",
+     "clue": "نرى بها",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "👁️"
+    },
+    {
+     "answer": "فار",
+     "clue": "حيوان صغير يحب الجبن",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 2,
+     "picture": "🐭"
+    },
+    {
+     "answer": "رجل",
+     "clue": "نمشي بها",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 3,
+     "picture": "🦵"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 5,
+   "grid": [
+    "قنفذ#",
+    "ل#ي#ا",
+    "بالون",
+    "####ف"
+   ],
+   "words": [
+    {
+     "answer": "قنفذ",
+     "clue": "ظهره شوك",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "🦔"
+    },
+    {
+     "answer": "بالون",
+     "clue": "ننفخه في الحفلة",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🎈"
+    },
+    {
+     "answer": "قلب",
+     "clue": "رمز الحب",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "❤️"
+    },
+    {
+     "answer": "فيل",
+     "clue": "له خرطوم طويل",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 2,
+     "picture": "🐘"
+    },
+    {
+     "answer": "انف",
+     "clue": "نشم به",
+     "row": 1,
+     "col": 4,
+     "direction": "down",
+     "number": 3,
+     "picture": "👃"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 7,
+   "grid": [
+    "##كلب##",
+    "قمر#ط##",
+    "##سفينة",
+    "##ي#خ##"
+   ],
+   "words": [
+    {
+     "answer": "كلب",
+     "clue": "حيوان يقول هاو هاو",
+     "row": 0,
+     "col": 2,
+     "direction": "across",
+     "number": 1,
+     "picture": "🐶"
+    },
+    {
+     "answer": "قمر",
+     "clue": "يضيء في الليل",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🌙"
+    },
+    {
+     "answer": "سفينة",
+     "clue": "تبحر في البحر",
+     "row": 2,
+     "col": 2,
+     "direction": "across",
+     "number": 4,
+     "picture": "🚢"
+    },
+    {
+     "answer": "كرسي",
+     "clue": "نجلس عليه",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 1,
+     "picture": "🪑"
+    },
+    {
+     "answer": "بطيخ",
+     "clue": "أحمر من الداخل",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 2,
+     "picture": "🍉"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 6,
+   "grid": [
+    "####خ#",
+    "##سرير",
+    "ج#ا#م#",
+    "ملعقة#",
+    "ل#ة###"
+   ],
+   "words": [
+    {
+     "answer": "سرير",
+     "clue": "ننام عليه",
+     "row": 1,
+     "col": 2,
+     "direction": "across",
+     "number": 2,
+     "picture": "🛏️"
+    },
+    {
+     "answer": "ملعقة",
+     "clue": "نأكل بها الحساء",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🥄"
+    },
+    {
+     "answer": "خيمة",
+     "clue": "بيت من قماش",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 1,
+     "picture": "⛺"
+    },
+    {
+     "answer": "ساعة",
+     "clue": "تخبرنا بالوقت",
+     "row": 1,
+     "col": 2,
+     "direction": "down",
+     "number": 2,
+     "picture": "⏰"
+    },
+    {
+     "answer": "جمل",
+     "clue": "سفينة الصحراء",
+     "row": 2,
+     "col": 0,
+     "direction": "down",
+     "number": 3,
+     "picture": "🐪"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 5,
+   "grid": [
+    "قبعة#",
+    "ل#ن#ن",
+    "مصباح",
+    "####ل",
+    "####ة"
+   ],
+   "words": [
+    {
+     "answer": "قبعة",
+     "clue": "نلبسها على الرأس",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "🧢"
+    },
+    {
+     "answer": "مصباح",
+     "clue": "يضيء الغرفة",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "💡"
+    },
+    {
+     "answer": "قلم",
+     "clue": "نكتب به",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "✏️"
+    },
+    {
+     "answer": "عنب",
+     "clue": "فاكهة في عنقود",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 2,
+     "picture": "🍇"
+    },
+    {
+     "answer": "نحلة",
+     "clue": "تصنع العسل",
+     "row": 1,
+     "col": 4,
+     "direction": "down",
+     "number": 3,
+     "picture": "🐝"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 6,
+   "grid": [
+    "ق#ق###",
+    "اخطبوط",
+    "ر##ط##",
+    "بومة##"
+   ],
+   "words": [
+    {
+     "answer": "اخطبوط",
+     "clue": "له ثمانية أذرع",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐙"
+    },
+    {
+     "answer": "بومة",
+     "clue": "تسهر في الليل",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 5,
+     "picture": "🦉"
+    },
+    {
+     "answer": "قارب",
+     "clue": "مركب صغير",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "🛶"
+    },
+    {
+     "answer": "قط",
+     "clue": "حيوان يقول مياو",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 2,
+     "picture": "🐱"
+    },
+    {
+     "answer": "بطة",
+     "clue": "تسبح في البركة",
+     "row": 1,
+     "col": 3,
+     "direction": "down",
+     "number": 4,
+     "picture": "🦆"
+    }
+   ]
+  },
+  {
+   "rows": 6,
+   "cols": 5,
+   "grid": [
+    "###ن#",
+    "دجاجة",
+    "ي##م#",
+    "كعكة#",
+    "#س###",
+    "#ل###"
+   ],
+   "words": [
+    {
+     "answer": "دجاجة",
+     "clue": "تضع البيض",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐔"
+    },
+    {
+     "answer": "كعكة",
+     "clue": "في عيد الميلاد",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🎂"
+    },
+    {
+     "answer": "نجمة",
+     "clue": "تلمع في السماء",
+     "row": 0,
+     "col": 3,
+     "direction": "down",
+     "number": 1,
+     "picture": "⭐"
+    },
+    {
+     "answer": "ديك",
+     "clue": "يصيح في الصباح",
+     "row": 1,
+     "col": 0,
+     "direction": "down",
+     "number": 2,
+     "picture": "🐓"
+    },
+    {
+     "answer": "عسل",
+     "clue": "حلو تصنعه النحلة",
+     "row": 3,
+     "col": 1,
+     "direction": "down",
+     "number": 4,
+     "picture": "🍯"
+    }
+   ]
+  },
+  {
+   "rows": 7,
+   "cols": 4,
+   "grid": [
+    "##ف#",
+    "##ط#",
+    "#قرد",
+    "#ط#ل",
+    "هاتف",
+    "#ر#ي",
+    "###ن"
+   ],
+   "words": [
+    {
+     "answer": "قرد",
+     "clue": "يحب الموز",
+     "row": 2,
+     "col": 1,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐒"
+    },
+    {
+     "answer": "هاتف",
+     "clue": "نتكلم به",
+     "row": 4,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "📱"
+    },
+    {
+     "answer": "فطر",
+     "clue": "ينبت بعد المطر",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 1,
+     "picture": "🍄"
+    },
+    {
+     "answer": "قطار",
+     "clue": "يمشي على سكة",
+     "row": 2,
+     "col": 1,
+     "direction": "down",
+     "number": 2,
+     "picture": "🚆"
+    },
+    {
+     "answer": "دلفين",
+     "clue": "حيوان بحري ذكي",
+     "row": 2,
+     "col": 3,
+     "direction": "down",
+     "number": 3,
+     "picture": "🐬"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 6,
+   "grid": [
+    "شجرة#ك",
+    "#ز###ر",
+    "فراولة",
+    "##س###",
+    "##د###"
+   ],
+   "words": [
+    {
+     "answer": "شجرة",
+     "clue": "لها أوراق خضراء",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "🌳"
+    },
+    {
+     "answer": "فراولة",
+     "clue": "فاكهة حمراء صغيرة",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🍓"
+    },
+    {
+     "answer": "جزر",
+     "clue": "خضار برتقالي",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 2,
+     "picture": "🥕"
+    },
+    {
+     "answer": "كرة",
+     "clue": "نلعب بها",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 3,
+     "picture": "⚽"
+    },
+    {
+     "answer": "اسد",
+     "clue": "ملك الغابة",
+     "row": 2,
+     "col": 2,
+     "direction": "down",
+     "number": 5,
+     "picture": "🦁"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 8,
+   "grid": [
+    "#بطريق##",
+    "#ح###موز",
+    "وردة#ي##",
+    "#####ص##"
+   ],
+   "words": [
+    {
+     "answer": "بطريق",
+     "clue": "طائر يعيش في الثلج",
+     "row": 0,
+     "col": 1,
+     "direction": "across",
+     "number": 1,
+     "picture": "🐧"
+    },
+    {
+     "answer": "موز",
+     "clue": "فاكهة صفراء طويلة",
+     "row": 1,
+     "col": 5,
+     "direction": "across",
+     "number": 3,
+     "picture": "🍌"
+    },
+    {
+     "answer": "وردة",
+     "clue": "زهرة جميلة",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🌹"
+    },
+    {
+     "answer": "بحر",
+     "clue": "ماء كثير أزرق",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🌊"
+    },
+    {
+     "answer": "قميص",
+     "clue": "نلبسه كل يوم",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 2,
+     "picture": "👕"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 7,
+   "grid": [
+    "ثلج###ا",
+    "##ب#ف#ر",
+    "##ليمون",
+    "######ب"
+   ],
+   "words": [
+    {
+     "answer": "ثلج",
+     "clue": "أبيض وبارد",
+     "row": 0,
+     "col": 0,
+     "direction": "across",
+     "number": 1,
+     "picture": "❄️"
+    },
+    {
+     "answer": "ليمون",
+     "clue": "فاكهة صفراء حامضة",
+     "row": 2,
+     "col": 2,
+     "direction": "across",
+     "number": 5,
+     "picture": "🍋"
+    },
+    {
+     "answer": "جبل",
+     "clue": "عال جداً",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 2,
+     "picture": "⛰️"
+    },
+    {
+     "answer": "ارنب",
+     "clue": "أذناه طويلتان",
+     "row": 0,
+     "col": 6,
+     "direction": "down",
+     "number": 3,
+     "picture": "🐰"
+    },
+    {
+     "answer": "فم",
+     "clue": "نأكل به",
+     "row": 1,
+     "col": 4,
+     "direction": "down",
+     "number": 4,
+     "picture": "👄"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 7,
+   "grid": [
+    "#ب#####",
+    "صاروخ#ك",
+    "#ص##بيت",
+    "####ز#ا",
+    "######ب"
+   ],
+   "words": [
+    {
+     "answer": "صاروخ",
+     "clue": "يطير إلى الفضاء",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🚀"
+    },
+    {
+     "answer": "بيت",
+     "clue": "نسكن فيه",
+     "row": 2,
+     "col": 4,
+     "direction": "across",
+     "number": 5,
+     "picture": "🏠"
+    },
+    {
+     "answer": "باص",
+     "clue": "يأخذنا إلى المدرسة",
+     "row": 0,
+     "col": 1,
+     "direction": "down",
+     "number": 1,
+     "picture": "🚌"
+    },
+    {
+     "answer": "خبز",
+     "clue": "نأكله كل يوم",
+     "row": 1,
+     "col": 4,
+     "direction": "down",
+     "number": 3,
+     "picture": "🍞"
+    },
+    {
+     "answer": "كتاب",
+     "clue": "نقرأ فيه",
+     "row": 1,
+     "col": 6,
+     "direction": "down",
+     "number": 4,
+     "picture": "📖"
+    }
+   ]
+  },
+  {
+   "rows": 7,
+   "cols": 7,
+   "grid": [
+    "#####ه#",
+    "###ضفدع",
+    "#####ي#",
+    "##غيمة#",
+    "#ط##ظ##",
+    "#ب##ل##",
+    "ملعقة##"
+   ],
+   "words": [
+    {
+     "answer": "ضفدع",
+     "clue": "أخضر ويقفز",
+     "row": 1,
+     "col": 3,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐸"
+    },
+    {
+     "answer": "غيمة",
+     "clue": "بيضاء في السماء",
+     "row": 3,
+     "col": 2,
+     "direction": "across",
+     "number": 3,
+     "picture": "☁️"
+    },
+    {
+     "answer": "ملعقة",
+     "clue": "نأكل بها الحساء",
+     "row": 6,
+     "col": 0,
+     "direction": "across",
+     "number": 6,
+     "picture": "🥄"
+    },
+    {
+     "answer": "هدية",
+     "clue": "نفرح بها في العيد",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 1,
+     "picture": "🎁"
+    },
+    {
+     "answer": "مظلة",
+     "clue": "تحمينا من المطر",
+     "row": 3,
+     "col": 4,
+     "direction": "down",
+     "number": 4,
+     "picture": "☂️"
+    },
+    {
+     "answer": "طبل",
+     "clue": "نضربه فيصدر صوتاً",
+     "row": 4,
+     "col": 1,
+     "direction": "down",
+     "number": 5,
+     "picture": "🥁"
+    }
+   ]
+  },
+  {
+   "rows": 8,
+   "cols": 5,
+   "grid": [
+    "##ق##",
+    "##م##",
+    "##ي##",
+    "#حصان",
+    "ك###خ",
+    "ر#ن#ل",
+    "زرافة",
+    "##ر##"
+   ],
+   "words": [
+    {
+     "answer": "حصان",
+     "clue": "نركب على ظهره",
+     "row": 3,
+     "col": 1,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐴"
+    },
+    {
+     "answer": "زرافة",
+     "clue": "رقبتها طويلة جداً",
+     "row": 6,
+     "col": 0,
+     "direction": "across",
+     "number": 6,
+     "picture": "🦒"
+    },
+    {
+     "answer": "قميص",
+     "clue": "نلبسه كل يوم",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 1,
+     "picture": "👕"
+    },
+    {
+     "answer": "نخلة",
+     "clue": "شجرة التمر",
+     "row": 3,
+     "col": 4,
+     "direction": "down",
+     "number": 3,
+     "picture": "🌴"
+    },
+    {
+     "answer": "كرز",
+     "clue": "حبتان حمراوان",
+     "row": 4,
+     "col": 0,
+     "direction": "down",
+     "number": 4,
+     "picture": "🍒"
+    },
+    {
+     "answer": "نار",
+     "clue": "حارة لا نلمسها",
+     "row": 5,
+     "col": 2,
+     "direction": "down",
+     "number": 5,
+     "picture": "🔥"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 7,
+   "grid": [
+    "##ه####",
+    "س#ا#بيض",
+    "مفتاح##",
+    "ك#ف#رجل"
+   ],
+   "words": [
+    {
+     "answer": "بيض",
+     "clue": "تضعه الدجاجة",
+     "row": 1,
+     "col": 4,
+     "direction": "across",
+     "number": 3,
+     "picture": "🥚"
+    },
+    {
+     "answer": "مفتاح",
+     "clue": "يفتح الباب",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🔑"
+    },
+    {
+     "answer": "رجل",
+     "clue": "نمشي بها",
+     "row": 3,
+     "col": 4,
+     "direction": "across",
+     "number": 5,
+     "picture": "🦵"
+    },
+    {
+     "answer": "هاتف",
+     "clue": "نتكلم به",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 1,
+     "picture": "📱"
+    },
+    {
+     "answer": "سمك",
+     "clue": "يسبح في الماء",
+     "row": 1,
+     "col": 0,
+     "direction": "down",
+     "number": 2,
+     "picture": "🐟"
+    },
+    {
+     "answer": "بحر",
+     "clue": "ماء كثير أزرق",
+     "row": 1,
+     "col": 4,
+     "direction": "down",
+     "number": 3,
+     "picture": "🌊"
+    }
+   ]
+  },
+  {
+   "rows": 6,
+   "cols": 6,
+   "grid": [
+    "##خروف",
+    "##ب###",
+    "حلزون#",
+    "ذ###م#",
+    "ا#طبل#",
+    "ء###ة#"
+   ],
+   "words": [
+    {
+     "answer": "خروف",
+     "clue": "له صوف أبيض",
+     "row": 0,
+     "col": 2,
+     "direction": "across",
+     "number": 1,
+     "picture": "🐑"
+    },
+    {
+     "answer": "حلزون",
+     "clue": "يحمل بيته على ظهره",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 2,
+     "picture": "🐌"
+    },
+    {
+     "answer": "طبل",
+     "clue": "نضربه فيصدر صوتاً",
+     "row": 4,
+     "col": 2,
+     "direction": "across",
+     "number": 4,
+     "picture": "🥁"
+    },
+    {
+     "answer": "خبز",
+     "clue": "نأكله كل يوم",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 1,
+     "picture": "🍞"
+    },
+    {
+     "answer": "حذاء",
+     "clue": "نلبسه في القدم",
+     "row": 2,
+     "col": 0,
+     "direction": "down",
+     "number": 2,
+     "picture": "👟"
+    },
+    {
+     "answer": "نملة",
+     "clue": "حشرة صغيرة نشيطة",
+     "row": 2,
+     "col": 4,
+     "direction": "down",
+     "number": 3,
+     "picture": "🐜"
+    }
+   ]
+  },
+  {
+   "rows": 5,
+   "cols": 7,
+   "grid": [
+    "ب#ج##ف#",
+    "قمر##ط#",
+    "ر#سيارة",
+    "ة###ن##",
+    "####ف##"
+   ],
+   "words": [
+    {
+     "answer": "قمر",
+     "clue": "يضيء في الليل",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 4,
+     "picture": "🌙"
+    },
+    {
+     "answer": "سيارة",
+     "clue": "لها أربع عجلات",
+     "row": 2,
+     "col": 2,
+     "direction": "across",
+     "number": 5,
+     "picture": "🚗"
+    },
+    {
+     "answer": "بقرة",
+     "clue": "تعطينا الحليب",
+     "row": 0,
+     "col": 0,
+     "direction": "down",
+     "number": 1,
+     "picture": "🐄"
+    },
+    {
+     "answer": "جرس",
+     "clue": "يرن رن رن",
+     "row": 0,
+     "col": 2,
+     "direction": "down",
+     "number": 2,
+     "picture": "🔔"
+    },
+    {
+     "answer": "فطر",
+     "clue": "ينبت بعد المطر",
+     "row": 0,
+     "col": 5,
+     "direction": "down",
+     "number": 3,
+     "picture": "🍄"
+    },
+    {
+     "answer": "انف",
+     "clue": "نشم به",
+     "row": 2,
+     "col": 4,
+     "direction": "down",
+     "number": 6,
+     "picture": "👃"
+    }
+   ]
+  },
+  {
+   "rows": 6,
+   "cols": 7,
+   "grid": [
+    "####م##",
+    "##قنفذ#",
+    "نمر#ت##",
+    "ح#دراجة",
+    "ل###ح##",
+    "ة######"
+   ],
+   "words": [
+    {
+     "answer": "قنفذ",
+     "clue": "ظهره شوك",
+     "row": 1,
+     "col": 2,
+     "direction": "across",
+     "number": 2,
+     "picture": "🦔"
+    },
+    {
+     "answer": "نمر",
+     "clue": "قط كبير مخطط",
+     "row": 2,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🐯"
+    },
+    {
+     "answer": "دراجة",
+     "clue": "لها عجلتان",
+     "row": 3,
+     "col": 2,
+     "direction": "across",
+     "number": 4,
+     "picture": "🚲"
+    },
+    {
+     "answer": "مفتاح",
+     "clue": "يفتح الباب",
+     "row": 0,
+     "col": 4,
+     "direction": "down",
+     "number": 1,
+     "picture": "🔑"
+    },
+    {
+     "answer": "قرد",
+     "clue": "يحب الموز",
+     "row": 1,
+     "col": 2,
+     "direction": "down",
+     "number": 2,
+     "picture": "🐒"
+    },
+    {
+     "answer": "نحلة",
+     "clue": "تصنع العسل",
+     "row": 2,
+     "col": 0,
+     "direction": "down",
+     "number": 3,
+     "picture": "🐝"
+    }
+   ]
+  },
+  {
+   "rows": 4,
+   "cols": 8,
+   "grid": [
+    "####اذن#",
+    "حليب##ا#",
+    "###طائرة",
+    "خيمة####"
+   ],
+   "words": [
+    {
+     "answer": "اذن",
+     "clue": "نسمع بها",
+     "row": 0,
+     "col": 4,
+     "direction": "across",
+     "number": 1,
+     "picture": "👂"
+    },
+    {
+     "answer": "حليب",
+     "clue": "شراب أبيض",
+     "row": 1,
+     "col": 0,
+     "direction": "across",
+     "number": 3,
+     "picture": "🥛"
+    },
+    {
+     "answer": "طائرة",
+     "clue": "تطير في السماء",
+     "row": 2,
+     "col": 3,
+     "direction": "across",
+     "number": 5,
+     "picture": "✈️"
+    },
+    {
+     "answer": "خيمة",
+     "clue": "بيت من قماش",
+     "row": 3,
+     "col": 0,
+     "direction": "across",
+     "number": 6,
+     "picture": "⛺"
+    },
+    {
+     "answer": "نار",
+     "clue": "حارة لا نلمسها",
+     "row": 0,
+     "col": 6,
+     "direction": "down",
+     "number": 2,
+     "picture": "🔥"
+    },
+    {
+     "answer": "بطة",
+     "clue": "تسبح في البركة",
+     "row": 1,
+     "col": 3,
+     "direction": "down",
+     "number": 4,
+     "picture": "🦆"
+    }
+   ]
   }
  ]
 }

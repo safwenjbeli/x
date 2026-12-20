@@ -323,7 +323,57 @@ h1,h2,h3{line-height:1.05;margin:0}
   <div class="st" id="mS"></div>
   <p id="mP"></p>
   <div class="row"><button class="cta" id="mNext">المرحلة التالية</button><button class="sec" id="mMap" data-i="levelMap">خريطة المراحل</button></div>
+  <button class="share" id="mShare"><span aria-hidden="true">📤</span> <span data-i="share">Share</span></button>
 </div></div>
+<div class="ov" id="ov2"><div class="modal sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
+<style>
+.share{margin-top:12px;border:0;background:none;color:var(--brand);font-weight:800;font-size:16px;min-height:44px;padding:0 14px;border-radius:12px}
+.share:active{background:var(--word)}
+#ov2{z-index:42}
+.sheet{position:relative;max-height:92vh;overflow:auto}
+.sheet h2{margin:4px 0 6px;font-size:24px}.sheet p{margin:0 0 16px;color:var(--mute);line-height:1.45}
+.sheet .x{position:absolute;top:10px;inset-inline-end:10px;border:0;background:var(--word);width:40px;height:40px;border-radius:50%;font-size:18px}
+.sheet .cta{width:100%}
+.sheet .sec{width:100%;margin-top:8px}
+.tut-art{height:170px;display:grid;place-items:center;margin:4px 0 10px}
+.tut-art .big{font-size:84px;line-height:1;animation:flt 3s ease-in-out infinite}
+.tdemo{display:flex;gap:6px}.tdemo i{width:48px;height:48px;border-radius:10px;background:var(--cell);border:2px solid var(--line);display:grid;place-items:center;font-style:normal;font-weight:900;font-size:24px;color:var(--good)}
+.tdemo i.f{animation:tfill 3.2s infinite backwards}.tdemo i.f span{opacity:0;animation:tlet 3.2s infinite backwards;animation-delay:inherit}
+@keyframes tfill{0%,8%{background:var(--cell)}12%,80%{background:var(--okbg)}100%{background:var(--cell)}}
+@keyframes tlet{0%,8%{opacity:0;transform:scale(.3)}14%,80%{opacity:1;transform:scale(1)}100%{opacity:0}}
+.tdemo.sel i:first-child{border-color:var(--hi);box-shadow:0 0 0 3px var(--hi)}
+.tut-hint{display:grid;gap:8px;width:100%}.tut-hint div{display:flex;justify-content:space-between;align-items:center;background:var(--word);border-radius:12px;padding:10px 14px;font-weight:700}
+.dots{display:flex;justify-content:center;gap:8px;margin:0 0 16px}.dots i{width:9px;height:9px;border-radius:9px;background:var(--line);transition:all .3s}.dots i.on{width:26px;background:var(--brand)}
+.skip{border:0;background:none;color:var(--mute);font-weight:700;margin-top:8px;min-height:44px;width:100%}
+.gdays{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:6px 0 18px}
+.gdays div{border-radius:12px;background:var(--word);padding:8px 2px;font-size:11px;font-weight:700;color:var(--mute);display:grid;gap:2px;justify-items:center}
+.gdays div b{font-size:14px;color:var(--ink)}.gdays div i{font-style:normal;font-size:18px}
+.gdays .past{opacity:.55}.gdays .now{background:var(--hi);color:var(--hiInk);box-shadow:0 4px 0 var(--hiE);animation:bump 1.2s infinite}.gdays .now b{color:var(--hiInk)}
+.gdays .big7 i{font-size:22px}
+.wheelbox{position:relative;width:min(78vw,290px);aspect-ratio:1;margin:6px auto 18px}
+.wheelbox svg{width:100%;height:100%;transition:transform 4.6s cubic-bezier(.12,.75,.16,1);filter:drop-shadow(0 8px 18px rgba(0,0,0,.25))}
+.wheelbox .pin{position:absolute;top:-6px;left:50%;transform:translateX(-50%);width:0;height:0;border-left:16px solid transparent;border-right:16px solid transparent;border-top:28px solid var(--bad);z-index:2;filter:drop-shadow(0 2px 2px rgba(0,0,0,.3))}
+.wheelbox .hub{position:absolute;inset:40%;border-radius:50%;background:var(--panel);border:5px solid var(--hi);display:grid;place-items:center;font-size:24px;z-index:2}
+.card2{background:var(--panel);border:2px solid var(--line);border-radius:18px;padding:16px;display:flex;align-items:center;gap:14px}
+.card2>i{font-style:normal;font-size:40px;line-height:1}.card2 div{flex:1}.card2 b{display:block;font-size:17px}.card2 span{color:var(--mute);font-size:14px}
+.card2 button{flex:none}
+.card2.hot{border-color:var(--hi);box-shadow:0 4px 0 var(--hiE)}
+.lg-pic{font-size:96px;line-height:1.1;margin:6px 0 10px;animation:flt 3s ease-in-out infinite}
+.lg-word{display:flex;justify-content:center;gap:5px;margin-bottom:18px}
+.lg-word i{flex:0 1 46px;min-width:0;height:56px;border-radius:12px;background:var(--word);display:grid;place-items:center;font-style:normal;font-weight:900;font-size:30px;padding:0 4px}
+.lg-word i.gap{background:var(--panel);border:3px dashed var(--brand);color:var(--brand)}
+.lg-word i.ok{background:var(--okbg);color:var(--good);border:0;animation:typ .3s}
+.lg-opts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:12px}
+.lg-opts button{min-height:72px;border-radius:18px;border:0;background:var(--hi);color:var(--hiInk);font-size:36px;font-weight:900;box-shadow:0 5px 0 var(--hiE)}
+.lg-opts button:disabled{opacity:.35;box-shadow:none}
+.lg-opts button.shk{animation:shk .38s}
+.lg-top{display:flex;justify-content:space-between;align-items:center;font-weight:800;color:var(--mute);margin:0 44px 4px 0}
+[dir=rtl] .lg-top{margin:0 0 4px 44px}
+.lg-say{border:0;background:var(--word);border-radius:999px;padding:8px 16px;font-weight:700;margin-bottom:14px}
+.kgame{margin-bottom:18px}
+.bnav button{position:relative}.bnav button.dot::after,.tabs button.dot::after{content:"";position:absolute;top:6px;inset-inline-end:calc(50% - 24px);width:10px;height:10px;border-radius:50%;background:var(--bad);border:2px solid var(--panel)}
+.tabs button.dot{position:relative}.tabs button.dot::after{top:2px;inset-inline-end:2px}
+</style>
 <div id="toast" role="status" aria-live="polite"></div>
 <canvas id="fx"></canvas>
 <div id="bpop" role="status" aria-live="polite"><i></i><div><small></small><b></b></div></div>
@@ -345,11 +395,11 @@ let wl=null;
 function keepAwake(on){try{const A=window.Capacitor&&Capacitor.Plugins&&Capacitor.Plugins.AJNative;if(A)A.keepOn({on:!!on}).catch(()=>{})}catch(e){}
   try{if(on&&!wl&&navigator.wakeLock)navigator.wakeLock.request("screen").then(l=>{wl=l;l.addEventListener("release",()=>wl=null)}).catch(()=>{});else if(!on&&wl){wl.release();wl=null}}catch(e){}}
 const MKEY="aj-meta.v1";
-const MDEF=()=>({coins:40,st:{wins:0,kids:0,perfect:0,fast:0,streak:0,earned:0,langs:[],themed:0},b:{},theme:"auto",pal:"teal",vib:true});
-let M=MDEF();try{const s=JSON.parse(localStorage.getItem(MKEY));if(s){M=Object.assign(MDEF(),s);M.st=Object.assign(MDEF().st,s.st||{})}}catch(e){}
+const MDEF=()=>({coins:40,st:{wins:0,kids:0,perfect:0,fast:0,streak:0,earned:0,langs:[],themed:0,jackpot:0},b:{},theme:"auto",pal:"teal",vib:true,tut:0,gift:{last:"",day:0},wheel:""});
+let M=MDEF();try{const s=JSON.parse(localStorage.getItem(MKEY));if(s){M=Object.assign(MDEF(),s);M.st=Object.assign(MDEF().st,s.st||{});if(!("tut" in s)&&s.coins!==undefined)M.tut=1}}catch(e){}
 const msave=()=>{try{localStorage.setItem(MKEY,JSON.stringify(M))}catch(e){}};
 const HC={l:5,w:12};
-const BADGES=[["first","🏁",s=>s.wins>=1],["w10","🔟",s=>s.wins>=10],["w50","🏆",s=>s.wins>=50],["perf","✨",s=>s.perfect>=1],["perf10","💎",s=>s.perfect>=10],["fast","⚡",s=>s.fast>=1],["str3","🔥",s=>s.streak>=3],["str7","📅",s=>s.streak>=7],["kids","🧒",s=>s.kids>=10],["rich","💰",s=>s.earned>=500],["poly","🌍",s=>s.langs.length>=2],["style","🎨",s=>s.themed>=1]];
+const BADGES=[["first","🏁",s=>s.wins>=1],["w10","🔟",s=>s.wins>=10],["w50","🏆",s=>s.wins>=50],["perf","✨",s=>s.perfect>=1],["perf10","💎",s=>s.perfect>=10],["fast","⚡",s=>s.fast>=1],["str3","🔥",s=>s.streak>=3],["str7","📅",s=>s.streak>=7],["kids","🧒",s=>s.kids>=10],["rich","💰",s=>s.earned>=500],["poly","🌍",s=>s.langs.length>=2],["style","🎨",s=>s.themed>=1],["jack","🎰",s=>s.jackpot>=1],["kids40","🎈",s=>s.kids>=40]];
 const PALS=[["teal","#127475","#ffb37a"],["ocean","#2d62b8","#ffd166"],["lavender","#6a4fc0","#ffb3c7"],["forest","#2f7a4c","#ffcf6e"],["berry","#b0386c","#ffc46b"]];
 function applyTheme(){
   const de=document.documentElement;
@@ -452,7 +502,7 @@ function badgePop([id,ic]){
 }
 
 let fxStop=0;
-function show(id){fxStop++;PS.length=0;const cv=document.getElementById("fx");cv.getContext("2d").clearRect(0,0,cv.width,cv.height);document.querySelectorAll(".screen").forEach(s=>s.classList.toggle("on",s.id===id));$("#ov").classList.remove("on");window.scrollTo(0,0);keepAwake(id==="game")}
+function show(id){fxStop++;PS.length=0;const cv=document.getElementById("fx");cv.getContext("2d").clearRect(0,0,cv.width,cv.height);document.querySelectorAll(".screen").forEach(s=>s.classList.toggle("on",s.id===id));$("#ov").classList.remove("on");if(typeof closeSheet==="function"&&ov2.classList.contains("on"))closeSheet();window.scrollTo(0,0);keepAwake(id==="game");if(id==="home")setTimeout(()=>{markDots();greet()},700)}
 let toastT;
 function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(toastT);toastT=setTimeout(()=>t.classList.remove("on"),2200)}
 
@@ -479,15 +529,24 @@ function prizesMap(){
   const got=BADGES.filter(([id])=>M.b[id]).length,B=t("bdg");
   $("#map").innerHTML=`<section class="prz">
   <div class="wallet"><i>🪙</i><div><b id="walletN">${M.coins}</b><span>${t("coins")}</span></div><p>${t("coinsHow",HC.l,HC.w)}</p></div>
+  <div style="display:grid;gap:10px">
+  <div class="card2${wheelAvail()?" hot":""}"><i>🎡</i><div><b>${t("wheelT")}</b><span>${wheelAvail()?t("wheelReady"):t("wheelTomorrow",untilMidnight())}</span></div><button class="${wheelAvail()?"cta":"sec"}" id="pzWheel">${wheelAvail()?t("wheelSpin"):"👀"}</button></div>
+  <div class="card2${giftAvail()?" hot":""}"><i>🎁</i><div><b>${t("giftT")}</b><span>${giftAvail()?t("giftReady"):t("giftDayOf",M.gift.day)}</span></div><button class="${giftAvail()?"cta":"sec"}" id="pzGift">${giftAvail()?t("open"):"👀"}</button></div>
+  <div class="card2"><i>💌</i><div><b>${t("inviteT")}</b><span>${t("inviteP")}</span></div><button class="sec" id="pzInvite">📤</button></div>
+  </div>
   <div><h3>${t("badgesH")}<span>${got}/${BADGES.length}</span></h3><div class="badges">${BADGES.map(([id,ic],i)=>`<div class="bdg${M.b[id]?" on":""}" style="--d:${i}"><i>${ic}</i><b>${B[id][0]}</b><span>${B[id][1]}</span></div>`).join("")}</div></div>
   <div><h3>${t("themesH")}</h3>
   <h4>${t("modeH")}</h4><div class="seg">${["auto","light","dark"].map(m=>`<button data-mode="${m}" aria-pressed="${M.theme===m}">${{auto:"🌗",light:"☀️",dark:"🌙"}[m]} ${t("modes")[m]}</button>`).join("")}</div>
   <h4 style="margin-top:18px">${t("palH")}</h4><div class="pals">${PALS.map(([id,a,b])=>`<button data-pal="${id}" aria-pressed="${M.pal===id}" style="--a:${a};--b:${b}"><i></i>${t("pals")[id]}</button>`).join("")}</div>
-  <h4 style="margin-top:18px">${t("feelH")}</h4><div class="seg"><button data-opt="vib" aria-pressed="${M.vib}">📳 ${t("vib",M.vib)}</button><button data-opt="sound" aria-pressed="${P.opt.sound}">🔊 ${t("sound",P.opt.sound)}</button><button data-opt="big" aria-pressed="${P.opt.big}">🔠 ${P.opt.big?t("normal"):t("big")}</button></div></div>
+  <h4 style="margin-top:18px">${t("feelH")}</h4><div class="seg"><button data-opt="vib" aria-pressed="${M.vib}">📳 ${t("vib",M.vib)}</button><button data-opt="sound" aria-pressed="${P.opt.sound}">🔊 ${t("sound",P.opt.sound)}</button><button data-opt="big" aria-pressed="${P.opt.big}">🔠 ${P.opt.big?t("normal"):t("big")}</button><button data-opt="tut">📖 ${t("tutAgain")}</button></div></div>
   </section>`;
 }
 $("#map").addEventListener("click",e=>{
-  const m=e.target.closest("[data-mode]"),pl=e.target.closest("[data-pal]"),op=e.target.closest("[data-opt]");
+  if(e.target.closest("#pzWheel")){sClick();wheelSheet();return}
+  if(e.target.closest("#pzGift")){sClick();giftSheet();return}
+  if(e.target.closest("#pzInvite")){invite();return}
+  if(e.target.closest('[data-opt="tut"]')){sClick();tutorial(0);return}
+  const m=e.target.closest("#map [data-mode]"),pl=e.target.closest("#map [data-pal]"),op=e.target.closest("#map [data-opt]");
   if(m||pl){if(m)M.theme=m.dataset.mode;else M.pal=pl.dataset.pal;M.st.themed=1;msave();applyTheme();sClick();prizesMap();checkBadges();return}
   if(op){if(op.dataset.opt==="vib"){M.vib=!M.vib;msave();vib(30)}else if(op.dataset.opt==="big"){P.opt.big=!P.opt.big;save()}else{P.opt.sound=!P.opt.sound;save()}sClick();syncOpts();prizesMap();return}
 });
@@ -497,7 +556,12 @@ function setTabs(){document.querySelectorAll(".tabs [role=tab]").forEach(b=>b.se
 document.querySelector(".tabs").addEventListener("click",e=>{const b=e.target.closest("[role=tab]");if(!b)return;sClick();TAB=b.dataset.t;const h=TAB==="kids"?"#kids":TAB==="prizes"?"#prizes":"#levels";if(location.hash===h)home();else location.hash=h});
 function kidsMap(){
   const nx=kFirst(),done=Object.keys(P.kids.stars).length;
-  $("#map").innerHTML=`<section><div class="kidhead"><i>🧒</i><div><b>${t("kidsWorld")}</b>${t("kidsIntro")}</div></div><h3>${t("kidsH")}<span>${t("kidsDone",done,KN)}</span></h3><div class="tiles">${KD.map((L,i)=>{const n=i+1,u=kUnlocked(n),s=P.kids.stars[n]||0;return `<button class="tile${s?" done":""}${n===nx&&u&&done<KN?" next":""}" style="--d:${i}" data-k="${n}"${u?"":" disabled"} aria-label="${t("kidLevel",n)}${u?"":t("lockedAria")}"><b>${n}</b><em class="pic" data-pic="${i}"></em><i>${u?(s?starStr(s):t("play")):LOCK}</i></button>`}).join("")}</div></section>`;
+  const tile=(L,i)=>{const n=i+1,u=kUnlocked(n),s=P.kids.stars[n]||0;return `<button class="tile${s?" done":""}${n===nx&&u&&done<KN?" next":""}" style="--d:${i%40}" data-k="${n}"${u?"":" disabled"} aria-label="${t("kidLevel",n)}${u?"":t("lockedAria")}"><b>${n}</b><em class="pic" data-pic="${i}"></em><i>${u?(s?starStr(s):t("play")):LOCK}</i></button>`};
+  $("#map").innerHTML=`<section><div class="kidhead"><i>🧒</i><div><b>${t("kidsWorld")}</b>${t("kidsIntro")}</div></div>
+  <div class="card2 hot kgame"><i>🔤</i><div><b>${t("letterGame")}</b><span>${t("letterGameP")}</span></div><button class="cta" id="lgGo">${t("play")}</button></div>
+  <h3>${t("kidsH")}<span>${t("kidsDone",Object.keys(P.kids.stars).filter(k=>+k<=40).length,Math.min(40,KN))}</span></h3><div class="tiles">${KD.slice(0,40).map(tile).join("")}</div></section>
+  ${KN>40?`<section><h3>${t("kidsH2")}<span>${Object.keys(P.kids.stars).filter(k=>+k>40).length}/${KN-40}</span></h3><div class="tiles">${KD.slice(40).map((L,j)=>tile(L,j+40)).join("")}</div></section>`:""}`;
+  $("#lgGo").onclick=()=>{sClick();letterGame()};
   document.querySelectorAll("#map [data-pic]").forEach(el=>el.textContent=KD[+el.dataset.pic].w[0][6]||"");
 }
 function goKid(n){if(location.hash==="#kid-"+n)route();else location.hash="kid-"+n}
@@ -511,6 +575,7 @@ document.querySelector(".bnav").addEventListener("click",e=>{const b=e.target.cl
   TAB=g==="levels"?"all":g;const h="#"+g;if(location.hash===h)home();else location.hash=h});
 /* Android back button (called by MainActivity): true = handled, false = leave the app */
 window.ajBack=()=>{
+  if(isSheet()){closeSheet();return true}
   if($("#ov").classList.contains("on")){$("#mMap").click();return true}
   if($("#game").classList.contains("on")){persist();location.hash=G&&G.X.kind==="kid"?"kids":"levels";return true}
   if(TAB!=="all"){location.hash="levels";return true}
@@ -777,12 +842,141 @@ $("#mNext").addEventListener("click",()=>{fxStop++;$("#ov").classList.remove("on
 $("#mMap").addEventListener("click",()=>{$("#ov").classList.remove("on");location.hash=G&&G.X.kind==="kid"?"kids":"levels"});
 
 function winModal(s,coins){
+  lastWin={s,L:G.L,time:G.time,hints:G.X.kind==="kid"?null:G.hints,label:G.X.kind==="kid"?t("kidLevel",G.n):G.X.kind==="day"?t("dailyLabel"):t("levelN",G.n)};
   $("#mS").innerHTML=[0,1,2].map(k=>k<s?`<b style="--k:${k}">★</b>`:"<i>★</i>").join("");
   let e=$("#mE");if(!e){e=document.createElement("div");e.id="mE";e.className="earn";$("#mP").after(e)}
   e.textContent="+"+coins+" 🪙 "+t("coins");
   setTimeout(()=>{$("#ov").classList.add("on");$("#mNext").focus();confetti();setTimeout(()=>{earn(coins,e);if(!reduce)[0,1,2].slice(0,s).forEach(k=>setTimeout(sStar,300+k*200))},250)},reduce?0:700);
 }
 const sStar=()=>tone([1175+Math.random()*200],.12,0,.03,"triangle");
+/* ===== sheet (tutorial, daily gift, wheel, letter game) ===== */
+const sheet=$("#sheet"),ov2=$("#ov2");
+function openSheet(html){sheet.innerHTML=`<button class="x" data-close aria-label="${t("close")}">✕</button>`+html;ov2.classList.add("on");sheet.querySelector(".cta,.lg-opts button,button:not(.x)")?.focus()}
+function closeSheet(){ov2.classList.remove("on");sheet.innerHTML="";LG=null;clearTimeout(wheelTick);markDots();if(TAB==="prizes"&&$("#home").classList.contains("on"))prizesMap()}
+ov2.addEventListener("click",e=>{if(e.target===ov2||e.target.closest("[data-close]")){sClick();closeSheet()}});
+const isSheet=()=>ov2.classList.contains("on");
+const SITE="https://safwenjbeli.github.io/x/";
+/* tutorial */
+function tutorial(i=0){
+  const T=t("tut"),n=T.length,[art,ti,tx]=T[i];
+  const w=[...t("tutWord")];
+  const demo=art==="grid"?`<div class="tdemo sel">${w.map((c,k)=>`<i class="f" style="animation-delay:${.35*k}s"><span>${c}</span></i>`).join("")}</div>`
+    :art==="hint"?`<div class="tut-hint"><div><span>💡 ${t("revealLetter")}</span><span>🪙${HC.l}</span></div><div><span>📖 ${t("revealWord")}</span><span>🪙${HC.w}</span></div><div><span>✅ ${t("tutCoinsWord")}</span><span>+1 🪙</span></div></div>`
+    :`<span class="big">${art}</span>`;
+  openSheet(`<div class="tut-art">${demo}</div><h2>${ti}</h2><p>${tx}</p><div class="dots">${T.map((_,k)=>`<i class="${k===i?"on":""}"></i>`).join("")}</div>
+    <button class="cta" id="tNext">${i<n-1?t("tutNext"):t("tutStart")}</button>${i<n-1?`<button class="skip" id="tSkip">${t("tutSkip")}</button>`:""}`);
+  $("#tNext").onclick=()=>{sClick();if(i<n-1)tutorial(i+1);else{M.tut=1;msave();closeSheet();setTimeout(greet,500)}};
+  const sk=$("#tSkip");if(sk)sk.onclick=()=>{sClick();M.tut=1;msave();closeSheet();setTimeout(greet,500)};
+}
+/* daily gift: 7-day cycle, missing a day starts again at day 1 */
+const GIFT=[10,15,20,25,30,40,100];
+const giftAvail=()=>M.gift.last!==todayKey();
+const giftNextDay=()=>M.gift.last===dk(dayOff(-1))?(M.gift.day%7)+1:1;
+function giftSheet(){
+  const av=giftAvail(),d=av?giftNextDay():M.gift.day;
+  openSheet(`<div class="tut-art" style="height:110px"><span class="big">🎁</span></div><h2>${t("giftT")}</h2><p>${t("giftP")}</p>
+  <div class="gdays">${GIFT.map((g,k)=>{const n=k+1,cls=n<d||(!av&&n===d)?"past":n===d&&av?"now":"";return `<div class="${cls}${n===7?" big7":""}"><span>${t("giftDay",n)}</span><i>${n<d||(!av&&n===d)?"✅":n===7?"💎":"🪙"}</i><b>${g}</b></div>`}).join("")}</div>
+  ${av?`<button class="cta" id="gClaim">${t("giftClaim",GIFT[d-1])}</button>`:`<button class="cta" disabled>${t("giftCome")}</button>`}
+  ${wheelAvail()?`<button class="sec" id="gWheel">🎡 ${t("wheelSpin")}</button>`:""}`);
+  const c=$("#gClaim");if(c)c.onclick=()=>{M.gift={last:todayKey(),day:d};msave();earn(GIFT[d-1],c);burst(innerWidth/2,innerHeight/2,40,null,1.4);c.disabled=true;c.textContent="✅ "+t("giftGot");markDots();setTimeout(()=>{if(isSheet())giftSheet()},1400)};
+  const w=$("#gWheel");if(w)w.onclick=()=>{sClick();wheelSheet()};
+}
+/* lucky wheel: one free spin a day */
+const WHEEL=[5,20,10,50,5,15,10,100],WW=[22,12,20,5,22,10,20,2];
+const wheelAvail=()=>M.wheel!==todayKey();
+let wheelTick=0,wheelRot=0;
+function wheelSVG(){
+  const n=WHEEL.length,cols=["var(--brand)","var(--hi)"],R=100;
+  return `<svg viewBox="-104 -104 208 208" id="wsvg" style="transform:rotate(${wheelRot}deg)">${WHEEL.map((v,i)=>{const a0=(i/n)*2*Math.PI-Math.PI/2-Math.PI/n,a1=a0+2*Math.PI/n,x0=R*Math.cos(a0),y0=R*Math.sin(a0),x1=R*Math.cos(a1),y1=R*Math.sin(a1),am=(a0+a1)/2,tx=62*Math.cos(am),ty=62*Math.sin(am),rot=am*180/Math.PI+90;
+    return `<path d="M0 0L${x0.toFixed(2)} ${y0.toFixed(2)}A${R} ${R} 0 0 1 ${x1.toFixed(2)} ${y1.toFixed(2)}Z" fill="${v===100?"#ff7f6e":cols[i%2]}" stroke="#fff" stroke-width="2"/><text x="${tx.toFixed(1)}" y="${ty.toFixed(1)}" transform="rotate(${rot.toFixed(1)} ${tx.toFixed(1)} ${ty.toFixed(1)})" text-anchor="middle" dominant-baseline="middle" font-family="Rubik,system-ui" font-weight="900" font-size="${v===100?20:18}" fill="${i%2&&v!==100?"#3d2300":"#fff"}">${v}</text>`}).join("")}<circle r="101" fill="none" stroke="#fff" stroke-width="5"/></svg>`;
+}
+function untilMidnight(){const d=new Date(),m=new Date(d);m.setHours(24,0,0,0);const s=Math.max(0,(m-d)/1000|0);return String(s/3600|0).padStart(2,"0")+":"+String(s/60%60|0).padStart(2,"0")}
+function wheelSheet(){
+  const av=wheelAvail();
+  openSheet(`<h2>🎡 ${t("wheelT")}</h2><p>${t("wheelP")}</p><div class="wheelbox"><div class="pin"></div>${wheelSVG()}<div class="hub">🪙</div></div>
+  ${av?`<button class="cta" id="wSpin">${t("wheelSpin")}</button>`:`<button class="cta" disabled>${t("wheelTomorrow",untilMidnight())}</button>`}`);
+  const b=$("#wSpin");if(!b)return;
+  b.onclick=()=>{
+    b.disabled=true;sClick();
+    let r=Math.random()*WW.reduce((a,c)=>a+c,0),k=0;while(r>=WW[k]){r-=WW[k];k++}
+    const n=WHEEL.length,seg=360/n,target=360-k*seg+(Math.random()-.5)*seg*.6;
+    wheelRot=wheelRot-(wheelRot%360)+360*6+target;
+    M.wheel=todayKey();msave();markDots();
+    const svg=$("#wsvg");
+    if(reduce){svg.style.transition="none"}
+    svg.style.transform=`rotate(${wheelRot}deg)`;
+    let iv=45,el=0;const tick=()=>{if(!isSheet())return;tone([900],.03,0,.015,"square");vib(4);el+=iv;iv*=1.09;if(el<4300)wheelTick=setTimeout(tick,iv)};if(!reduce)tick();
+    setTimeout(()=>{if(!isSheet())return;const v=WHEEL[k];b.textContent=t("wheelWin",v);earn(v,$(".wheelbox .hub"));burst(innerWidth/2,innerHeight/2,v>=50?90:40,null,v>=50?2:1.3);if(v>=50)sWin();else sWord();
+      if(v===100){M.st.jackpot=1;msave();checkBadges()}},reduce?100:4700);
+  };
+}
+/* red dot on the trophies tab when a gift or spin is waiting */
+function markDots(){const on=giftAvail()||wheelAvail();document.querySelectorAll('.bnav [data-go="prizes"],.tabs [data-t="prizes"]').forEach(b=>b.classList.toggle("dot",on))}
+/* greet: tutorial the very first time, then the daily gift once a day */
+let greeted=false;
+function greet(){
+  if(!$("#home").classList.contains("on")||isSheet()||$("#ov").classList.contains("on"))return;
+  if(!M.tut){tutorial(0);return}
+  if(giftAvail()&&!greeted){greeted=true;giftSheet()}
+}
+/* share */
+function shareCard(title,sub,stars,L){
+  const c=document.createElement("canvas"),W=1080;c.width=W;c.height=W;const x=c.getContext("2d");
+  const cs=getComputedStyle(document.querySelector(".bar")),brand=cs.backgroundColor,hi=getComputedStyle(document.documentElement).getPropertyValue("--hi").trim()||"#ffb37a";
+  x.fillStyle=brand;x.fillRect(0,0,W,W);
+  x.fillStyle="rgba(255,255,255,.08)";for(let i=0;i<9;i++){x.beginPath();x.arc(((i*263)%W),((i*397)%W),60+i*14,0,7);x.fill()}
+  const font="Rubik,'Segoe UI',system-ui,sans-serif";x.textAlign="center";x.direction=document.dir||"ltr";
+  x.fillStyle="#fff";x.font=`900 88px ${font}`;x.fillText("Aws Jana",W/2,150);
+  x.fillStyle=hi;x.font=`700 44px ${font}`;x.fillText(title,W/2,225);
+  if(L){const R=L.r,C=L.c,sz=Math.min(64,520/Math.max(R,C)),gx=(W-C*sz)/2,gy=290+(520-R*sz)/2;
+    const cells=new Set();L.w.forEach(w=>{[...w[4]].forEach((_,k)=>cells.add((w[2]+(w[1]==="d"?k:0))+","+(w[3]+(w[1]==="a"?k:0))))});
+    for(let r=0;r<R;r++)for(let cc=0;cc<C;cc++){if(!cells.has(r+","+cc))continue;const X=document.dir==="rtl"?gx+(C-1-cc)*sz:gx+cc*sz;x.fillStyle=(r+cc)%3?"#7be0b0":hi;x.beginPath();x.roundRect(X+3,gy+r*sz+3,sz-6,sz-6,sz*.18);x.fill()}}
+  x.font=`110px ${font}`;x.fillStyle=hi;x.fillText("★".repeat(stars)+"☆".repeat(3-stars),W/2,920);
+  x.fillStyle="#fff";x.font=`700 40px ${font}`;x.fillText(sub,W/2,990);
+  x.fillStyle="rgba(255,255,255,.75)";x.font=`600 32px ${font}`;x.fillText(SITE.replace("https://",""),W/2,1045);
+  return c;
+}
+function doShare(text,canvas){
+  const A=window.Capacitor&&Capacitor.Plugins&&Capacitor.Plugins.AJNative;
+  if(NATIVE&&A&&A.share){A.share({text,image:canvas?canvas.toDataURL("image/png").split(",")[1]:null}).catch(()=>copyShare(text));return}
+  if(canvas&&navigator.canShare&&canvas.toBlob){canvas.toBlob(b=>{const f=new File([b],"aws-jana.png",{type:"image/png"});if(navigator.canShare({files:[f]}))navigator.share({files:[f],text}).catch(()=>{});else if(navigator.share)navigator.share({text}).catch(()=>{});else copyShare(text)});return}
+  if(navigator.share){navigator.share({text}).catch(()=>{});return}
+  copyShare(text);
+}
+function copyShare(text){try{navigator.clipboard.writeText(text).then(()=>toast(t("copied")),()=>toast(text))}catch(e){toast(text)}}
+let lastWin=null;
+$("#mShare").addEventListener("click",()=>{
+  if(!lastWin)return;sClick();const {s,label,L,time,hints}=lastWin;
+  const sub="⏱ "+fmt(time)+(hints!=null?"   💡 "+hints:"");
+  const text=t("shareText",label,"⭐".repeat(s),fmt(time))+"\n"+SITE;
+  doShare(text,shareCard(label,sub,s,L));
+});
+function invite(){sClick();doShare(t("inviteText")+"\n"+SITE,shareCard(t("inviteCard"),t("inviteSub"),3,null))}
+/* kids letter game: find the missing letter */
+let LG=null;
+function lgPool(){const seen=new Set(),out=[];KD.forEach(L=>L.w.forEach(w=>{const a=[...w[4]];if(a.length>=3&&a.length<=7&&!seen.has(w[4])){seen.add(w[4]);out.push([w[4],w[6],w[5]])}}));return out}
+function letterGame(){const pool=lgPool().sort(()=>Math.random()-.5);LG={q:pool.slice(0,8),i:0,ok:0,miss:false};lgRound()}
+function lgRound(){
+  if(!LG)return;const {q,i}=LG;
+  if(i>=q.length){const st=LG.ok>=7?3:LG.ok>=5?2:LG.ok>=1?1:0,coins=LG.ok*2;
+    openSheet(`<div class="tut-art" style="height:120px"><span class="big">${st===3?"🏆":st===2?"🌟":"👏"}</span></div><h2>${t("lgDone",LG.ok,q.length)}</h2><div class="st" style="font-size:44px;color:var(--hi);-webkit-text-stroke:1px var(--hiE)">${"★".repeat(st)}<span style="color:var(--line);-webkit-text-stroke:0">${"★".repeat(3-st)}</span></div>
+    <p style="margin-top:8px">+${coins} 🪙</p><button class="cta" id="lgAgain">${t("lgAgain")}</button><button class="sec" data-close>${t("close")}</button>`);
+    say(t("kidSay")[Math.max(1,st)]);if(coins)earn(coins,$("#lgAgain"));if(st===3){sWin();confetti()}
+    $("#lgAgain").onclick=()=>{sClick();letterGame()};return}
+  const [word,pic]=q[i],a=[...word],gi=Math.floor(Math.random()*a.length),ans=a[gi];
+  const L=[...t("letters")].filter(c=>c!==ans).sort(()=>Math.random()-.5).slice(0,3);
+  const opts=[ans,...L].sort(()=>Math.random()-.5);LG.miss=false;LG.word=word;
+  openSheet(`<div class="lg-top"><span>${t("letterGame")}</span><span>${i+1}/${q.length} · ⭐ ${LG.ok}</span></div>
+  <div class="lg-pic" aria-hidden="true">${pic}</div><button class="lg-say" id="lgSay">🔊 ${t("lgListen")}</button>
+  <div class="lg-word" dir="${S[LANG].dir}">${a.map((c,k)=>k===gi?`<i class="gap" id="lgGap">?</i>`:`<i>${c}</i>`).join("")}</div>
+  <div class="lg-opts">${opts.map(c=>`<button data-l="${c}">${c}</button>`).join("")}</div>`);
+  say(word);
+  $("#lgSay").onclick=()=>say(word);
+  sheet.querySelectorAll(".lg-opts button").forEach(b=>b.onclick=()=>{
+    if(b.dataset.l===ans){sWord();const g=$("#lgGap");g.textContent=ans;g.className="ok";sheet.querySelectorAll(".lg-opts button").forEach(x=>x.disabled=true);if(!LG.miss)LG.ok++;const r=g.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height/2,18);say(word);setTimeout(()=>{if(LG){LG.i++;lgRound()}},1300)}
+    else{sBad();LG.miss=true;b.disabled=true;if(!reduce){b.classList.remove("shk");void b.offsetWidth;b.classList.add("shk")}}
+  });
+}
 /* particles (confetti + sparkles) */
 const PS=[];let psRun=false;
 function particles(list){

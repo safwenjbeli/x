@@ -5,7 +5,8 @@ Languages: ar (levels_ar.json, levels_kids.json, www/daily.json),
 Usage:  python3 tools/build.py
 Run it after editing the template, the texts or the levels.
 """
-import json, os, re
+import json, os, sys, re
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LV = os.path.join(ROOT, "levels")
@@ -27,6 +28,15 @@ for lang in ("pt", "ar", "fr", "en"):
     if not os.path.exists(os.path.join(ROOT, "www", daily)):
         raise SystemExit(f"{lang}: www/{daily} is missing (run tools/generate_daily.py 365 {lang}).")
     langdata[lang] = {"levels": compact(lv), "kids": compact(kd, True), "daily": daily}
+    # proper spelling (with accents) of kids words, for the "find the letter" game
+    if lang != "ar":
+        import kids_i18n
+        if lang == "pt":
+            from kids_pt import ROWS as _R
+            pairs = [l.split("|")[1].strip() for l in _R.strip().splitlines()]
+        else:
+            pairs = [l.split("|")[1 if lang == "fr" else 3].strip() for l in kids_i18n.ROWS.strip().splitlines()]
+        langdata[lang]["spell"] = {kids_i18n.norm(w): w.upper() for w in pairs if kids_i18n.norm(w) != w.upper()}
     counts[lang] = (len(lv), len(kd))
 
 js = json.dumps(langdata, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")

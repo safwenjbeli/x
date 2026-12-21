@@ -851,7 +851,8 @@ function winModal(s,coins){
 const sStar=()=>tone([1175+Math.random()*200],.12,0,.03,"triangle");
 /* ===== sheet (tutorial, daily gift, wheel, letter game) ===== */
 const sheet=$("#sheet"),ov2=$("#ov2");
-function openSheet(html){sheet.innerHTML=`<button class="x" data-close aria-label="${t("close")}">✕</button>`+html;ov2.classList.add("on");sheet.querySelector(".cta,.lg-opts button,button:not(.x)")?.focus()}
+let sheetSeq=0;
+function openSheet(html){sheetSeq++;sheet.innerHTML=`<button class="x" data-close aria-label="${t("close")}">✕</button>`+html;ov2.classList.add("on");sheet.querySelector(".cta,.lg-opts button,button:not(.x)")?.focus()}
 function closeSheet(){ov2.classList.remove("on");sheet.innerHTML="";LG=null;clearTimeout(wheelTick);markDots();if(TAB==="prizes"&&$("#home").classList.contains("on"))prizesMap()}
 ov2.addEventListener("click",e=>{if(e.target===ov2||e.target.closest("[data-close]")){sClick();closeSheet()}});
 const isSheet=()=>ov2.classList.contains("on");
@@ -878,7 +879,7 @@ function giftSheet(){
   <div class="gdays">${GIFT.map((g,k)=>{const n=k+1,cls=n<d||(!av&&n===d)?"past":n===d&&av?"now":"";return `<div class="${cls}${n===7?" big7":""}"><span>${t("giftDay",n)}</span><i>${n<d||(!av&&n===d)?"✅":n===7?"💎":"🪙"}</i><b>${g}</b></div>`}).join("")}</div>
   ${av?`<button class="cta" id="gClaim">${t("giftClaim",GIFT[d-1])}</button>`:`<button class="cta" disabled>${t("giftCome")}</button>`}
   ${wheelAvail()?`<button class="sec" id="gWheel">🎡 ${t("wheelSpin")}</button>`:""}`);
-  const c=$("#gClaim");if(c)c.onclick=()=>{M.gift={last:todayKey(),day:d};msave();earn(GIFT[d-1],c);burst(innerWidth/2,innerHeight/2,40,null,1.4);c.disabled=true;c.textContent="✅ "+t("giftGot");markDots();setTimeout(()=>{if(isSheet())giftSheet()},1400)};
+  const c=$("#gClaim");if(c)c.onclick=()=>{M.gift={last:todayKey(),day:d};msave();earn(GIFT[d-1],c);burst(innerWidth/2,innerHeight/2,40,null,1.4);c.disabled=true;c.textContent="✅ "+t("giftGot");markDots();const seq=sheetSeq;setTimeout(()=>{if(isSheet()&&seq===sheetSeq)giftSheet()},1400)};
   const w=$("#gWheel");if(w)w.onclick=()=>{sClick();wheelSheet()};
 }
 /* lucky wheel: one free spin a day */
@@ -963,8 +964,10 @@ function lgRound(){
     <p style="margin-top:8px">+${coins} 🪙</p><button class="cta" id="lgAgain">${t("lgAgain")}</button><button class="sec" data-close>${t("close")}</button>`);
     say(t("kidSay")[Math.max(1,st)]);if(coins)earn(coins,$("#lgAgain"));if(st===3){sWin();confetti()}
     $("#lgAgain").onclick=()=>{sClick();letterGame()};return}
-  const [word,pic]=q[i],a=[...word],gi=Math.floor(Math.random()*a.length),ans=a[gi];
-  const L=[...t("letters")].filter(c=>c!==ans).sort(()=>Math.random()-.5).slice(0,3);
+  const [word0,pic]=q[i],word=(LD[LANG].spell||{})[word0]||word0,a=[...word];
+  // only a plain letter (one on the keyboard) can be the missing one, never Ç, Ã, É…
+  const plain=a.map((c,k)=>[...t("letters")].includes(c)?k:-1).filter(k=>k>=0),gi=plain.length?plain[Math.floor(Math.random()*plain.length)]:0,ans=a[gi];
+  const L=[...t("letters")].filter(c=>c!==ans&&c!==" ").sort(()=>Math.random()-.5).slice(0,3);
   const opts=[ans,...L].sort(()=>Math.random()-.5);LG.miss=false;LG.word=word;
   openSheet(`<div class="lg-top"><span>${t("letterGame")}</span><span>${i+1}/${q.length} · ⭐ ${LG.ok}</span></div>
   <div class="lg-pic" aria-hidden="true">${pic}</div><button class="lg-say" id="lgSay">🔊 ${t("lgListen")}</button>
@@ -999,7 +1002,8 @@ function confetti(){
   burst(W/2,H*.32,30,null,1.6);
 }
 document.addEventListener("visibilitychange",()=>{if(document.hidden)persist()});
-if("serviceWorker" in navigator&&/^https?:$/.test(location.protocol)&&!/claude\.ai|claudeusercontent/.test(location.host))navigator.serviceWorker.register("sw.js").catch(()=>{});
+let topLevel=true;try{topLevel=window.top===window}catch(e){topLevel=false}
+if("serviceWorker" in navigator&&topLevel&&/^https?:$/.test(location.protocol)&&!/claude\.ai|claudeusercontent|frame\./.test(location.host))navigator.serviceWorker.register("sw.js").catch(()=>{});
 document.querySelector(".langs").addEventListener("click",e=>{const b=e.target.closest("[data-l]");if(!b||b.dataset.l===LANG)return;loadLang(b.dataset.l);syncOpts();if(location.hash&&location.hash!=="#levels"&&location.hash!=="#kids")location.hash="levels";else home()});
 applyTheme();
 loadLang(LANG);

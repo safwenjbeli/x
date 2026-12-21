@@ -1,5 +1,5 @@
 // Offline support: the game works with no internet after the first visit.
-const CACHE = "kalimat-v35";
+const CACHE = "kalimat-v37";
 const CORE = ["./", "index.html", "manifest.webmanifest", "daily.json", "daily-pt.json", "daily-fr.json", "daily-en.json", "icons/icon-192.png", "icons/icon-512.png", "fonts/rubik.css"];
 
 self.addEventListener("install", e => {

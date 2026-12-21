@@ -42,7 +42,8 @@ ar:{
  share:"مشاركة",shareText:(l,s,t)=>"اوس جنا 🧩 "+l+" "+s+" في "+t+"! هل تستطيع أن تفعل أفضل؟",copied:"تم النسخ! الصقه في محادثة 😉",
  inviteT:"ادعُ أصدقاءك",inviteP:"تحدَّ أصدقاءك في الكلمات المتقاطعة",inviteText:"ألعب اوس جنا، كلمات متقاطعة بالعربية والفرنسية والإنجليزية والبرتغالية 🧩 مجانية وبدون إعلانات!",inviteCard:"كلمات متقاطعة",inviteSub:"مجانية · 4 لغات · لكل الأعمار",
  dailyLabel:"تحدي اليوم",
- letterGame:"جد الحرف",letterGameP:"أي حرف ناقص؟ 8 جولات بالصور",lgDone:(a,n)=>a+" من "+n+"!",lgAgain:"العب مرة أخرى",lgListen:"استمع",kidsH2:"للأكبر قليلاً · 6+"
+ letterGame:"جد الحرف",letterGameP:"أي حرف ناقص؟ 8 جولات بالصور",lgDone:(a,n)=>a+" من "+n+"!",lgAgain:"العب مرة أخرى",lgListen:"استمع",kidsH2:"للأكبر قليلاً · 6+",
+ pgT:"اسأل شخصاً بالغاً",pgP:"للمشاركة خارج اللعبة، يجب أن يجيب شخص بالغ:",pgWrong:"إجابة خاطئة، حاول مجدداً"
 },
 fr:{
  name:"Français",dir:"ltr",locale:"fr-FR",voice:"fr",
@@ -87,7 +88,8 @@ fr:{
  share:"Partager",shareText:(l,s,t)=>"Aws Jana 🧩 "+l+" "+s+" en "+t+" ! Tu fais mieux ?",copied:"Copié ! Colle-le dans une conversation 😉",
  inviteT:"Invite tes amis",inviteP:"Défie tes amis aux mots croisés",inviteText:"Je joue à Aws Jana, des mots croisés en français, arabe, portugais et anglais 🧩 Gratuit et sans pub !",inviteCard:"Mots croisés",inviteSub:"Gratuit · 4 langues · pour tous les âges",
  dailyLabel:"Défi du jour",
- letterGame:"Trouve la lettre",letterGameP:"Quelle lettre manque ? 8 manches avec des images",lgDone:(a,n)=>a+" sur "+n+" !",lgAgain:"Rejouer",lgListen:"Écouter",kidsH2:"Pour les grands · 6+"
+ letterGame:"Trouve la lettre",letterGameP:"Quelle lettre manque ? 8 manches avec des images",lgDone:(a,n)=>a+" sur "+n+" !",lgAgain:"Rejouer",lgListen:"Écouter",kidsH2:"Pour les grands · 6+",
+ pgT:"Demande à un adulte",pgP:"Pour partager en dehors du jeu, un adulte doit répondre :",pgWrong:"Mauvaise réponse, réessaie"
 },
 en:{
  name:"English",dir:"ltr",locale:"en-GB",voice:"en",
@@ -132,7 +134,8 @@ en:{
  share:"Share",shareText:(l,s,t)=>"Aws Jana 🧩 "+l+" "+s+" in "+t+"! Can you beat it?",copied:"Copied! Paste it in a chat 😉",
  inviteT:"Invite friends",inviteP:"Challenge your friends to a crossword",inviteText:"I'm playing Aws Jana, crosswords in English, Arabic, French and Portuguese 🧩 Free with no ads!",inviteCard:"Crosswords",inviteSub:"Free · 4 languages · for all ages",
  dailyLabel:"Daily puzzle",
- letterGame:"Find the letter",letterGameP:"Which letter is missing? 8 picture rounds",lgDone:(a,n)=>a+" out of "+n+"!",lgAgain:"Play again",lgListen:"Listen",kidsH2:"For bigger kids · 6+"
+ letterGame:"Find the letter",letterGameP:"Which letter is missing? 8 picture rounds",lgDone:(a,n)=>a+" out of "+n+"!",lgAgain:"Play again",lgListen:"Listen",kidsH2:"For bigger kids · 6+",
+ pgT:"Ask a grown-up",pgP:"To share outside the game, a grown-up needs to answer:",pgWrong:"Wrong answer, try again"
 },
 pt:{
  name:"Português",dir:"ltr",locale:"pt-BR",voice:"pt",
@@ -177,6 +180,7 @@ pt:{
  share:"Compartilhar",shareText:(l,s,t)=>"Aws Jana 🧩 "+l+" "+s+" em "+t+"! Consegue fazer melhor?",copied:"Copiado! Cole numa conversa 😉",
  inviteT:"Convide amigos",inviteP:"Desafie seus amigos nas palavras cruzadas",inviteText:"Estou jogando Aws Jana, palavras cruzadas em português, árabe, francês e inglês 🧩 Grátis e sem anúncios!",inviteCard:"Palavras Cruzadas",inviteSub:"Grátis · 4 idiomas · para todas as idades",
  dailyLabel:"Desafio do dia",
- letterGame:"Ache a letra",letterGameP:"Qual letra está faltando? 8 rodadas com figuras",lgDone:(a,n)=>a+" de "+n+" certas!",lgAgain:"Jogar de novo",lgListen:"Ouvir",kidsH2:"Para os maiores · 6+"
+ letterGame:"Ache a letra",letterGameP:"Qual letra está faltando? 8 rodadas com figuras",lgDone:(a,n)=>a+" de "+n+" certas!",lgAgain:"Jogar de novo",lgListen:"Ouvir",kidsH2:"Para os maiores · 6+",
+ pgT:"Pergunte a um adulto",pgP:"Para compartilhar fora do jogo, um adulto precisa responder:",pgWrong:"Resposta errada, tente de novo"
 }
 }

@@ -371,6 +371,11 @@ h1,h2,h3{line-height:1.05;margin:0}
 [dir=rtl] .lg-top{margin:0 0 4px 44px}
 .lg-say{border:0;background:var(--word);border-radius:999px;padding:8px 16px;font-weight:700;margin-bottom:14px}
 .kgame{margin-bottom:18px}
+.pg-q{font-size:34px;font-weight:900;margin:0 0 14px;font-variant-numeric:tabular-nums}.pg-q b{display:inline-block;min-width:70px;border-bottom:3px solid var(--brand);color:var(--brand)}
+.pg-q.shk{animation:shk .38s}
+.pg-pad{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.pg-pad button{min-height:54px;border-radius:14px;border:2px solid var(--line);background:var(--panel);font-size:24px;font-weight:800}
+.pg-pad button.ok{background:var(--brand);color:#fff;border-color:var(--brand)}
 .bnav button{position:relative}.bnav button.dot::after,.tabs button.dot::after{content:"";position:absolute;top:6px;inset-inline-end:calc(50% - 24px);width:10px;height:10px;border-radius:50%;background:var(--bad);border:2px solid var(--panel)}
 .tabs button.dot{position:relative}.tabs button.dot::after{top:2px;inset-inline-end:2px}
 </style>
@@ -945,14 +950,27 @@ function doShare(text,canvas){
   copyShare(text);
 }
 function copyShare(text){try{navigator.clipboard.writeText(text).then(()=>toast(t("copied")),()=>toast(text))}catch(e){toast(text)}}
+/* parent gate: an adult answers a multiplication before anything leaves the app (Google Play Families) */
+let gateOk=0;
+function parentGate(then){
+  if(Date.now()-gateOk<10*60*1000){then();return}
+  const a=3+Math.floor(Math.random()*7),b=4+Math.floor(Math.random()*6),ans=String(a*b);let v="";
+  openSheet(`<div class="tut-art" style="height:90px"><span class="big" style="font-size:64px">🔐</span></div><h2>${t("pgT")}</h2><p>${t("pgP")}</p>
+  <div class="pg-q" dir="ltr">${a} × ${b} = <b id="pgV">?</b></div>
+  <div class="pg-pad" dir="ltr">${[1,2,3,4,5,6,7,8,9,"⌫",0,"✓"].map(k=>`<button data-k="${k}"${k==="✓"?' class="ok"':""}>${k}</button>`).join("")}</div>`);
+  const show=()=>$("#pgV").textContent=v||"?";
+  sheet.querySelectorAll(".pg-pad button").forEach(btn=>btn.onclick=()=>{const k=btn.dataset.k;sTap();
+    if(k==="⌫")v=v.slice(0,-1);else if(k==="✓"){if(v===ans){gateOk=Date.now();closeSheet();then()}else{sBad();v="";const q=sheet.querySelector(".pg-q");if(!reduce){q.classList.remove("shk");void q.offsetWidth;q.classList.add("shk")}toast(t("pgWrong"))}}
+    else if(v.length<3)v+=k;show()});
+}
 let lastWin=null;
 $("#mShare").addEventListener("click",()=>{
   if(!lastWin)return;sClick();const {s,label,L,time,hints}=lastWin;
   const sub="⏱ "+fmt(time)+(hints!=null?"   💡 "+hints:"");
   const text=t("shareText",label,"⭐".repeat(s),fmt(time))+"\n"+SITE;
-  doShare(text,shareCard(label,sub,s,L));
+  parentGate(()=>doShare(text,shareCard(label,sub,s,L)));
 });
-function invite(){sClick();doShare(t("inviteText")+"\n"+SITE,shareCard(t("inviteCard"),t("inviteSub"),3,null))}
+function invite(){sClick();parentGate(()=>doShare(t("inviteText")+"\n"+SITE,shareCard(t("inviteCard"),t("inviteSub"),3,null)))}
 /* kids letter game: find the missing letter */
 let LG=null;
 function lgPool(){const seen=new Set(),out=[];KD.forEach(L=>L.w.forEach(w=>{const a=[...w[4]];if(a.length>=3&&a.length<=7&&!seen.has(w[4])){seen.add(w[4]);out.push([w[4],w[6],w[5]])}}));return out}
